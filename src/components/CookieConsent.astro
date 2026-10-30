@@ -1,63 +1,27 @@
 ---
-import { GA4_ID } from '../config';
+import type { Locale } from '../i18n';
+interface Props { locale: Locale }
+const {locale}=Astro.props;
+const translations={
+ko:{title:'분석 개인정보 설정',intro:'Google Analytics는 선택 사항입니다. 언제든 설정에서 바꿀 수 있습니다.',accept:'분석 허용',decline:'분석 거부',close:'닫기',on:'이 페이지의 분석: 허용',off:'이 페이지의 분석: 꺼짐',notice:'거부하면 이후 분석을 중지합니다. 이미 로드된 Google 라이브러리나 기존 Google 쿠키가 완전히 삭제되는 것은 아닙니다. 지도와 호스팅 처리는 별도입니다.',savedOn:'허용을 저장했습니다.',savedOff:'거부를 저장했습니다.',readFailed:'저장된 선택을 확인할 수 없어 이 페이지의 분석을 껐습니다.',failedSafe:'허용을 확인해 저장하지 못했습니다. 분석은 꺼져 있고 공유 저장소의 거부는 확인했습니다.',failedTab:'분석은 이 탭에서 꺼져 있으며 새로고침 후에도 거부하도록 저장했습니다. 공유 거부는 확인하지 못했습니다. 이번 실패한 시도를 포함한 저장된 허용을 다른 탭이나 세션이 사용할 수 있습니다.',failedPage:'분석은 이 페이지에서만 꺼져 있습니다. 거부 저장을 확인하지 못했습니다. 새로고침·다른 탭·다른 세션에서는 이번 실패한 시도를 포함한 저장된 허용을 사용할 수 있습니다.'},
+en:{title:'Analytics privacy settings',intro:'Google Analytics is optional. You can change your choice here at any time.',accept:'Allow analytics',decline:'Decline analytics',close:'Close',on:'Analytics on this page: allowed',off:'Analytics on this page: off',notice:'Declining stops further analytics. It does not completely unload an already loaded Google library or delete existing Google cookies. Maps and hosting processing are separate.',savedOn:'Acceptance saved.',savedOff:'Refusal saved.',readFailed:'Your stored choice could not be confirmed. Analytics is off on this page.',failedSafe:'Acceptance could not be confirmed and saved. Analytics remains off; a shared refusal was verified.',failedTab:'Analytics is off in this tab, with a refusal retained across reloads here. Shared refusal could not be confirmed. Other tabs or sessions may still use stored permission, including permission from this failed attempt.',failedPage:'Analytics is off only on this page. Saving refusal could not be confirmed. A reload, other tabs or other sessions may still use stored permission, including permission from this failed attempt.'},
+zh:{title:'分析隐私设置',intro:'Google Analytics为可选项目，可随时在此更改选择。',accept:'允许分析',decline:'拒绝分析',close:'关闭',on:'此页面分析：允许',off:'此页面分析：关闭',notice:'拒绝会停止后续分析，但不会完全卸载已加载的Google库或删除现有Google Cookie。地图与托管处理另计。',savedOn:'已保存允许。',savedOff:'已保存拒绝。',readFailed:'无法确认已保存的选择，此页面分析已关闭。',failedSafe:'未能确认并保存允许。分析保持关闭，已验证共享存储中的拒绝。',failedTab:'此标签页分析已关闭，并已保存此标签页刷新后继续拒绝。无法确认共享拒绝。其他标签页或会话仍可能使用已保存的许可，包括本次失败尝试留下的许可。',failedPage:'仅此页面的分析已关闭，无法确认拒绝已保存。刷新、其他标签页或其他会话仍可能使用已保存的许可，包括本次失败尝试留下的许可。'},
+ja:{title:'アクセス解析のプライバシー設定',intro:'Google Analyticsは任意です。ここでいつでも選択を変更できます。',accept:'解析を許可',decline:'解析を拒否',close:'閉じる',on:'このページの解析：許可',off:'このページの解析：オフ',notice:'拒否すると以後の解析を停止します。読み込み済みのGoogleライブラリーを完全に除去したり、既存のGoogle Cookieを削除したりするものではありません。地図とホスティングの処理は別です。',savedOn:'許可を保存しました。',savedOff:'拒否を保存しました。',readFailed:'保存済みの選択を確認できないため、このページの解析をオフにしました。',failedSafe:'許可の確認・保存に失敗しました。解析はオフのままで、共有ストレージの拒否を確認しました。',failedTab:'このタブでは解析をオフにし、再読み込み後も拒否する設定を保存しました。共有の拒否は確認できません。他のタブやセッションが、今回の失敗した操作によるものを含め、保存済みの許可を使う可能性があります。',failedPage:'解析はこのページだけでオフになっています。拒否の保存を確認できません。再読み込みや他のタブ・セッションでは、今回の失敗した操作によるものを含め、保存済みの許可が使われる可能性があります。'}
+};
+const t=translations[locale];
 ---
 
-<div id="cookie-consent" class="cookie-consent" hidden>
-  <p>
-    방문 분석을 위해 Google Analytics 쿠키를 사용합니다. 동의하시면 통계 분석에
-    활용됩니다. (필수 아님)
-  </p>
-  <div class="cookie-actions">
-    <button id="cookie-decline" class="btn-ghost-sm" type="button">거부</button>
-    <button id="cookie-accept" class="btn-primary-sm" type="button">동의</button>
-  </div>
+<div id="cookie-consent" class="cookie-consent" hidden data-words={JSON.stringify(t)} role="dialog" aria-labelledby="cookie-title">
+  <h2 id="cookie-title">{t.title}</h2><p>{t.intro} <a href="#privacy">{t.title}</a></p><p>{t.notice}</p><p id="cookie-status" role="status" aria-live="polite"></p>
+  <div class="cookie-actions"><button id="cookie-decline" class="btn-ghost-sm" type="button">{t.decline}</button><button id="cookie-accept" class="btn-primary-sm" type="button">{t.accept}</button><button id="cookie-close" class="btn-ghost-sm" type="button">{t.close}</button></div>
 </div>
-
-<script is:inline define:vars={{ GA4_ID }}>
-  (function () {
-    const KEY = 'gjm_cookie_consent';
-    const box = document.getElementById('cookie-consent');
-    if (!box) return;
-    let stored = null;
-    try {
-      stored = localStorage.getItem(KEY);
-    } catch (e) {}
-    if (stored === 'accepted' || stored === 'declined') {
-      if (stored === 'accepted') loadGtag();
-      return;
-    }
-    box.hidden = false;
-
-    function loadGtag() {
-      const s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
-      document.head.appendChild(s);
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-      gtag('config', GA4_ID);
-    }
-
-    document.getElementById('cookie-accept').addEventListener('click', function () {
-      try {
-        localStorage.setItem(KEY, 'accepted');
-      } catch (e) {}
-      box.hidden = true;
-      loadGtag();
-    });
-    document.getElementById('cookie-decline').addEventListener('click', function () {
-      try {
-        localStorage.setItem(KEY, 'declined');
-      } catch (e) {}
-      box.hidden = true;
-    });
-  })();
+<script>
+ import {setupConsent} from '../lib/analytics-consent';
+ setupConsent(window,document);
 </script>
 
 <style>
+  .cookie-consent[hidden] { display: none !important; }
   .cookie-consent {
     position: fixed;
     left: 1rem;
@@ -65,6 +29,8 @@ import { GA4_ID } from '../config';
     bottom: 1rem;
     z-index: 100;
     max-width: 40rem;
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
     margin-inline: auto;
     background: #fff;
     border: 1px solid #e0d8c2;

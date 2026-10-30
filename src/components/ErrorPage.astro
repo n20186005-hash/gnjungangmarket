@@ -1,0 +1,8 @@
+---
+import '../styles/global.css';
+import {localizedPath, type Locale} from '../i18n';
+interface Props {locale:Locale}
+const {locale}=Astro.props;
+const t={ko:['페이지를 찾을 수 없습니다','요청한 주소가 없거나 변경되었습니다.','가이드로 돌아가기'],en:['Page not found','The requested page is missing or has moved.','Return to the guide'],zh:['找不到页面','请求的页面不存在或已移动。','返回指南'],ja:['ページが見つかりません','指定されたページは存在しないか移動しました。','ガイドへ戻る']}[locale];
+---
+<!doctype html><html lang={locale}><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>{t[0]} | Gangneung Jungang Market</title><link rel="icon" href="/icon.svg"/></head><body><main class="container" style="padding-block:4rem"><p>404</p><h1>{t[0]}</h1><p>{t[1]}</p><a href={localizedPath(locale)}>{t[2]}</a></main></body></html>

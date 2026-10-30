@@ -25,7 +25,6 @@ export const ATTRACTION = {
     city: '강릉시',
     region: '강원특별자치도',
     country: '대한민국',
-    postalCode: '25469',
   },
   geo: {
     latitude: 37.7539884,
@@ -35,23 +34,15 @@ export const ATTRACTION = {
   telephone: '+82 33-648-2285',
   telephoneDisplay: '+82 33-648-2285',
   rating: 4.0,
-  reviewCount: 17103,
+  reviewCount: 17130,
   mapsUrl: 'https://maps.app.goo.gl/81cqUJsHeewA21wy9',
   mapsEmbedUrl:
     'https://www.google.com/maps?q=강릉중앙시장&ll=37.7539884,128.8986105&z=16&output=embed',
 };
 
-// 일반적 운영 시간(참고용). 개별 점포마다 다를 수 있으므로 현장 확인 권장.
-export const HOURS = {
-  daily: '평일·주말 09:00–21:00 (점포마다 상이)',
-  note: '전통시장은 통상 오전부터 야간까지 운영하나, 점포별 영업시간과 휴무는 다를 수 있습니다. 방문 전 현장 또는 공식 안내를 확인하세요.',
-  // JSON-LD용 대표 운영 시간(월~일 09:00-21:00)
-  opens: '09:00',
-  closes: '21:00',
-};
-
 // 신뢰할 수 있는 외부 출처 (footer·출처 섹션)
 export const SOURCES = [
+  {label:'KTO Accessible Tourism · 강릉중앙시장',url:'https://access.visitkorea.or.kr/ms/detail.do?cotId=7ef87e07-2b4e-4a79-b5e6-60964dd382a4',publisher:'한국관광공사'},
   {
     label: '강릉시 중앙시장 안내',
     url: 'https://www.gn.go.kr/www/contents.do?key=568',
@@ -64,7 +55,7 @@ export const SOURCES = [
   },
   {
     label: '한국관광공사(대한민국 구석구석) 강릉 중앙시장',
-    url: 'https://korean.visitkorea.or.kr/',
+    url: 'https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66096',
     publisher: '한국관광공사',
   },
   {

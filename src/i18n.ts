@@ -20,10 +20,10 @@ export const ogLocale: Record<Locale, string> = {
 };
 
 export const siteName: Record<Locale, string> = {
-  ko: '강릉중앙시장 (Gangneung Jungang Market) 비공식 여행 가이드',
-  en: 'Gangneung Jungang Market (강릉중앙시장) Travel Guide',
-  zh: '江陵中央市场 (Gangneung Jungang Market) 旅游指南',
-  ja: '江陵中央市場 (Gangneung Jungang Market) 旅行ガイド',
+  ko: '강릉중앙시장 영업시간·위치·먹거리 안내',
+  en: 'Gangneung Jungang Market: Hours, Map & Visitor Guide',
+  zh: '江陵中央市场营业时间、地图与逛市场指南',
+  ja: '江陵中央市場の営業時間・地図・訪問ガイド',
 };
 
 export function withSiteName(locale: Locale, suffix: string): string {
@@ -43,7 +43,6 @@ export function hreflangMap(): Record<string, string> {
   return m;
 }
 
-// ── 짧은 UI 문자열 (네비/버튼/섹션 타이틀/라벨 등) ──
 export interface FoodItem {
   name: string;
   en: string;
@@ -120,577 +119,672 @@ export const ui: Record<Locale, {
     fallback: string;
   };
 }> = {
-  ko: {
-    nav: {
-      intro: '소개',
-      hours: '영업시간',
-      food: '먹거리',
-      transport: '교통·주차',
-      weather: '날씨',
-      map: '지도',
-      faq: 'FAQ',
-      openMap: '지도 열기',
+  "ko": {
+    "nav": {
+      "intro": "소개",
+      "hours": "영업시간",
+      "food": "먹거리",
+      "transport": "교통·주차",
+      "weather": "날씨",
+      "map": "지도",
+      "faq": "FAQ",
+      "openMap": "지도 열기"
     },
-    hero: {
-      tag: '강원 강릉 · 전통시장',
-      sub: '강릉 시내 중심가의 향토 전통시장. 달콤짭짤한 닭강정과 노상 먹거리 골목, 싱싱한 농수산 특산물로 알려진 지역 명소입니다.',
-      ctaHours: '영업시간 보기',
-      ctaMap: '지도 열기',
-      infoTitle: '기본 정보',
-      labelAddress: '주소',
-      labelPhone: '전화',
-      labelRating: '구글 평점',
-      labelHours: '일반적 영업시간',
-      labelLocation: '위치',
+    "hero": {
+      "tag": "강원 강릉 · 전통시장",
+      "sub": "금성로 21의 상설시장과 주변 골목을 함께 둘러보되, 시장 안내 시간과 개별 점포 시간을 구분하세요.",
+      "ctaHours": "영업시간 보기",
+      "ctaMap": "지도 열기",
+      "infoTitle": "기본 정보",
+      "labelAddress": "주소",
+      "labelPhone": "문의 (시·KTO)",
+      "labelRating": "구글 평점",
+      "labelHours": "관광공사 참고 시간",
+      "labelLocation": "위치"
     },
-    hours: {
-      title: '영업시간',
-      lead: '검색에서 가장 많이 찾는 정보입니다. 전통시장은 통상 아침부터 밤까지 운영하지만, 점포별 영업시간과 휴무는 다를 수 있습니다.',
-      generalTitle: '일반적 운영 시간',
-      tipTitle: '방문 팁',
-      tips: [
-        '먹자골목·노점은 저녁 시간대가 가장 활기롭습니다.',
-        '명절 연휴에는 일부 점포가 쉴 수 있으니 미리 확인하세요.',
-        '정확한 점포 영업시간은 현장 안내판을 확인하세요.',
+    "hours": {
+      "title": "영업시간",
+      "lead": "금성로 21의 상설시장과 주변 골목을 함께 둘러보되, 시장 안내 시간과 개별 점포 시간을 구분하세요.",
+      "generalTitle": "관광공사 참고 시간",
+      "tipTitle": "방문 팁",
+      "tips": [
+        "식당·수산물점·노점의 영업시간이 같다고 가정하지 마세요.",
+        "명절·정기 휴무와 재료 소진 여부는 원하는 점포에 문의하세요.",
+        "야간 방문은 모든 점포가 열려 있다는 뜻이 아닙니다."
       ],
-      mapCta: '지도에서 위치 확인',
+      "mapCta": "지도에서 위치 확인"
     },
-    food: {
-      title: '먹거리',
-      lead: '강릉 중앙시장을 찾는 이유이자 하이라이트. 대표 메뉴와 시장 먹자 코너를 정리했습니다. (가격·메뉴는 점포마다 다릅니다.)',
+    "food": {
+      "title": "장보기·먹거리",
+      "lead": "수산물부터 생활용품까지 둘러보는 시장입니다. 음식은 각 점포의 메뉴와 주문 가능 시간을 따로 확인하세요."
     },
-    facilities: {
-      title: '시설·편의',
-      lead: '시장을 편하게 둘러보기 위한 기본 편의 정보입니다.',
+    "facilities": {
+      "title": "시설·편의",
+      "lead": "시장을 편하게 둘러보기 위한 기본 편의 정보입니다."
     },
-    transport: {
-      title: '교통·주차',
-      lead: '강릉역 인근에 위치한 시장으로, 기차·버스·시내버스로 접근하기 좋습니다.',
-      note: '정확한 노선·배차·주차 요금은 방문 시 공식 안내를 확인하세요.',
-      cards: [
+    "transport": {
+      "title": "교통·주차",
+      "lead": "강릉역 또는 버스터미널에서 금성로 21까지의 실제 경로를 확인하세요. 출구·교통 상황·목적 점포에 따라 소요 시간이 달라집니다.",
+      "note": "정확한 노선·배차·주차 요금은 방문 시 공식 안내를 확인하세요.",
+      "cards": [
         {
-          title: '🚆 기차 (KTX·SRT)',
-          desc: '청량리(서울) 등에서 KTX·SRT로 강릉역 도착. 시장은 강릉역 인근에 있어 시내버스 또는 도보로 이동할 수 있습니다. (역에서 도보 약 10분 내외, 동선·점포에 따라 다름)',
+          "title": "열차",
+          "desc": "KORAIL에서 강릉역 열차를 확인하고, 도착 후 지도에서 시장까지 버스·택시·도보 경로를 비교하세요."
         },
         {
-          title: '🚌 고속·시외버스',
-          desc: '동서울·석계 등 주요 터미널에서 강릉 종합버스터미널 행 버스 이용. 터미널에서 시내버스 환승 또는 택시로 이동합니다.',
+          "title": "시외버스",
+          "desc": "출발 터미널에서 강릉행 운행 여부와 시간을 확인하세요. 강릉 도착 후 금성로 21까지의 연결편을 계획하세요."
         },
         {
-          title: '🚌 시내버스·도보',
-          desc: '강릉 시내를 지나는 시내버스 노선 다수가 시장 인근 정류장에 정차. 정류장 하차 후 도보로 시장 입구 도착합니다.',
+          "title": "시내 이동",
+          "desc": "현재 정류장·배차는 강릉시 교통정보에서 확인하세요. 지도상의 시장 지점은 개별 점포나 승하차 위치를 보장하지 않습니다."
         },
         {
-          title: '🅿️ 주차',
-          desc: '시장 인근 공영주차장과 시장 주차장을 이용합니다. 요금·만차 여부는 강릉시 스마트 교통정보(its.gn.go.kr)에서 실시간 확인하세요. 주말·연휴는 혼잡할 수 있습니다.',
+          "title": "주차",
+          "desc": "공식 관광안내에 주차 가능으로 표시되어 있습니다. 실제 주차장 진입로·요금·운영 상태는 강릉시 교통정보와 현장 표지판을 확인하세요."
+        }
+      ]
+    },
+    "map": {
+      "title": "위치 지도",
+      "lead": "",
+      "open": "Google 지도에서 크게 보기"
+    },
+    "faq": {
+      "title": "자주 묻는 질문",
+      "lead": "영업시간·주차·교통 등 방문 전 자주 묻는 질문을 모았습니다.",
+      "items": [
+        {
+          "q": "강릉중앙시장 영업시간은 언제인가요?",
+          "a": "한국관광공사 영문 안내는 08:30–21:00를 제시하지만 점포마다 다르다고 명시합니다. 최근 한국어 안내도 영업시간·휴무가 점포별로 다르다고 설명합니다. 특정 식당이나 노점을 찾는다면 해당 점포에 당일 영업과 마지막 주문 시간을 확인하세요."
         },
-      ],
+        {
+          "q": "주소와 문의 전화는 무엇인가요?",
+          "a": "21 Geumseong-ro, Gangneung-si · +82-33-648-2285 (KTO / city)"
+        },
+        {
+          "q": "강릉역에서 어떻게 가나요?",
+          "a": "KORAIL에서 강릉역 열차를 확인하고, 도착 후 지도에서 시장까지 버스·택시·도보 경로를 비교하세요."
+        },
+        {
+          "q": "주차할 수 있나요?",
+          "a": "공식 관광안내에 주차 가능으로 표시되어 있습니다. 실제 주차장 진입로·요금·운영 상태는 강릉시 교통정보와 현장 표지판을 확인하세요."
+        },
+        {
+          "q": "무엇을 살 수 있나요?",
+          "a": "한국관광공사는 생선·건어물 등 판매 품목을 안내합니다. 당일 품목·가격과 보관 방법은 판매점에 확인하세요. 먹거리 외에도 의류와 한복, 생활잡화를 둘러볼 수 있는 상설시장입니다."
+        }
+      ]
     },
-    map: {
-      title: '위치 지도',
-      lead: '',
-      open: 'Google 지도에서 크게 보기',
+    "sources": {
+      "title": "정보 출처",
+      "lead": "이 가이드는 아래 공공·공식 자료를 참고하여 작성한 비공식 페이지입니다.",
+      "note": "공식 관광안내와 지도는 2026-10-29에 검토했습니다. Google Maps 평점 4.0/5·후기 17,130개는 같은 날짜의 제3자 정보이며 본 가이드가 수집한 평가가 아닙니다. 전화 033-648-2285는 시청·관광공사 영문 안내의 문의 번호이며, 최근 관광공사 한국어 안내의 상인회 번호는 033-648-4447입니다."
     },
-    faq: {
-      title: '자주 묻는 질문',
-      lead: '영업시간·주차·교통 등 방문 전 자주 묻는 질문을 모았습니다.',
-      items: [
-        { q: '강릉중앙시장 영업시간은 언제인가요?', a: '전통시장은 통상 평일·주말 09:00–21:00 무렵까지 운영하나, 점포별 영업시간은 다릅니다. 정확한 시간은 현장 안내를 확인하세요.' },
-        { q: '휴무일이 있나요?', a: '시장 전체는 대체로 매일 열리지만, 개별 점포·노점은 사정에 따라 휴무할 수 있습니다. 명절 연휴에는 일부 점포가 쉴 수 있습니다.' },
-        { q: '주차는 어디에 하나요?', a: '시장 인근 공영주차장과 시장 주차장을 이용합니다. 요금과 만차 여부는 강릉시 스마트 교통정보(its.gn.go.kr)에서 실시간 확인하세요.' },
-        { q: '닭강정은 어디서 먹나요?', a: '시장의 먹자골목 여러 점포에서 닭강정과 노상 간식을 판매합니다. 점포마다 양념·메뉴가 다르니 골목을 천천히 둘러보세요.' },
-        { q: '대중교통으로 어떻게 가나요?', a: 'KTX·SRT 강릉역 인근에 위치하며, 시내버스 다수 노선이 시장 근처 정류장에 정차합니다. 터미널에서는 시내버스나 택시를 이용하세요.' },
-        { q: '강릉역에서 얼마나 걸리나요?', a: '강릉역에서 도보로 약 10분 내외 거리로 알려져 있으나, 출발 점과 동선에 따라 달라질 수 있습니다.' },
-        { q: '예약이 필요한가요?', a: '시장 자체는 예약 없이 자유롭게 방문할 수 있습니다. 단체 식사 등은 개별 식당에 문의하세요.' },
-        { q: '겨울에도 운영하나요?', a: '연중 운영하는 시장이나, 한파·폭설 등 기상 상황에 따라 일부 점포가 휴무할 수 있습니다.' },
-        { q: '결제는 카드가 되나요?', a: '대부분의 점포에서 카드 결제가 가능하나, 일부 노점은 현금을 선호합니다. 소액 현금을 미리 준비하면 편합니다.' },
-        { q: '반려동물 동반이 가능한가요?', a: '시장 내 일반적인 반려동물 출입은 점포에 따라 다르며, 위생·안전을 위해 목줄 착용 등 에티켓을 지켜주세요.' },
-      ],
+    "footer": {
+      "brandTitle": "강릉중앙시장",
+      "disclaimer": "본 사이트는 비공식 안내 페이지이며, 영업시간·가격·휴무 등은 현장 사정에 따라 바뀔 수 있습니다. 방문 전 공식 안내를 확인하세요.",
+      "quickTitle": "바로가기",
+      "sourcesTitle": "정보 출처",
+      "tagline": "비공식 여행 가이드 · 강릉시 향토 전통시장",
+      "home": "홈"
     },
-    sources: {
-      title: '정보 출처',
-      lead: '이 가이드는 아래 공공·공식 자료를 참고하여 작성한 비공식 페이지입니다.',
-      note: '시장 위치·좌표·평점은 Google 지도 공개 정보(동기화 시점 2026년 9월)를 참고했습니다. 영업시간·가격 등은 현장 사정에 따라 변동될 수 있습니다.',
-    },
-    footer: {
-      brandTitle: '강릉중앙시장',
-      disclaimer: '본 사이트는 비공식 안내 페이지이며, 영업시간·가격·휴무 등은 현장 사정에 따라 바뀔 수 있습니다. 방문 전 공식 안내를 확인하세요.',
-      quickTitle: '바로가기',
-      sourcesTitle: '정보 출처',
-      tagline: '비공식 여행 가이드 · 강릉시 향토 전통시장',
-      home: '홈',
-    },
-    weather: {
-      title: '실시간 날씨',
-      lead: '강릉 중앙시장 인근의 현재 날씨와 7일 예보·방문 조언입니다. 노상 먹거리 골목 둘러보기 전에 확인하세요.',
-      loading: '날씨를 불러오는 중…',
-      note: '기상 정보는 동일 출처 API로 제공되며, 예보는 참고용입니다. 실제 방문 시 기상특보 등 공식 안내를 확인하세요.',
-      risk: '주의',
-      outfit: '옷차림',
-      plan: '방문 계획',
-      items: '챙길 물건',
-      today: '오늘',
-      plusDay: (n: number) => `+${n}일`,
-      curFeels: '체감',
-      curHumidity: '습도',
-      curWind: '바람',
-      curRain: '강수',
-      metaRain: '강수',
-      metaWind: '바람',
-      metaUv: '자외선',
-      fallback: '현재 날씨를 일시적으로 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.',
-    },
+    "weather": {
+      "title": "날씨 예보",
+      "lead": "강릉 중앙시장 인근의 현재 날씨와 7일 예보·방문 조언입니다. 노상 먹거리 골목 둘러보기 전에 확인하세요.",
+      "loading": "날씨를 불러오는 중…",
+      "note": "시장 인근의 모델 기반 예보이며 현장 관측이나 공식 경보가 아닙니다. 시간은 한국 표준시입니다.",
+      "risk": "주의",
+      "outfit": "옷차림",
+      "plan": "방문 계획",
+      "items": "챙길 물건",
+      "today": "오늘",
+      "plusDay": (n: number) => `+${n}`,
+      "curFeels": "체감",
+      "curHumidity": "습도",
+      "curWind": "바람",
+      "curRain": "강수",
+      "metaRain": "강수",
+      "metaWind": "바람",
+      "metaUv": "자외선",
+      "fallback": "현재 날씨를 일시적으로 불러오지 못했습니다. 잠시 후 다시 확인해 주세요."
+    }
   },
-  en: {
-    nav: {
-      intro: 'Intro',
-      hours: 'Hours',
-      food: 'Food',
-      transport: 'Transport',
-      weather: 'Weather',
-      map: 'Map',
-      faq: 'FAQ',
-      openMap: 'Open map',
+  "en": {
+    "nav": {
+      "intro": "Intro",
+      "hours": "Hours",
+      "food": "Food",
+      "transport": "Transport",
+      "weather": "Weather",
+      "map": "Map",
+      "faq": "FAQ",
+      "openMap": "Open map"
     },
-    hero: {
-      tag: 'Gangneung, Gangwon · Traditional Market',
-      sub: "A local traditional market in central Gangneung. Famous for sweet-and-savory dakgangjeong (glazed chicken) and street-food alleys, plus fresh farm and seafood specialties.",
-      ctaHours: 'View hours',
-      ctaMap: 'Open map',
-      infoTitle: 'Quick info',
-      labelAddress: 'Address',
-      labelPhone: 'Phone',
-      labelRating: 'Google rating',
-      labelHours: 'Typical hours',
-      labelLocation: 'Location',
+    "hero": {
+      "tag": "Gangneung, Gangwon · Traditional Market",
+      "sub": "Explore the permanent market at 21 Geumseong-ro and surrounding lanes. Separate the tourism listing’s reference hours from each vendor’s schedule.",
+      "ctaHours": "View hours",
+      "ctaMap": "Open map",
+      "infoTitle": "Quick info",
+      "labelAddress": "Address",
+      "labelPhone": "City/KTO inquiry",
+      "labelRating": "Google rating",
+      "labelHours": "KTO reference hours",
+      "labelLocation": "Location"
     },
-    hours: {
-      title: 'Opening Hours',
-      lead: 'The most-searched info. Traditional markets usually run from morning to night, but hours and closures vary by stall.',
-      generalTitle: 'Typical opening hours',
-      tipTitle: 'Visiting tips',
-      tips: [
-        'The food alley and stalls are liveliest in the evening.',
-        'Some stalls may close on holidays — check ahead.',
-        'Confirm exact stall hours on the on-site signage.',
+    "hours": {
+      "title": "Opening Hours",
+      "lead": "Explore the permanent market at 21 Geumseong-ro and surrounding lanes. Separate the tourism listing’s reference hours from each vendor’s schedule.",
+      "generalTitle": "KTO reference hours",
+      "tipTitle": "Visiting tips",
+      "tips": [
+        "Fish shops, restaurants and street stalls need not share one timetable.",
+        "Ask your chosen shop about holidays, regular closures and sold-out items.",
+        "An evening visit does not mean every vendor will be open."
       ],
-      mapCta: 'Check location on map',
+      "mapCta": "Check location on map"
     },
-    food: {
-      title: 'Food',
-      lead: 'The highlight and the reason to visit. Representative menus and the market food corner. (Prices and menus vary by stall.)',
+    "food": {
+      "title": "Shopping and food",
+      "lead": "Browse fish, clothing and everyday goods; check individual restaurant menus and serving hours before planning a meal."
     },
-    facilities: {
-      title: 'Facilities',
-      lead: 'Basic conveniences for an easy stroll through the market.',
+    "facilities": {
+      "title": "Facilities",
+      "lead": "Basic conveniences for an easy stroll through the market."
     },
-    transport: {
-      title: 'Transport & Parking',
-      lead: 'The market sits near Gangneung Station, easy to reach by train, intercity bus, or city bus.',
-      note: 'Confirm exact routes, schedules, and parking fees with official info when visiting.',
-      cards: [
+    "transport": {
+      "title": "Transport & Parking",
+      "lead": "Plan the actual route from Gangneung Station or the bus terminal to 21 Geumseong-ro. Travel time depends on your exit, traffic and chosen shop.",
+      "note": "Confirm exact routes, schedules, and parking fees with official info when visiting.",
+      "cards": [
         {
-          title: '🚆 Train (KTX·SRT)',
-          desc: 'Take KTX/SRT from Cheongnyangni (Seoul) etc. to Gangneung Station. The market is near the station, reachable by city bus or on foot (about a 10-min walk, depending on your route and stalls).',
+          "title": "Train",
+          "desc": "Check trains to Gangneung Station with KORAIL, then compare current bus, taxi and walking routes to the market."
         },
         {
-          title: '🚌 Express / Intercity Bus',
-          desc: 'Buses from major terminals (Dongseoul, Seokgye) go to Gangneung Intercity Bus Terminal. Transfer to a city bus or taxi from there.',
+          "title": "Intercity bus",
+          "desc": "Check current Gangneung services with your departure terminal. Plan the onward connection to 21 Geumseong-ro after arrival."
         },
         {
-          title: '🚌 City bus · Walking',
-          desc: 'Many city-bus routes through Gangneung stop near the market. Alight and walk to the market entrance.',
+          "title": "Local route",
+          "desc": "Use Gangneung transport information for current stops and departures. The market map point does not identify every shop or a guaranteed drop-off point."
         },
         {
-          title: '🅿️ Parking',
-          desc: 'Use public or market parking nearby. Check real-time fees and availability on Gangneung Smart Transport Info (its.gn.go.kr). Weekends and holidays can be busy.',
+          "title": "Parking",
+          "desc": "The official tourism listing indicates parking is available. Check the actual entrance, fee and operating status through city transport information and local signs."
+        }
+      ]
+    },
+    "map": {
+      "title": "Location Map",
+      "lead": "",
+      "open": "View on Google Maps"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "lead": "Common questions before visiting — hours, parking, transport and more.",
+      "items": [
+        {
+          "q": "What are Gangneung Jungang Market’s opening hours?",
+          "a": "Korea Tourism Organization’s English listing gives 08:30–21:00 with shop-to-shop variation. Its recent Korean listing also says hours and rest days vary by shop. Confirm same-day opening and last orders with the specific stall or restaurant you want to visit."
         },
-      ],
+        {
+          "q": "What is the address and inquiry number?",
+          "a": "21 Geumseong-ro, Gangneung-si · +82-33-648-2285 (KTO / city)"
+        },
+        {
+          "q": "How do I get there from Gangneung Station?",
+          "a": "Check trains to Gangneung Station with KORAIL, then compare current bus, taxi and walking routes to the market."
+        },
+        {
+          "q": "Is parking available?",
+          "a": "The official tourism listing indicates parking is available. Check the actual entrance, fee and operating status through city transport information and local signs."
+        },
+        {
+          "q": "What can I buy?",
+          "a": "KTO lists fresh fish and dried fish among the market’s products. Ask vendors about today’s stock, prices and safe storage. Beyond food shopping, the permanent market includes clothing, traditional clothing and general merchandise."
+        }
+      ]
     },
-    map: {
-      title: 'Location Map',
-      lead: '',
-      open: 'View on Google Maps',
+    "sources": {
+      "title": "Sources",
+      "lead": "This guide is an unofficial page written with reference to the public and official sources below.",
+      "note": "Official tourism information and Maps were reviewed on 29 October 2026. Google Maps 4.0/5 from 17,130 reviews is a dated third-party snapshot, not reviews collected by this guide. 033-648-2285 is the inquiry number listed by the city and KTO English page; the recent KTO Korean page lists 033-648-4447 for the market association."
     },
-    faq: {
-      title: 'Frequently Asked Questions',
-      lead: 'Common questions before visiting — hours, parking, transport and more.',
-      items: [
-        { q: 'What are the opening hours of Gangneung Jungang Market?', a: 'Traditional markets usually run from about 09:00–21:00 on both weekdays and weekends, but stall hours vary. Check on-site for exact times.' },
-        { q: 'Are there closed days?', a: 'The market as a whole is generally open daily, but individual stalls and vendors may close depending on circumstances. Some may close on holiday periods.' },
-        { q: 'Where can I park?', a: 'Use nearby public or market parking. Check real-time fees and availability on Gangneung Smart Transport Info (its.gn.go.kr).' },
-        { q: 'Where can I eat dakgangjeong?', a: 'Several stalls in the market food alley sell dakgangjeong and street snacks. Seasonings and menus differ by stall, so wander the alley slowly.' },
-        { q: 'How do I get there by public transport?', a: 'It is near Gangneung Station (KTX/SRT); many city-bus routes stop near the market. From the terminal, take a city bus or taxi.' },
-        { q: 'How far is it from Gangneung Station?', a: 'It is known to be about a 10-minute walk from Gangneung Station, though this varies by starting point and route.' },
-        { q: 'Do I need a reservation?', a: 'The market itself is free to visit without reservation. For group dining, ask individual restaurants.' },
-        { q: 'Is it open in winter?', a: 'It operates year-round, but some stalls may close during severe cold or heavy snow.' },
-        { q: 'Do they accept cards?', a: 'Most stalls accept cards, but some vendors prefer cash. Having small cash on hand is handy.' },
-        { q: 'Can I bring pets?', a: 'General pet entry varies by stall; for hygiene and safety, keep pets leashed and follow etiquette.' },
-      ],
+    "footer": {
+      "brandTitle": "Gangneung Jungang Market",
+      "disclaimer": "This is an unofficial guide; hours, prices, and closures may change on site. Check official info before visiting.",
+      "quickTitle": "Quick links",
+      "sourcesTitle": "Sources",
+      "tagline": "Unofficial travel guide · Gangneung local traditional market",
+      "home": "Home"
     },
-    sources: {
-      title: 'Sources',
-      lead: 'This guide is an unofficial page written with reference to the public and official sources below.',
-      note: 'Market location, coordinates, and rating refer to public Google Maps data (synced September 2026). Hours and prices may change on site.',
-    },
-    footer: {
-      brandTitle: 'Gangneung Jungang Market',
-      disclaimer: 'This is an unofficial guide; hours, prices, and closures may change on site. Check official info before visiting.',
-      quickTitle: 'Quick links',
-      sourcesTitle: 'Sources',
-      tagline: 'Unofficial travel guide · Gangneung local traditional market',
-      home: 'Home',
-    },
-    weather: {
-      title: 'Live Weather',
-      lead: 'Current conditions and a 7-day forecast with visit advice near Gangneung Jungang Market. Check before exploring the street-food alleys.',
-      loading: 'Loading weather…',
-      note: 'Weather is provided via a same-origin API and is for reference. Check official advisories when visiting.',
-      risk: 'Caution',
-      outfit: 'What to wear',
-      plan: 'Visit plan',
-      items: 'What to bring',
-      today: 'Today',
-      plusDay: (n: number) => `+${n}d`,
-      curFeels: 'Feels like',
-      curHumidity: 'Humidity',
-      curWind: 'Wind',
-      curRain: 'Rain',
-      metaRain: 'Rain',
-      metaWind: 'Wind',
-      metaUv: 'UV',
-      fallback: 'Weather is temporarily unavailable. Please check again later.',
-    },
+    "weather": {
+      "title": "Weather forecast",
+      "lead": "Current conditions and a 7-day forecast with visit advice near Gangneung Jungang Market. Check before exploring the street-food alleys.",
+      "loading": "Loading weather…",
+      "note": "Model-based forecast near the market, not an on-site observation or official warning. Times use Korea Standard Time.",
+      "risk": "Caution",
+      "outfit": "What to wear",
+      "plan": "Visit plan",
+      "items": "What to bring",
+      "today": "Today",
+      "plusDay": (n: number) => `+${n}`,
+      "curFeels": "Feels like",
+      "curHumidity": "Humidity",
+      "curWind": "Wind",
+      "curRain": "Rain",
+      "metaRain": "Rain",
+      "metaWind": "Wind",
+      "metaUv": "UV",
+      "fallback": "Weather is temporarily unavailable. Please check again later."
+    }
   },
-  zh: {
-    nav: {
-      intro: '简介',
-      hours: '营业时间',
-      food: '美食',
-      transport: '交通·停车',
-      weather: '天气',
-      map: '地图',
-      faq: '常见问题',
-      openMap: '打开地图',
+  "zh": {
+    "nav": {
+      "intro": "简介",
+      "hours": "营业时间",
+      "food": "美食",
+      "transport": "交通·停车",
+      "weather": "天气",
+      "map": "地图",
+      "faq": "常见问题",
+      "openMap": "打开地图"
     },
-    hero: {
-      tag: '江原 江陵 · 传统市场',
-      sub: '位于江陵市中心的乡土传统市场。以甜辣的炸鸡块（닭강정）和街头小吃巷、新鲜的农水产特产而闻名。',
-      ctaHours: '查看营业时间',
-      ctaMap: '打开地图',
-      infoTitle: '基本信息',
-      labelAddress: '地址',
-      labelPhone: '电话',
-      labelRating: 'Google 评分',
-      labelHours: '一般营业时间',
-      labelLocation: '位置',
+    "hero": {
+      "tag": "江原 江陵 · 传统市场",
+      "sub": "从金城路21号的常设市场逛到周边巷道；旅游资料的参考时段与各店实际营业时间应分开看。",
+      "ctaHours": "查看营业时间",
+      "ctaMap": "打开地图",
+      "infoTitle": "基本信息",
+      "labelAddress": "地址",
+      "labelPhone": "市/KTO咨询",
+      "labelRating": "Google 评分",
+      "labelHours": "观光公社参考时段",
+      "labelLocation": "位置"
     },
-    hours: {
-      title: '营业时间',
-      lead: '这是搜索中最常被查询的信息。传统市场通常从早开到晚，但各摊位的营业时间与休市可能不同。',
-      generalTitle: '一般营业时间',
-      tipTitle: '参观小贴士',
-      tips: [
-        '美食巷与路边摊在傍晚最为热闹。',
-        '逢年过节部分摊位可能休息，建议提前确认。',
-        '确切的摊位营业时间请以现场告示为准。',
+    "hours": {
+      "title": "营业时间",
+      "lead": "从金城路21号的常设市场逛到周边巷道；旅游资料的参考时段与各店实际营业时间应分开看。",
+      "generalTitle": "观光公社参考时段",
+      "tipTitle": "参观小贴士",
+      "tips": [
+        "鱼店、餐馆与路边摊不一定采用同一时间表。",
+        "请向目标店铺确认节假日、固定休息日和售罄情况。",
+        "夜间到访不代表每个摊位都营业。"
       ],
-      mapCta: '在地图上查看位置',
+      "mapCta": "在地图上查看位置"
     },
-    food: {
-      title: '美食',
-      lead: '这是到访江陵中央市场的理由与亮点。整理了代表性菜品与市场美食角。（价格与菜单因摊位而异。）',
+    "food": {
+      "title": "购物与饮食",
+      "lead": "从鱼货到服装、日用品均可逛购；用餐前请单独确认餐馆菜单与供餐时间。"
     },
-    facilities: {
-      title: '设施·便利',
-      lead: '方便逛市场的各项基础便利信息。',
+    "facilities": {
+      "title": "设施·便利",
+      "lead": "方便逛市场的各项基础便利信息。"
     },
-    transport: {
-      title: '交通·停车',
-      lead: '市场位于江陵站附近，乘火车、巴士、市内公交都很方便。',
-      note: '确切的路线、班次与停车费请以访问时的官方信息为准。',
-      cards: [
+    "transport": {
+      "title": "交通·停车",
+      "lead": "请查询江陵站或客运站至金城路21号的实际路线。车站出口、路况和目标店铺会影响用时。",
+      "note": "确切的路线、班次与停车费请以访问时的官方信息为准。",
+      "cards": [
         {
-          title: '🚆 火车（KTX·SRT）',
-          desc: '从清凉里（首尔）等地乘 KTX/SRT 抵达江陵站。市场就在江陵站附近，可乘市内公交或步行前往（约步行 10 分钟，视路线与摊位而异）。',
+          "title": "列车",
+          "desc": "通过KORAIL查询前往江陵站的列车，再比较市场方向的公交、出租车与步行路线。"
         },
         {
-          title: '🚌 高速·市外巴士',
-          desc: '从东首尔、石溪等主要枢纽可乘巴士前往江陵综合巴士客运站，再转乘市内公交或出租车。',
+          "title": "长途客运",
+          "desc": "请向出发客运站查询目前开往江陵的班次，再安排到金城路21号的接驳。"
         },
         {
-          title: '🚌 市内公交·步行',
-          desc: '多条途经江陵市区的市内公交在市场对面附近设站，下车后步行即可到达市场入口。',
+          "title": "市内接驳",
+          "desc": "当前站点与发车信息请查江陵交通信息。地图上的市场坐标不代表每个摊位或保证可上下车的位置。"
         },
         {
-          title: '🅿️ 停车',
-          desc: '可使用附近的公共停车场与市场停车场。费用与车位情况请于江陵智能交通信息（its.gn.go.kr）实时查询。周末与节假日可能较拥挤。',
+          "title": "停车",
+          "desc": "官方旅游资料标示有停车设施。入口、收费与运营状态请查市交通信息及现场标牌。"
+        }
+      ]
+    },
+    "map": {
+      "title": "位置地图",
+      "lead": "",
+      "open": "在 Google 地图上查看"
+    },
+    "faq": {
+      "title": "常见问题",
+      "lead": "整理了访问前最常问的问题——营业时间、停车、交通等。",
+      "items": [
+        {
+          "q": "江陵中央市场几点营业？",
+          "a": "韩国观光公社英文资料列出08:30–21:00，并注明因店铺而异。近期韩文资料也说明营业时间和休息日各店不同。前往指定餐馆或摊位前，请确认当天营业和最后点单时间。"
         },
-      ],
+        {
+          "q": "地址与咨询电话是什么？",
+          "a": "21 Geumseong-ro, Gangneung-si · +82-33-648-2285 (KTO / city)"
+        },
+        {
+          "q": "从江陵站怎么去？",
+          "a": "通过KORAIL查询前往江陵站的列车，再比较市场方向的公交、出租车与步行路线。"
+        },
+        {
+          "q": "可以停车吗？",
+          "a": "官方旅游资料标示有停车设施。入口、收费与运营状态请查市交通信息及现场标牌。"
+        },
+        {
+          "q": "能买到什么？",
+          "a": "观光公社列出的商品包括鲜鱼与干鱼。当天货品、价格与保存方法请向商家询问。 这座常设市场除了食品，也售卖服装、韩服和日用品。"
+        }
+      ]
     },
-    map: {
-      title: '位置地图',
-      lead: '',
-      open: '在 Google 地图上查看',
+    "sources": {
+      "title": "信息来源",
+      "lead": "本指南为参考下列公共与官方资料撰写的非官方页面。",
+      "note": "官方旅游资料与地图于2026年10月29日核对。Google Maps评分4.0/5、17,130条评论为该日第三方快照，并非本指南收集的评价。033-648-2285是市政府与观光公社英文页列出的咨询电话；近期观光公社韩文页列出的商人会电话为033-648-4447。"
     },
-    faq: {
-      title: '常见问题',
-      lead: '整理了访问前最常问的问题——营业时间、停车、交通等。',
-      items: [
-        { q: '江陵中央市场的营业时间是什么时候？', a: '传统市场通常平日为约 09:00–21:00，但各摊位营业时间不同。确切时间请以现场为准。' },
-        { q: '有休市日吗？', a: '市场整体通常每天开放，但个别摊位与摊贩可能视情况休息。节假日期间部分摊位可能休息。' },
-        { q: '在哪里停车？', a: '可使用附近的公共停车场与市场停车场。费用与车位请于江陵智能交通信息（its.gn.go.kr）实时查询。' },
-        { q: '在哪里吃炸鸡块（닭강정）？', a: '市场美食巷内多家摊位售卖炸鸡块与街头小吃。各摊位酱料与菜单不同，建议慢慢逛巷子。' },
-        { q: '如何搭乘大众交通前往？', a: '市场位于江陵站（KTX/SRT）附近，多条市内公交在市场对面设站。从客运站可乘市内公交或出租车。' },
-        { q: '离江陵站多远？', a: '据称从江陵站步行约 10 分钟，但会因起点与路线而异。' },
-        { q: '需要预约吗？', a: '市场本身无需预约即可自由参观。团体用餐请向个别餐厅咨询。' },
-        { q: '冬季也营业吗？', a: '全年营业，但严寒或大雪等天气下部分摊位可能休息。' },
-        { q: '可以刷卡吗？', a: '多数摊位可刷卡，但部分摊贩偏好现金。备些零钱较方便。' },
-        { q: '可以携带宠物吗？', a: '市场内宠物进入因摊位而异，为卫生与安全请系好牵引绳并遵守礼仪。' },
-      ],
+    "footer": {
+      "brandTitle": "江陵中央市场",
+      "disclaimer": "本网站为非官方指南，营业时间、价格与休市等可能随现场情况变动。访问前请确认官方信息。",
+      "quickTitle": "快速链接",
+      "sourcesTitle": "信息来源",
+      "tagline": "非官方旅游指南 · 江陵市乡土传统市场",
+      "home": "首页"
     },
-    sources: {
-      title: '信息来源',
-      lead: '本指南为参考下列公共与官方资料撰写的非官方页面。',
-      note: '市场位置、坐标与评分参考公开的 Google 地图数据（同步于 2026 年 9 月）。营业时间与价格等可能随现场情况变动。',
-    },
-    footer: {
-      brandTitle: '江陵中央市场',
-      disclaimer: '本网站为非官方指南，营业时间、价格与休市等可能随现场情况变动。访问前请确认官方信息。',
-      quickTitle: '快速链接',
-      sourcesTitle: '信息来源',
-      tagline: '非官方旅游指南 · 江陵市乡土传统市场',
-      home: '首页',
-    },
-    weather: {
-      title: '实时天气',
-      lead: '江陵中央市场附近的当前天气、7 日预报与参观建议。逛街头美食巷前先查看。',
-      loading: '正在加载天气…',
-      note: '天气经同源 API 提供，仅供参考。实际访问请留意官方气象特报。',
-      risk: '注意',
-      outfit: '穿着建议',
-      plan: '参观安排',
-      items: '携带物品',
-      today: '今天',
-      plusDay: (n: number) => `+${n}天`,
-      curFeels: '体感',
-      curHumidity: '湿度',
-      curWind: '风',
-      curRain: '降水',
-      metaRain: '降水',
-      metaWind: '风',
-      metaUv: '紫外线',
-      fallback: '暂时无法获取天气，请稍后再试。',
-    },
+    "weather": {
+      "title": "天气预报",
+      "lead": "江陵中央市场附近的当前天气、7 日预报与参观建议。逛街头美食巷前先查看。",
+      "loading": "正在加载天气…",
+      "note": "市场附近的模型预报，并非现场观测或官方预警。时间为韩国标准时间。",
+      "risk": "注意",
+      "outfit": "穿着建议",
+      "plan": "参观安排",
+      "items": "携带物品",
+      "today": "今天",
+      "plusDay": (n: number) => `+${n}`,
+      "curFeels": "体感",
+      "curHumidity": "湿度",
+      "curWind": "风",
+      "curRain": "降水",
+      "metaRain": "降水",
+      "metaWind": "风",
+      "metaUv": "紫外线",
+      "fallback": "暂时无法获取天气，请稍后再试。"
+    }
   },
-  ja: {
-    nav: {
-      intro: '概要',
-      hours: '営業時間',
-      food: '食べ物',
-      transport: 'アクセス',
-      weather: '天気',
-      map: '地図',
-      faq: 'FAQ',
-      openMap: '地図を開く',
+  "ja": {
+    "nav": {
+      "intro": "概要",
+      "hours": "営業時間",
+      "food": "食べ物",
+      "transport": "アクセス",
+      "weather": "天気",
+      "map": "地図",
+      "faq": "FAQ",
+      "openMap": "地図を開く"
     },
-    hero: {
-      tag: '江原 江陵 · 伝統市場',
-      sub: '江陵市中心部の郷土伝統市場。甘じょっぱいダクガンジョン（から揚げのタレ絡め）や屋台グルメ通り、新鮮な農水産特産品で知られています。',
-      ctaHours: '営業時間を見る',
-      ctaMap: '地図を開く',
-      infoTitle: '基本情報',
-      labelAddress: '住所',
-      labelPhone: '電話',
-      labelRating: 'Google 評価',
-      labelHours: '一般的な営業時間',
-      labelLocation: '場所',
+    "hero": {
+      "tag": "江原 江陵 · 伝統市場",
+      "sub": "金城路21の常設市場と周辺の路地を巡りましょう。観光案内の参考時間と各店舗の時間を区別してください。",
+      "ctaHours": "営業時間を見る",
+      "ctaMap": "地図を開く",
+      "infoTitle": "基本情報",
+      "labelAddress": "住所",
+      "labelPhone": "市・KTO問合せ",
+      "labelRating": "Google 評価",
+      "labelHours": "観光公社の参考時間",
+      "labelLocation": "場所"
     },
-    hours: {
-      title: '営業時間',
-      lead: '検索で最もよく調べられる情報です。伝統市場は通常朝から夜まで営業しますが、店ごとの時間や休みは異なります。',
-      generalTitle: '一般的な営業時間',
-      tipTitle: '訪問のヒント',
-      tips: [
-        '屋台通りは夕方が一番にぎやかです。',
-        '連休などは一部の店が休むことがあるので事前確認を。',
-        '正確な営業時間は現地の案内板で確認してください。',
+    "hours": {
+      "title": "営業時間",
+      "lead": "金城路21の常設市場と周辺の路地を巡りましょう。観光案内の参考時間と各店舗の時間を区別してください。",
+      "generalTitle": "観光公社の参考時間",
+      "tipTitle": "訪問のヒント",
+      "tips": [
+        "鮮魚店、飲食店、屋台が同じ時間に営業するとは限りません。",
+        "祝日・定休日・売り切れは目当ての店に確認してください。",
+        "夜に訪れても全店が開いているとは限りません。"
       ],
-      mapCta: '地図で場所を確認',
+      "mapCta": "地図で場所を確認"
     },
-    food: {
-      title: '食べ物',
-      lead: '訪れる理由であり一番の見どころ。代表的なメニューと市場の食べ物コーナーをまとめました。（価格・メニューは店により異なります。）',
+    "food": {
+      "title": "買い物・食事",
+      "lead": "鮮魚から衣類、日用品まで見て回れます。食事は各店のメニューと提供時間を別に確認してください。"
     },
-    facilities: {
-      title: '施設・便利',
-      lead: '市場を楽に回るための基本的な便利情報です。',
+    "facilities": {
+      "title": "施設・便利",
+      "lead": "市場を楽に回るための基本的な便利情報です。"
     },
-    transport: {
-      title: 'アクセス・駐車',
-      lead: '江陵駅近くにあり、電車・バス・市内バスでアクセスしやすいです。',
-      note: '正確な路線・本数・駐車料金は訪問時に公式案内でご確認ください。',
-      cards: [
+    "transport": {
+      "title": "アクセス・駐車",
+      "lead": "江陵駅やバスターミナルから金城路21までの実際の経路を調べてください。出口・交通状況・目的の店で所要時間は変わります。",
+      "note": "正確な路線・本数・駐車料金は訪問時に公式案内でご確認ください。",
+      "cards": [
         {
-          title: '🚆 電車（KTX・SRT）',
-          desc: '清涼里（ソウル）などから KTX/SRT で江陵駅へ。市場は江陵駅近くで、市内バスか徒歩で移動できます（駅から徒歩約10分、ルートや店により異なります）。',
+          "title": "列車",
+          "desc": "KORAILで江陵駅への列車を確認し、市場へのバス・タクシー・徒歩経路を比較してください。"
         },
         {
-          title: '🚌 高速・市外バス',
-          desc: '東ソウル・石渓など主要ターミナルから江陵総合バスターミナル行きバスを利用。ターミナルから市内バス乗り継ぎかタクシーで移動します。',
+          "title": "都市間バス",
+          "desc": "出発ターミナルで現在の江陵行き便を確認し、到着後の金城路21までの移動も計画してください。"
         },
         {
-          title: '🚌 市内バス・徒歩',
-          desc: '江陵市内を走る多くの市内バス路線が市場近くに停まります。降車後、徒歩で市場入口へ。',
+          "title": "市内の移動",
+          "desc": "現在の停留所と発車情報は江陵市交通情報で確認してください。市場の座標は個々の店や確実な乗降場所を示すものではありません。"
         },
         {
-          title: '🅿️ 駐車',
-          desc: '近くの公共駐車場や市場駐車場を利用します。料金と空き状況は江陵スマート交通情報（its.gn.go.kr）でリアルタイム確認を。週末や連休は混むことがあります。',
+          "title": "駐車",
+          "desc": "公式観光案内は駐車可能としています。入口・料金・営業状況は市の交通情報と現地標識で確認してください。"
+        }
+      ]
+    },
+    "map": {
+      "title": "場所の地図",
+      "lead": "",
+      "open": "Google マップで大きく見る"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "lead": "訪問前によくある質問（営業時間・駐車・アクセスなど）をまとめました。",
+      "items": [
+        {
+          "q": "江陵中央市場の営業時間は？",
+          "a": "韓国観光公社の英語案内は08:30–21:00とし、店舗ごとに異なると明記しています。最近の韓国語案内も営業時間・休業日は店舗別としています。目当ての店に当日の営業とラストオーダーを確認してください。"
         },
-      ],
+        {
+          "q": "住所と問い合わせ先は？",
+          "a": "21 Geumseong-ro, Gangneung-si · +82-33-648-2285 (KTO / city)"
+        },
+        {
+          "q": "江陵駅からどう行きますか？",
+          "a": "KORAILで江陵駅への列車を確認し、市場へのバス・タクシー・徒歩経路を比較してください。"
+        },
+        {
+          "q": "駐車できますか？",
+          "a": "公式観光案内は駐車可能としています。入口・料金・営業状況は市の交通情報と現地標識で確認してください。"
+        },
+        {
+          "q": "何を買えますか？",
+          "a": "観光公社は鮮魚や干物を販売品として紹介しています。当日の品ぞろえ・価格・保存方法は販売店に確認してください。 食品のほか、衣類・韓服・雑貨も扱う常設市場です。"
+        }
+      ]
     },
-    map: {
-      title: '場所の地図',
-      lead: '',
-      open: 'Google マップで大きく見る',
+    "sources": {
+      "title": "情報源",
+      "lead": "このガイドは以下の公的・公式資料を参考にした非公式のページです。",
+      "note": "公式観光案内と地図は2026年10月29日に確認しました。Google Mapsの4.0/5・17,130件は同日の第三者情報で、本ガイドが収集した口コミではありません。033-648-2285は市と観光公社英語案内の問い合わせ先で、最近の韓国語案内の商人会番号は033-648-4447です。"
     },
-    faq: {
-      title: 'よくある質問',
-      lead: '訪問前によくある質問（営業時間・駐車・アクセスなど）をまとめました。',
-      items: [
-        { q: '江陵中央市場の営業時間は？', a: '伝統市場は通常、平日・週末とも約09:00–21:00まで営業しますが、店ごとの時間は異なります。正確な時間は現地で確認してください。' },
-        { q: '休みの日はありますか？', a: '市場全体は基本的に毎日開いていますが、個別の店や屋台は事情により休むことがあります。連休には一部が休む場合があります。' },
-        { q: '駐車場はどこですか？', a: '近くの公共駐車場や市場駐車場を利用します。料金と空きは江陵スマート交通情報（its.gn.go.kr）でリアルタイム確認を。' },
-        { q: 'ダクガンジョンはどこで食べられますか？', a: '市場の屋台通りの複数店でダクガンジョンや屋台スナックを販売しています。店によりタレ・メニューが異なるのでゆっくり回ってください。' },
-        { q: '公共交通でどう行きますか？', a: '江陵駅（KTX/SRT）近くにあり、多くの市内バス路線が市場近くに停まります。ターミナルからは市内バスかタクシーを利用してください。' },
-        { q: '江陵駅からどのくらいですか？', a: '江陵駅から徒歩約10分程度とされますが、出発点やルートにより異なります。' },
-        { q: '予約は必要ですか？', a: '市場自体は予約不要で自由に見学できます。団体食事などは各店舗へお問い合わせください。' },
-        { q: '冬も営業していますか？', a: '年中営業ですが、厳しい寒さや大雪などの天候で一部の店が休むことがあります。' },
-        { q: 'カードは使えますか？', a: 'ほとんどの店でカード可ですが、一部の屋台は現金を好むため、少額の現金があると便利です。' },
-        { q: 'ペット同伴は可能ですか？', a: '市場内のペット同伴は店により異なります。衛生・安全のためリードをつけるなどマナーを守ってください。' },
-      ],
+    "footer": {
+      "brandTitle": "江陵中央市場",
+      "disclaimer": "本サイトは非公式ガイドです。営業時間・価格・休みは現地の事情で変わることがあります。訪問前に公式案内をご確認ください。",
+      "quickTitle": "リンク",
+      "sourcesTitle": "情報源",
+      "tagline": "非公式旅行ガイド · 江陵市郷土伝統市場",
+      "home": "ホーム"
     },
-    sources: {
-      title: '情報源',
-      lead: 'このガイドは以下の公的・公式資料を参考にした非公式のページです。',
-      note: '市場の場所・座標・評価は公開された Google マップ データ（2026年9月同期）を参考にしています。営業時間や価格は現地で変動することがあります。',
-    },
-    footer: {
-      brandTitle: '江陵中央市場',
-      disclaimer: '本サイトは非公式ガイドです。営業時間・価格・休みは現地の事情で変わることがあります。訪問前に公式案内をご確認ください。',
-      quickTitle: 'リンク',
-      sourcesTitle: '情報源',
-      tagline: '非公式旅行ガイド · 江陵市郷土伝統市場',
-      home: 'ホーム',
-    },
-    weather: {
-      title: '天気（リアルタイム）',
-      lead: '江陵中央市場周辺の現在の天気と7日予報・訪問アドバイス。屋台グルメ通りを回る前に確認を。',
-      loading: '天気を読み込み中…',
-      note: '天気は同一オリジンのAPIから提供され、参考用です。訪問時は公式の気象情報をご確認ください。',
-      risk: '注意',
-      outfit: '服装',
-      plan: '訪問プラン',
-      items: '持ち物',
-      today: '今日',
-      plusDay: (n: number) => `+${n}日`,
-      curFeels: '体感',
-      curHumidity: '湿度',
-      curWind: '風',
-      curRain: '降水',
-      metaRain: '降水',
-      metaWind: '風',
-      metaUv: '紫外線',
-      fallback: '天気を一時的に取得できませんでした。後ほど再度お試しください。',
-    },
-  },
+    "weather": {
+      "title": "天気予報",
+      "lead": "江陵中央市場周辺の現在の天気と7日予報・訪問アドバイス。屋台グルメ通りを回る前に確認を。",
+      "loading": "天気を読み込み中…",
+      "note": "市場付近のモデル予報で、現地観測や公式警報ではありません。時刻は韓国標準時です。",
+      "risk": "注意",
+      "outfit": "服装",
+      "plan": "訪問プラン",
+      "items": "持ち物",
+      "today": "今日",
+      "plusDay": (n: number) => `+${n}`,
+      "curFeels": "体感",
+      "curHumidity": "湿度",
+      "curWind": "風",
+      "curRain": "降水",
+      "metaRain": "降水",
+      "metaWind": "風",
+      "metaUv": "紫外線",
+      "fallback": "天気を一時的に取得できませんでした。後ほど再度お試しください。"
+    }
+  }
 };
-
-// 언어별 콘텐츠 배열 (음식/시설)
 export const FOODS: Record<Locale, FoodItem[]> = {
-  ko: [
-    { name: '닭강정', en: 'Dakgangjeong', desc: '강릉 중앙시장을 대표하는 메뉴. 바삭한 닭튀김에 달콤짭짤한 양념을 버무린 길거리 간식으로, 먹자골목 여러 점포에서 만날 수 있습니다.' },
-    { name: '어묵고로케', en: 'Odeng Croquette', desc: '어묵이 들어간 고소한 고로케. 시장 산책 중 가볍게 즐기기 좋은 따뜻한 간식입니다.' },
-    { name: '호떡·붕어빵', en: 'Hotteok · Bungeoppang', desc: '겨울철 노점에서 자주 볼 수 있는 전통 디저트. 갓 구운 따뜻한 간식이 인기입니다.' },
-    { name: '떡볶이·순대·칼국수', en: 'Tteokbokki · Sundae · Kalguksu', desc: '시장 식당가와 포장마차에서 즐기는 서민 음식. 눈치 볼 것 없이 혼자서도 들르기 좋은 메뉴들입니다.' },
-    { name: '농수산 특산물', en: 'Local Produce & Seafood', desc: '강릉 인근 산물과 동해 산 seafood, 곤달비·오징어 등 지역 특산물을 살 수 있는 코너가 있습니다.' },
+  "ko": [
+    {
+      "name": "농수산물",
+      "en": "",
+      "desc": "한국관광공사는 생선·건어물 등 판매 품목을 안내합니다. 당일 품목·가격과 보관 방법은 판매점에 확인하세요."
+    },
+    {
+      "name": "의류·한복·생활잡화",
+      "en": "",
+      "desc": "먹거리 외에도 의류와 한복, 생활잡화를 둘러볼 수 있는 상설시장입니다."
+    },
+    {
+      "name": "식당·간식 고르기",
+      "en": "",
+      "desc": "원하는 음식은 개별 점포의 메뉴와 영업 여부를 확인하세요. 알레르기·재료·포장 및 주문 마감은 구매 전에 물어보세요."
+    }
   ],
-  en: [
-    { name: 'Dakgangjeong', en: 'Dakgangjeong', desc: "The market's signature: crispy fried chicken tossed in a sweet-and-savory glaze, sold at several stalls in the food alley." },
-    { name: 'Odeng Croquette', en: 'Odeng Croquette', desc: 'A savory croquette with fish cake inside — a warm, light snack perfect while strolling the market.' },
-    { name: 'Hotteok · Bungeoppang', en: 'Hotteok · Bungeoppang', desc: 'Traditional winter street desserts; freshly made warm snacks are popular at roadside stalls.' },
-    { name: 'Tteokbokki · Sundae · Kalguksu', en: 'Tteokbokki · Sundae · Kalguksu', desc: 'Everyday Korean comfort food found in market eateries and pojangmacha tents — easy to enjoy solo, no fuss.' },
-    { name: 'Local Produce & Seafood', en: 'Local Produce & Seafood', desc: 'A corner selling local Gangneung produce and East Sea seafood — gwondalbi (ferns), squid, and other regional specialties.' },
+  "en": [
+    {
+      "name": "Fresh and dried fish",
+      "en": "",
+      "desc": "KTO lists fresh fish and dried fish among the market’s products. Ask vendors about today’s stock, prices and safe storage."
+    },
+    {
+      "name": "Clothing, hanbok and daily goods",
+      "en": "",
+      "desc": "Beyond food shopping, the permanent market includes clothing, traditional clothing and general merchandise."
+    },
+    {
+      "name": "Choosing a meal or snack",
+      "en": "",
+      "desc": "Check the individual vendor’s menu and opening status. Ask about ingredients, allergens, takeaway and last orders before buying."
+    }
   ],
-  zh: [
-    { name: '炸鸡块', en: 'Dakgangjeong', desc: '市场的代表美食。酥脆炸鸡裹上甜辣酱汁的街头小吃，美食巷内多家摊位都有售。' },
-    { name: '鱼糕可乐饼', en: 'Odeng Croquette', desc: '内含鱼糕的香浓可乐饼，是逛市场时轻松享用的温热小吃。' },
-    { name: '核桃糕·鲤鱼饼', en: 'Hotteok · Bungeoppang', desc: '冬季路边摊常见传统甜点，刚出炉的温热小吃很受欢迎。' },
-    { name: '炒年糕·血肠·刀削面', en: 'Tteokbokki · Sundae · Kalguksu', desc: '市场餐馆与摊棚里的大众美食，一个人也能轻松光顾。' },
-    { name: '农水产特产', en: 'Local Produce & Seafood', desc: '设有售卖江陵附近农产与东海海鲜的角落，如蕨菜、鱿鱼等地方特产。' },
+  "zh": [
+    {
+      "name": "鲜鱼与干鱼",
+      "en": "",
+      "desc": "观光公社列出的商品包括鲜鱼与干鱼。当天货品、价格与保存方法请向商家询问。"
+    },
+    {
+      "name": "服装、韩服与日用杂货",
+      "en": "",
+      "desc": "这座常设市场除了食品，也售卖服装、韩服和日用品。"
+    },
+    {
+      "name": "挑选餐点与小吃",
+      "en": "",
+      "desc": "请查看各店菜单与营业状态。购买前询问食材、过敏原、外带和最后点单时间。"
+    }
   ],
-  ja: [
-    { name: 'ダクガンジョン', en: 'Dakgangjeong', desc: '市場の代名詞。サクッとしたから揚げに甘じょっぱいタレを絡めた屋台スナックで、屋台通りの複数店で販売。' },
-    { name: 'オデンコロッケ', en: 'Odeng Croquette', desc: '中に魚糕（おでん）入りの香ばしいコロッケ。市場散策中にぴったりの温かい軽食。' },
-    { name: 'ホットク・ボグンパン', en: 'Hotteok · Bungeoppang', desc: '冬の屋台でよく見る伝統スイーツ。焼きたての温かいお菓子が人気。' },
-    { name: 'トッポギ・スンデ・カルグクス', en: 'Tteokbokki · Sundae · Kalguksu', desc: '市場の食堂やポジャンマチャ（屋台）で楽しむ庶民料理。一人でも気軽に立ち寄れます。' },
-    { name: '農水産特産品', en: 'Local Produce & Seafood', desc: '江陵近郊の農産物や日本海の魚介、ゴンドゥル（蕨）やイカなど地方特産品を扱うコーナーがあります。' },
-  ],
+  "ja": [
+    {
+      "name": "鮮魚・干物",
+      "en": "",
+      "desc": "観光公社は鮮魚や干物を販売品として紹介しています。当日の品ぞろえ・価格・保存方法は販売店に確認してください。"
+    },
+    {
+      "name": "衣類・韓服・日用品",
+      "en": "",
+      "desc": "食品のほか、衣類・韓服・雑貨も扱う常設市場です。"
+    },
+    {
+      "name": "食事・軽食を選ぶ",
+      "en": "",
+      "desc": "各店のメニューと営業状況を確認してください。購入前に食材・アレルギー・持ち帰り・ラストオーダーを尋ねましょう。"
+    }
+  ]
 };
-
 export const FACILITIES: Record<Locale, FacilityItem[]> = {
-  ko: [
-    { icon: '🅿️', name: '주차', desc: '인근 공영·시장 주차장 이용. 요금과 운영 상태는 강릉시 교통정보(its.gn.go.kr)를 확인하세요.' },
-    { icon: '🚻', name: '화장실', desc: '시장 내·외부 공중화장실 이용 가능.' },
-    { icon: '🍢', name: '먹자골목', desc: '닭강정·노점 간식이 모여 있는 핵심 동선.' },
-    { icon: '🛒', name: '특산물 코너', desc: '농수산·가공 특산물을 파는 점포들이 모여 있습니다.' },
-    { icon: '💳', name: '결제', desc: '대부분 카드 결제 가능. 일부 노점은 현금을 선호하니 소액 현금을 준비하면 좋습니다.' },
-    { icon: '♿', name: '이동 편의', desc: '평지 형태의 시장으로 휠체어·유모차 이동이 비교적 수월합니다.' },
+  "ko": [
+    {
+      "icon": "🅿️",
+      "name": "주차",
+      "desc": "공식 관광안내에 주차 가능으로 표시되어 있습니다. 실제 주차장 진입로·요금·운영 상태는 강릉시 교통정보와 현장 표지판을 확인하세요."
+    },
+    {
+      "icon": "ℹ️",
+      "name": "점포에 확인",
+      "desc": "결제·화장실 위치·계단 없는 출입·반려동물 규정은 필요한 점포와 시설에 직접 확인하세요."
+    }
   ],
-  en: [
-    { icon: '🅿️', name: 'Parking', desc: 'Use nearby public or market parking. Check fees and status on Gangneung transport info (its.gn.go.kr).' },
-    { icon: '🚻', name: 'Restrooms', desc: 'Public restrooms available inside and around the market.' },
-    { icon: '🍢', name: 'Food alley', desc: 'The core route where dakgangjeong and street snacks gather.' },
-    { icon: '🛒', name: 'Specialty corner', desc: 'Stores selling farm, seafood, and processed local specialties.' },
-    { icon: '💳', name: 'Payment', desc: 'Most stalls accept cards; some vendors prefer cash, so small cash helps.' },
-    { icon: '♿', name: 'Mobility', desc: 'The market is flat, so wheelchairs and strollers move relatively easily.' },
+  "en": [
+    {
+      "icon": "🅿️",
+      "name": "Parking",
+      "desc": "The official tourism listing indicates parking is available. Check the actual entrance, fee and operating status through city transport information and local signs."
+    },
+    {
+      "icon": "ℹ️",
+      "name": "Ask the vendor",
+      "desc": "Ask your chosen shop about payment, nearby restrooms, step-free access and pet rules."
+    }
   ],
-  zh: [
-    { icon: '🅿️', name: '停车', desc: '可使用附近的公共或市场停车场。费用与状态请于江陵交通信息（its.gn.go.kr）查询。' },
-    { icon: '🚻', name: '洗手间', desc: '市场内外均设有公共洗手间。' },
-    { icon: '🍢', name: '美食巷', desc: '炸鸡块与路边摊小吃汇集的主要动线。' },
-    { icon: '🛒', name: '特产角', desc: '聚集贩卖农水产与加工特产的店铺。' },
-    { icon: '💳', name: '支付', desc: '多数摊位可刷卡；部分摊贩偏好现金，备些零钱较方便。' },
-    { icon: '♿', name: '行动便利', desc: '市场为平地，轮椅与婴儿车移动相对容易。' },
+  "zh": [
+    {
+      "icon": "🅿️",
+      "name": "停车",
+      "desc": "官方旅游资料标示有停车设施。入口、收费与运营状态请查市交通信息及现场标牌。"
+    },
+    {
+      "icon": "ℹ️",
+      "name": "向店铺确认",
+      "desc": "支付方式、洗手间位置、无台阶通道与宠物规定，请向目标店铺或设施确认。"
+    }
   ],
-  ja: [
-    { icon: '🅿️', name: '駐車場', desc: '近くの公共駐車場や市場駐車場を利用。料金と状況は江陵交通情報（its.gn.go.kr）で。' },
-    { icon: '🚻', name: 'トイレ', desc: '市場内・外に公共トイレがあります。' },
-    { icon: '🍢', name: '屋台通り', desc: 'ダクガンジョンや屋台スナックが集まる主要動線。' },
-    { icon: '🛒', name: '特産品コーナー', desc: '農水産・加工特産品を扱う店が集まっています。' },
-    { icon: '💳', name: '決済', desc: 'ほとんどの店でカード可。一部屋台は現金を好むため少額現金があると便利。' },
-    { icon: '♿', name: '移動', desc: '市場は平坦なので車いすやベビーカーも比較的動きやすいです。' },
-  ],
+  "ja": [
+    {
+      "icon": "🅿️",
+      "name": "駐車",
+      "desc": "公式観光案内は駐車可能としています。入口・料金・営業状況は市の交通情報と現地標識で確認してください。"
+    },
+    {
+      "icon": "ℹ️",
+      "name": "店舗に確認",
+      "desc": "支払い・トイレの位置・段差のない出入り・ペットの規則は利用する店や施設に確認してください。"
+    }
+  ]
 };
-
-// 언어별 메타 설명 (TDK 기본값)
-export const META_DESC: Record<Locale, string> = {
-  ko: '강릉 중앙시장(강원특별자치도 강릉시 금성로 21) 비공식 여행 가이드. 영업시간·먹거리(닭강정)·주차·대중교통·실시간 날씨를 한눈에 안내합니다.',
-  en: 'Gangneung Jungang Market (Gangneung, Gangwon) unofficial travel guide — hours, food (dakgangjeong), parking, transport, and live weather at a glance.',
-  zh: '江陵中央市场（江原 江陵）非官方旅游指南：营业时间、美食（炸鸡块）、停车、交通与实时天气一目了然。',
-  ja: '江陵中央市場（江原 江陵）非公式旅行ガイド。営業時間・食べ物（ダクガンジョン）・駐車・アクセス・天気をまとめて案内。',
+export const META_DESC: Record<Locale,string> = {
+ko:'강릉중앙시장 금성로 21 위치와 지도, 한국관광공사 참고 영업시간 08:30–21:00, 점포별 휴무 확인, 장보기·주차·교통·날씨 안내. 독립 비공식 가이드.',
+en:'Plan Gangneung Jungang Market at 21 Geumseong-ro: KTO reference hours 08:30–21:00, shop-specific closures, shopping, map, parking and weather.',
+zh:'江陵中央市场金城路21号地图与参观指南：观光公社参考时段08:30–21:00，各店营业和休息日不同。附购物、停车、交通与天气信息。',
+ja:'江陵中央市場・金城路21の地図と訪問案内。観光公社の参考時間08:30–21:00、店舗別の営業・休業、買い物・駐車・交通・天気を確認。'
 };
-
-// 기본 영업시간 문구는 언어별로 표기만 다르게 (사실은 config.HOURS)
-export const HOURS_DAILY: Record<Locale, string> = {
-  ko: '평일·주말 09:00–21:00 (점포마다 상이)',
-  en: 'Mon–Sun 09:00–21:00 (varies by stall)',
-  zh: '周一至周日 09:00–21:00（因摊位而异）',
-  ja: '月〜日 09:00–21:00（店により異なる）',
+export const HOURS_DAILY: Record<Locale,string> = {
+  "ko": "08:30–21:00 · 한국관광공사 참고 시간, 점포별 상이",
+  "en": "08:30–21:00 · KTO reference, varies by shop",
+  "zh": "08:30–21:00 · 韩国观光公社参考，各店不同",
+  "ja": "08:30–21:00 · 韓国観光公社の参考時間、店舗別"
 };
-export const HOURS_NOTE: Record<Locale, string> = {
-  ko: '전통시장은 통상 오전부터 야간까지 운영하나, 점포별 영업시간과 휴무는 다를 수 있습니다. 방문 전 현장 또는 공식 안내를 확인하세요.',
-  en: 'Traditional markets usually run from morning to night, but stall hours and closures can vary. Check on-site or official info before visiting.',
-  zh: '传统市场通常从早开到晚，但各摊位营业时间与休市可能不同。访问前请确认现场或官方信息。',
-  ja: '伝統市場は通常朝から夜まで営業しますが、店ごとの時間や休みは異なります。訪問前に現地か公式案内をご確認ください。',
+export const HOURS_NOTE: Record<Locale,string> = {
+  "ko": "한국관광공사 영문 안내는 08:30–21:00를 제시하지만 점포마다 다르다고 명시합니다. 최근 한국어 안내도 영업시간·휴무가 점포별로 다르다고 설명합니다. 특정 식당이나 노점을 찾는다면 해당 점포에 당일 영업과 마지막 주문 시간을 확인하세요.",
+  "en": "Korea Tourism Organization’s English listing gives 08:30–21:00 with shop-to-shop variation. Its recent Korean listing also says hours and rest days vary by shop. Confirm same-day opening and last orders with the specific stall or restaurant you want to visit.",
+  "zh": "韩国观光公社英文资料列出08:30–21:00，并注明因店铺而异。近期韩文资料也说明营业时间和休息日各店不同。前往指定餐馆或摊位前，请确认当天营业和最后点单时间。",
+  "ja": "韓国観光公社の英語案内は08:30–21:00とし、店舗ごとに異なると明記しています。最近の韓国語案内も営業時間・休業日は店舗別としています。目当ての店に当日の営業とラストオーダーを確認してください。"
+};
+export const PRIVACY: Record<Locale,string> = {
+  "ko": "독립 비상업 관광·문화 정보 가이드입니다. Google Analytics는 분석 동의 후 로드되며 선택은 이 브라우저에 저장됩니다. Google 지도는 동의 배너와 별도로 연결 정보를 처리할 수 있습니다. Cloudflare는 호스팅·보안·연결 데이터를 처리합니다. 날씨는 서버가 시장의 고정 좌표로 요청합니다. 예약·결제는 제공하지 않습니다.",
+  "en": "An independent noncommercial tourism and cultural information guide. Google Analytics loads after analytics acceptance; your choice is stored in this browser. Google Maps may process connection data separately from that banner. Cloudflare processes hosting, security and connection data. The server requests weather for the market’s fixed coordinates. This site provides no booking or payment service.",
+  "zh": "独立非商业旅游与文化信息指南。Google Analytics在同意分析后加载，选择保存在此浏览器。Google地图可能独立于该提示处理连接数据。Cloudflare处理托管、安全与连接数据。服务器使用市场固定坐标请求天气。本网站不提供预订或付款服务。",
+  "ja": "独立した非商業の観光・文化情報ガイドです。Google Analyticsは分析への同意後に読み込み、選択をこのブラウザーに保存します。Googleマップは同意表示と別に接続データを処理する場合があります。Cloudflareはホスティング・安全・接続データを処理します。サーバーが市場の固定座標で天気を取得します。予約・決済サービスはありません。"
 };

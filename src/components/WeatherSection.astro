@@ -13,11 +13,11 @@ const t = ui[locale].weather;
     <h2 class="section-title">{t.title}</h2>
     <p class="section-lead">{t.lead}</p>
 
-    <div id="weather-root" class="weather-root">
+    <div id="weather-root" class="weather-root" data-locale={locale}>
       <div class="card weather-loading">{t.loading}</div>
     </div>
 
-    <p class="muted small">{t.note}</p>
+    <p class="muted small">{t.note} <a href="https://open-meteo.com/">{{ko:'Open-Meteo 기상 데이터',en:'Weather data by Open-Meteo',zh:'天气数据：Open-Meteo',ja:'天気データ：Open-Meteo'}[locale]}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://open-meteo.com/en/docs#data_sources">{{ko:'예보 모델 출처',en:'Model sources',zh:'预报模型来源',ja:'予報モデルの出典'}[locale]}</a></p>
   </div>
 </section>
 
@@ -38,7 +38,7 @@ const t = ui[locale].weather;
   }
 </style>
 
-<script define:vars={{ locale }}>
+<script>
   import {
     wmoLabel,
     kmhToBeaufort,
@@ -49,7 +49,7 @@ const t = ui[locale].weather;
   } from '../lib/weather';
   import { ui, type Locale } from '../i18n';
 
-  const L = locale;
+  const L = (document.getElementById('weather-root')?.dataset.locale ?? 'ko') as Locale;
   const TW = ui[L].weather;
   const root = document.getElementById('weather-root');
   if (root) {
@@ -96,7 +96,7 @@ const t = ui[locale].weather;
             <span class="day-meta">${TW.metaRain} ${d.precipitation_probability_max}% · ${TW.metaWind} ${beaufortLabel(
             d.wind_speed_10m_max,
             L
-          )}(${kmhToBeaufort(d.wind_speed_10m_max)})) · ${TW.metaUv} ${uvLabel(
+          )} (${kmhToBeaufort(d.wind_speed_10m_max)}) · ${TW.metaUv} ${uvLabel(
             L,
             d.uv_index_max
           )}</span>
@@ -141,7 +141,7 @@ const t = ui[locale].weather;
   }
 </script>
 
-<style>
+<style is:global>
   .current {
     display: flex;
     justify-content: space-between;

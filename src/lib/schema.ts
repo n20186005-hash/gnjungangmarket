@@ -1,12 +1,12 @@
 // JSON-LD 구조화 데이터 빌더. 모든 실체 사실은 src/config.ts(ATTRACTION)에서 가져옵니다.
-import { ATTRACTION, HOURS, DOMAIN } from '../config';
+import { ATTRACTION, DOMAIN } from '../config';
 import { siteName, ui, localizedPath, type Locale, type FaqItem } from '../i18n';
 
 export function marketJsonLd(): Record<string, unknown> {
-  const { geo, rating, reviewCount } = ATTRACTION;
+  const { geo } = ATTRACTION;
   return {
     '@context': 'https://schema.org',
-    '@type': ['TouristAttraction', 'LocalBusiness', 'TouristDestination'],
+    '@type': 'TouristAttraction',
     '@id': 'https://gnjungangmarket.com/#market',
     name: `${ATTRACTION.nameKo} (${ATTRACTION.nameEn})`,
     alternateName: ATTRACTION.alternateName,
@@ -14,42 +14,17 @@ export function marketJsonLd(): Record<string, unknown> {
     url: 'https://gnjungangmarket.com/',
     image: 'https://gnjungangmarket.com/brand/og-card.svg',
     telephone: ATTRACTION.telephone,
-    priceRange: '₩',
     address: {
       '@type': 'PostalAddress',
       streetAddress: ATTRACTION.address.streetEn,
       addressLocality: ATTRACTION.address.city,
       addressRegion: ATTRACTION.address.region,
-      postalCode: ATTRACTION.address.postalCode,
       addressCountry: 'KR',
     },
     geo: {
       '@type': 'GeoCoordinates',
       latitude: geo.latitude,
       longitude: geo.longitude,
-    },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: [
-          'Monday',
-          'Tuesday',
-          'Wednesday',
-          'Thursday',
-          'Friday',
-          'Saturday',
-          'Sunday',
-        ],
-        opens: HOURS.opens,
-        closes: HOURS.closes,
-      },
-    ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: rating,
-      reviewCount,
-      bestRating: 5,
-      worstRating: 1,
     },
     sameAs: [ATTRACTION.mapsUrl],
   };

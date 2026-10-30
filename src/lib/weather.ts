@@ -1,6 +1,6 @@
 // 날씨 표시 전용 헬퍼. 브라우저(WeatherSection 클라이언트 스크립트)와
 // 공유될 수 있도록 DOM·네트워크에 의존하지 않는 순수 함수로 작성합니다.
-// 업스트림 제공처(Open-Meteo)는 코드 주석 외에 사용자 화면에 노출되지 않습니다.
+// Weather attribution is visible beside the forecast.
 import type { Locale } from '../i18n';
 
 export interface WeatherNow {
@@ -122,6 +122,7 @@ export interface Advice {
 // 언어별 조건부 문구
 const T = {
   risk: {
+    ice: {ko:'어는비로 지면에 얼음이 생길 수 있습니다. 미끄럼에 주의하고 이동 전 현지 안전 안내를 확인하세요.',en:'Freezing rain may ice surfaces. Watch for slippery paths and check local safety advice before travelling.',zh:'冻雨可能造成地面结冰。小心湿滑，出行前查看当地安全提示。',ja:'凍雨で路面が凍結するおそれがあります。滑りやすい道に注意し、移動前に現地の安全情報を確認してください。'},
     thunder: { ko: '천둥·번개가 동반되는 날씨입니다. 노상 체류를 줄이고 건물 안에서 안전을 확인하세요.', en: 'Thunderstorms expected — limit time outdoors and stay safe inside.', zh: '有雷暴，请减少在户外停留，待在建筑物内确保安全。', ja: '雷を伴います。屋外での滞在を控え、建物内で安全を確保してください。' },
     rain: { ko: '강한 비가 예상됩니다. 미끄럼과 침수 구간을 조심하세요.', en: 'Heavy rain expected — watch for slips and flooded spots.', zh: '预计有大雨，小心地滑与积水路段。', ja: '強い雨の見込み。滑りや冠水にご注意ください。' },
     wind: { ko: '바람이 매우 강합니다. 우산 날림과 간판·비닐 위험에 유의하세요.', en: 'Very strong wind — beware of blown umbrellas and loose signs/tarps.', zh: '风非常大，注意雨伞被吹翻及招牌、塑料布危险。', ja: '非常に強い風。傘の裏返しや看板・ビニールの危険に注意。' },
@@ -166,10 +167,15 @@ export function buildAdvice(w: WeatherPayload | null, locale: Locale): Advice {
   const tMin = today?.temperature_2m_min ?? now.temperature_2m;
   const uv = today?.uv_index_max ?? 0;
   const code = now.weather_code;
-  const isThunder = code >= 95;
+  const dayCode = today?.weather_code ?? code;
+  const isThunder = [95,96,99].includes(code) || [95,96,99].includes(dayCode);
+  const wetCode = (c: number) => (c >= 51 && c <= 67) || (c >= 80 && c <= 82) || [95,96,99].includes(c);
+  const strongRain = [65,82].includes(code) || [65,82].includes(dayCode);
+  const freezingRain = [56,57,66,67].includes(code) || [56,57,66,67].includes(dayCode);
 
   if (isThunder) advice.risk.push(T.risk.thunder[L]);
-  if (rainProb >= 70 || (code >= 65 && code <= 67)) advice.risk.push(T.risk.rain[L]);
+  if (strongRain) advice.risk.push(T.risk.rain[L]);
+  if (freezingRain) advice.risk.push(T.risk.ice[L]);
   if (maxBeaufort >= 8) advice.risk.push(T.risk.wind[L]);
   if (tMax >= 33) advice.risk.push(T.risk.heat[L]);
   if (tMin <= -10) advice.risk.push(T.risk.cold[L]);
@@ -179,12 +185,12 @@ export function buildAdvice(w: WeatherPayload | null, locale: Locale): Advice {
   if (tMax >= 28) advice.outfit.push(T.outfit.hot[L]);
   if (beaufort >= 6) advice.outfit.push(T.outfit.windy[L]);
 
-  if (rainNow || rainProb >= 50) advice.plan.push(T.plan.rain[L]);
+  if (rainNow || rainProb >= 50 || wetCode(code) || wetCode(dayCode)) advice.plan.push(T.plan.rain[L]);
   else advice.plan.push(T.plan.fine[L]);
   if (uv >= 6) advice.plan.push(T.plan.uv[L]);
   if (tMax <= 5) advice.plan.push(T.plan.cold[L]);
 
-  if (rainNow || rainProb >= 40) advice.items.push(T.items.rain[L]);
+  if (rainNow || rainProb >= 40 || wetCode(code) || wetCode(dayCode)) advice.items.push(T.items.rain[L]);
   if (uv >= 3) advice.items.push(T.items.uv[L]);
   if (beaufort >= 5) advice.items.push(T.items.wind[L]);
   if (tMax >= 25 || tMin <= 0) advice.items.push(T.items.water[L]);

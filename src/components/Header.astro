@@ -6,6 +6,7 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
+const a={ko:['강릉중앙시장 가이드 홈','주요 메뉴','언어'],en:['Gangneung Jungang Market guide home','Main navigation','Language'],zh:['江陵中央市场指南首页','主导航','语言'],ja:['江陵中央市場ガイドのホーム','メインナビゲーション','言語']}[locale];
 
 const langNames: Record<Locale, string> = {
   ko: '한국어',
@@ -17,11 +18,11 @@ const langNames: Record<Locale, string> = {
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href={localizedPath(locale)} aria-label="Gangneung Jungang Market guide home">
+    <a class="brand" href={localizedPath(locale)} aria-label={a[0]}>
       <img src="/icon.svg" width="34" height="34" alt="" />
       <span>강릉중앙시장 <small>가이드</small></span>
     </a>
-    <nav class="nav" aria-label="주요 메뉴">
+    <nav class="nav" aria-label={a[1]}>
       <a href={`#intro`}>{ui[locale].nav.intro}</a>
       <a href={`#hours`}>{ui[locale].nav.hours}</a>
       <a href={`#food`}>{ui[locale].nav.food}</a>
@@ -36,7 +37,8 @@ const langNames: Record<Locale, string> = {
         rel="noopener noreferrer">{ui[locale].nav.openMap}</a
       >
     </nav>
-    <div class="lang-switch" role="group" aria-label="Language">
+    <details class="mobile-nav"><summary>{locale==='ko'?'메뉴':locale==='zh'?'菜单':locale==='ja'?'メニュー':'Menu'}</summary><nav aria-label={a[1]}>{['intro','hours','food','transport','weather','map','faq'].map(key=><a href={`#${key}`}>{ui[locale].nav[key as keyof typeof ui.ko.nav]}</a>)}</nav></details>
+    <div class="lang-switch" role="group" aria-label={a[2]}>
       {
         locales.map((l) => (
           <a
@@ -54,6 +56,9 @@ const langNames: Record<Locale, string> = {
 </header>
 
 <style>
+  .mobile-nav {display:none;}
+  .mobile-nav nav {display:grid;gap:.6rem;padding:1rem;background:var(--color-brand-dark);position:absolute;left:1rem;right:1rem;}
+  .mobile-nav a {color:white;}
   .site-header {
     position: sticky;
     top: 0;
@@ -131,6 +136,9 @@ const langNames: Record<Locale, string> = {
     background: #f0b659 !important;
   }
   @media (max-width: 980px) {
+    .header-inner {flex-wrap:wrap;padding-block:.6rem;}
+    .mobile-nav {display:block;}
+    .nav {display:none;}
     .nav a:not(.nav-map) {
       display: none;
     }

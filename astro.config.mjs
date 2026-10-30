@@ -18,6 +18,7 @@ export default defineConfig({
   integrations: site
     ? [
         sitemap({
+          filter: url => !/\/404(?:\.html|\/)?$/.test(new URL(url).pathname),
           i18n: {
             defaultLocale: 'ko',
             locales: { ko: 'ko-KR', en: 'en', zh: 'zh-CN', ja: 'ja' },

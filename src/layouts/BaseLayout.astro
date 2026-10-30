@@ -69,17 +69,17 @@ const langs = hreflangMap();
 
     {
       schemas.map((s) => (
-        <script type="application/ld+json" set:html={JSON.stringify(s)} />
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />
       ))
     }
   </head>
   <body>
     <Header locale={locale} />
-    <main>
+    <main id="guide-main" tabindex="-1">
       <slot />
     </main>
     <Footer locale={locale} />
-    <CookieConsent />
+    <CookieConsent locale={locale} />
 
     <script is:inline>
       if ('serviceWorker' in navigator) {

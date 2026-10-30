@@ -1,6 +1,6 @@
 ---
 import { ATTRACTION, SOURCES, SITE_NAME } from '../config';
-import { ui, localizedPath, type Locale } from '../i18n';
+import { ui, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -15,9 +15,9 @@ const t = ui[locale].footer;
       <h3>{t.brandTitle}</h3>
       <p class="muted">
         {ATTRACTION.address.street}<br />
-        전화 <a href={`tel:${ATTRACTION.telephone}`}>{ATTRACTION.telephoneDisplay}</a
+        {ui[locale].hero.labelPhone} <a href={`tel:${ATTRACTION.telephone}`}>{ATTRACTION.telephoneDisplay}</a
         ><br />
-        구글 평점 {ATTRACTION.rating}점 · {ATTRACTION.reviewCount.toLocaleString()}개 후기
+        Google Maps · 4.0 / 5 · 17,130 (2026-10-29)
       </p>
       <p class="muted small">{t.disclaimer}</p>
     </div>

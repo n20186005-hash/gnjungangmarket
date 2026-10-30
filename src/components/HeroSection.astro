@@ -1,5 +1,5 @@
 ---
-import { ATTRACTION, HOURS } from '../config';
+import { ATTRACTION } from '../config';
 import { ui, HOURS_DAILY, type Locale } from '../i18n';
 
 interface Props {
@@ -13,7 +13,7 @@ const t = ui[locale];
   <div id="intro" class="container hero-inner">
     <div class="hero-copy">
       <span class="tag">{t.hero.tag}</span>
-      <h1>{ATTRACTION.nameKo} <span class="en">({ATTRACTION.nameEn})</span></h1>
+      <h1>{{ko:ATTRACTION.nameKo,en:ATTRACTION.nameEn,zh:'江陵中央市场',ja:'江陵中央市場'}[locale]} <span class="en">({locale==='ko'?ATTRACTION.nameEn:ATTRACTION.nameKo})</span></h1>
       <p class="hero-sub">{t.hero.sub}</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#hours">{t.hero.ctaHours}</a>
@@ -31,7 +31,7 @@ const t = ui[locale];
       <dl>
         <div>
           <dt>{t.hero.labelAddress}</dt>
-          <dd>{ATTRACTION.address.street}</dd>
+          <dd>{locale==='ko'?ATTRACTION.address.street:ATTRACTION.address.streetEn}</dd>
         </div>
         <div>
           <dt>{t.hero.labelPhone}</dt>
@@ -39,7 +39,7 @@ const t = ui[locale];
         </div>
         <div>
           <dt>{t.hero.labelRating}</dt>
-          <dd>{ATTRACTION.rating}점 · {ATTRACTION.reviewCount.toLocaleString()}개 후기</dd>
+          <dd><a href={ATTRACTION.mapsUrl}>4.0 / 5 · 17,130 · Google Maps (2026-10-29)</a></dd>
         </div>
         <div>
           <dt>{t.hero.labelHours}</dt>

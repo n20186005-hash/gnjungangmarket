@@ -1,6 +1,6 @@
 ---
-import { SOURCES, ATTRACTION } from '../config';
-import { ui, type Locale } from '../i18n';
+import { SOURCES } from '../config';
+import { ui, PRIVACY, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
@@ -25,11 +25,12 @@ const t = ui[locale].sources;
         ))
       }
     </ul>
-    <p class="muted small">{t.note}</p>
+    <p class="muted small">{t.note}</p><h3 id="privacy">{locale==='ko'?'개인정보 안내':locale==='zh'?'隐私说明':locale==='ja'?'プライバシー':'Privacy'}</h3><p>{PRIVACY[locale]}</p><p><button type="button" data-privacy-open class="privacy-settings">{{ko:'개인정보 설정',en:'Privacy settings',zh:'隐私设置',ja:'プライバシー設定'}[locale]}</button> <span id="privacy-current" aria-live="polite"></span></p><p><a href="https://policies.google.com/privacy">Google privacy</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy</a></p>
   </div>
 </section>
 
 <style>
+  .privacy-settings {cursor:pointer;border:1px solid currentColor;border-radius:.5rem;padding:.5rem .8rem;background:transparent;color:var(--color-brand-dark);text-decoration:underline;}
   .source-list {
     list-style: none;
     padding: 0;
