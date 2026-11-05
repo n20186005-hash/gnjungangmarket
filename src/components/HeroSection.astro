@@ -24,6 +24,9 @@ const t = ui[locale];
           rel="noopener noreferrer">{t.hero.ctaMap}</a
         >
       </div>
+      <figure class="market-photo">
+        <img src="/images/gangneung-jungang-market-01.jpg" alt="Gangneung Jungang Market entrance and market sign" width="960" height="720" fetchpriority="high" />
+      </figure>
     </div>
 
     <aside class="info-card" aria-label={t.hero.infoTitle}>
@@ -55,6 +58,8 @@ const t = ui[locale];
 </section>
 
 <style>
+  .market-photo { margin: 1.5rem 0 0; border-radius: 1rem; overflow: hidden; }
+  .market-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
   .hero {
     background: linear-gradient(135deg, var(--color-brand) 0%, var(--color-brand-dark) 100%);
     color: #fff;

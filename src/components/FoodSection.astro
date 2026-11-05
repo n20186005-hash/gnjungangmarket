@@ -13,6 +13,10 @@ const meta = ui[locale].food;
   <div class="container">
     <h2 class="section-title">{meta.title}</h2>
     <p class="section-lead">{meta.lead}</p>
+    <div class="market-photos">
+      <img src="/images/gangneung-jungang-market-food.jpg" alt="Prepared food at Gangneung Jungang Market" width="960" height="640" loading="lazy" />
+      <img src="/images/gangneung-jungang-market-02.jpg" alt="Shoppers walking through Gangneung Jungang Market" width="960" height="720" loading="lazy" />
+    </div>
     <div class="food-grid">
       {
         foods.map((f) => (
@@ -28,6 +32,9 @@ const meta = ui[locale].food;
 </section>
 
 <style>
+  .market-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; margin-bottom: 1.4rem; }
+  .market-photos img { display: block; width: 100%; height: 260px; object-fit: cover; border-radius: 0.9rem; }
+  @media (max-width: 600px) { .market-photos { grid-template-columns: 1fr; } }
   .food-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
