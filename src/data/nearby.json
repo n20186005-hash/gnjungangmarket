@@ -71,7 +71,32 @@
     "walkingFromMarket": true,
     "beach": false,
     "operatorSource": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1333203880000&ctptUid=13898859677477300996",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "임영로 쪽 관아 입구",
+        "마당 정면의 관아 건물",
+        "측면에서 처마와 담장을 본 뒤 출구"
+      ],
+      "en": [
+        "Government compound entrance from Imyeong-ro",
+        "Main hall across the courtyard",
+        "Side view of eaves and walls, then exit"
+      ],
+      "zh": [
+        "临瀛路侧官衙入口",
+        "穿过院落看正堂",
+        "从侧面看屋檐与围墙后离开"
+      ],
+      "ja": [
+        "臨瀛路側の官衙入口",
+        "中庭を渡って正面の建物へ",
+        "横から軒と塀を見て出口へ"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "gangneung-wolhwageori",
@@ -106,7 +131,12 @@
       "zh": "全天开放",
       "ja": "常時開放"
     },
-    "fee": null,
+    "fee": {
+      "ko": "보행로 무료",
+      "en": "Free access to the pedestrian path",
+      "zh": "步道免费通行",
+      "ja": "遊歩道は無料"
+    },
     "operator": null,
     "width": 940,
     "height": 625,
@@ -140,7 +170,32 @@
       "en": "Gangneung City commissioned rail restoration and landscaping work on Wolhwa Street.",
       "zh": "江陵市政府负责发包月花街旧铁道修复和景观工程。",
       "ja": "江陵市は月花通りの旧線路復元と造園工事を発注しました。"
-    }
+    },
+    "steps": {
+      "ko": [
+        "중앙시장 쪽 월화거리 입구",
+        "옛 철길 방향을 따라 난 보행로",
+        "남대천 쪽에서 시장으로 돌아오기"
+      ],
+      "en": [
+        "Wolhwa Street entrance beside the market",
+        "Pedestrian corridor along the old railway",
+        "Return towards the market from the Namdaecheon side"
+      ],
+      "zh": [
+        "中央市场旁的月花街入口",
+        "顺旧铁道线形走步道",
+        "到南大川一侧后返回市场"
+      ],
+      "ja": [
+        "中央市場側の月花通り入口",
+        "旧線路沿いの遊歩道",
+        "南大川側から市場へ戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://a-cha.app/spot/GW039",
+    "rating": null
   },
   {
     "slug": "gangneung-myeongju-dong-geori",
@@ -175,7 +230,12 @@
       "zh": "全天开放",
       "ja": "常時開放"
     },
-    "fee": null,
+    "fee": {
+      "ko": "골목은 자유롭게 걸을 수 있으며 문화시설은 개별 안내를 따릅니다.",
+      "en": "Public lanes are open for walking. Check cultural venues for their own entry terms.",
+      "zh": "公共巷道可自由步行，文化设施按各自入场指引开放。",
+      "ja": "公共の路地は散策できます。文化施設の入場条件は各施設の案内をご覧ください。"
+    },
     "operator": null,
     "width": 1280,
     "height": 853,
@@ -209,7 +269,32 @@
       "en": "The Gangneung Urban Regeneration Support Center publishes information on the Myeongju and Nammun regeneration project.",
       "zh": "江陵市城市更新支援中心公布明州洞、南门洞的城市更新项目资料。",
       "ja": "明州・南門洞の都市再生事業は江陵市都市再生支援センターが案内しています。"
-    }
+    },
+    "steps": {
+      "ko": [
+        "큰길 쪽 골목 입구",
+        "낮은 지붕과 오래된 외벽이 보이는 골목",
+        "공개 문화 공간을 거쳐 큰길로 복귀"
+      ],
+      "en": [
+        "Lane entrance off the main road",
+        "Low roofs and older façades",
+        "Public cultural space, then back to the main road"
+      ],
+      "zh": [
+        "从主路进入巷口",
+        "走过低屋顶与旧外墙",
+        "经过开放文化空间后回主路"
+      ],
+      "ja": [
+        "大通りから路地へ",
+        "低い屋根と古い外壁を観察",
+        "公開文化施設を経て大通りへ"
+      ]
+    },
+    "hoursSource": "https://www.gn.go.kr/tour/",
+    "feeSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=195018",
+    "rating": null
   },
   {
     "slug": "gangneungdanojejeonsugyoyukgwan",
@@ -283,7 +368,32 @@
     "walkingFromMarket": true,
     "beach": false,
     "operatorSource": "https://www.gn.go.kr/DATA/download/www/6854/11-6.pdf#page=50",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구에서 당일 일정 확인",
+        "제례·전승 전시",
+        "공연 안내 확인 후 밖으로"
+      ],
+      "en": [
+        "Check the day's programme at the entrance",
+        "Exhibits on rites and transmission",
+        "Read the performance notices before leaving"
+      ],
+      "zh": [
+        "入口看当日安排",
+        "看祭礼与传承展陈",
+        "离馆前读演出公告"
+      ],
+      "ja": [
+        "入口で当日の予定を確認",
+        "祭礼・継承の展示",
+        "公演の案内を見て出口へ"
+      ]
+    },
+    "hoursSource": "https://www.gn.go.kr/dano",
+    "feeSource": "https://www.gn.go.kr/dano",
+    "rating": null
   },
   {
     "slug": "gangneung-seongyojang",
@@ -313,16 +423,16 @@
     "photo": "https://tong.visitkorea.or.kr/cms2/website/70/2536370.jpg",
     "credit": "Korea Tourism Organization",
     "hours": {
-      "ko": "09:00–18:00",
-      "en": "09:00–18:00",
-      "zh": "09:00–18:00",
-      "ja": "09:00–18:00"
+      "ko": "3–10월 09:00–18:00 · 11–2월 09:00–17:00",
+      "en": "Mar–Oct 09:00–18:00 · Nov–Feb 09:00–17:00",
+      "zh": "3–10 月 09:00–18:00 · 11–2 月 09:00–17:00",
+      "ja": "3～10月 09:00–18:00 · 11～2月 09:00–17:00"
     },
     "fee": {
-      "ko": "일반 5,000원",
-      "en": "Standard admission ₩5,000",
-      "zh": "普通票 5,000 韩元",
-      "ja": "一般 5,000ウォン"
+      "ko": "성인 5,000원 · 청소년 및 경로 3,000원 · 어린이 2,000원",
+      "en": "Adults ₩5,000 · teenagers and seniors ₩3,000 · children ₩2,000",
+      "zh": "成人 5,000 韩元 · 青少年及长者 3,000 韩元 · 儿童 2,000 韩元",
+      "ja": "大人5,000ウォン · 青少年・高齢者3,000ウォン · 子ども2,000ウォン"
     },
     "operator": {
       "ko": "주식회사 배다리문화원",
@@ -357,14 +467,44 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://knsgj.net/seongyojang",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "활래정 연못",
+        "공개된 마당에서 사랑채 쪽 보기",
+        "안채 관람 동선을 따라 출구로"
+      ],
+      "en": [
+        "Hwallaejeong pond",
+        "Look towards the reception quarters from the public court",
+        "Follow the visitor route past the inner quarters to the exit"
+      ],
+      "zh": [
+        "活来亭池塘",
+        "站在开放院落看待客用房",
+        "沿内宅开放动线走到出口"
+      ],
+      "ja": [
+        "活来亭の池",
+        "公開の中庭から客を迎える棟を見る",
+        "内棟の見学順路を通って出口へ"
+      ]
+    },
+    "hoursSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=109336",
+    "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=109336",
+    "rating": {
+      "score": 4.3,
+      "count": 2774,
+      "source": "https://www.google.com/travel/hotels/entity/ChoIhKvW3qWDs5mhARoNL2cvMTFoYnI1X3RreRAB?gsas=1",
+      "checked": "2026-12-08"
+    }
   },
   {
     "slug": "gangneung-ojukheon-siripbangmulgwan",
     "group": 0,
     "name": {
       "ko": "강릉 오죽헌·시립박물관",
-      "en": "Gangneung Ojukheon·Municipal Museum",
+      "en": "Ojukheon House and Municipal Museum",
       "zh": "乌竹轩与江陵市立博物馆",
       "ja": "烏竹軒・江陵市立博物館"
     },
@@ -392,7 +532,12 @@
       "zh": "09:00–18:00 · 售票至 17:00",
       "ja": "09:00–18:00 · 券売は17:00まで"
     },
-    "fee": null,
+    "fee": {
+      "ko": "성인 3,000원 · 청소년 2,000원 · 어린이 1,000원",
+      "en": "Adults ₩3,000 · teenagers ₩2,000 · children ₩1,000",
+      "zh": "成人 3,000 韩元 · 青少年 2,000 韩元 · 儿童 1,000 韩元",
+      "ja": "大人3,000ウォン · 青少年2,000ウォン · 子ども1,000ウォン"
+    },
     "operator": {
       "ko": "강릉시",
       "en": "Gangneung City",
@@ -426,7 +571,37 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2146155",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "매표소에서 입장",
+        "오죽헌 마당과 대나무",
+        "시립박물관 전시실"
+      ],
+      "en": [
+        "Enter at the ticket office",
+        "Ojukheon courtyard and bamboo",
+        "Municipal museum galleries"
+      ],
+      "zh": [
+        "从售票处入园",
+        "看乌竹轩院落与黑竹",
+        "进市立博物馆展厅"
+      ],
+      "ja": [
+        "券売所から入場",
+        "烏竹軒の庭と竹",
+        "市立博物館の展示室"
+      ]
+    },
+    "hoursSource": "http://www.gn.go.kr/museum/",
+    "feeSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674",
+    "rating": {
+      "score": 4.4,
+      "count": 10780,
+      "source": "https://www.google.com/travel/hotels/entity/ChgIt5jtvI_nu6OdARoLL2cvMXdmMzZnMDMQAQ",
+      "checked": "2026-12-08"
+    }
   },
   {
     "slug": "gangneungsirimmisulgwan-sorol",
@@ -500,7 +675,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.gn.go.kr/mu/contents.do?key=6605",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "진입로에서 밝은 외관 보기",
+        "중정 지나기",
+        "당일 전시실 돌아보기"
+      ],
+      "en": [
+        "Take in the pale façade on approach",
+        "Cross the courtyard",
+        "Visit the galleries open that day"
+      ],
+      "zh": [
+        "从进馆路上看浅色外墙",
+        "穿过内庭",
+        "走当天开放的展厅"
+      ],
+      "ja": [
+        "アプローチから明るい外観を見る",
+        "中庭を通る",
+        "当日開いている展示室を巡る"
+      ]
+    },
+    "hoursSource": "https://www.gn.go.kr/mu/contents.do?key=6605",
+    "feeSource": "https://www.gn.go.kr/mu/contents.do?key=6605",
+    "rating": null
   },
   {
     "slug": "gangneung-gyeongpodae",
@@ -574,7 +774,37 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1353201080000&pageNo=1_1_1_1",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "도로 쪽에서 누각으로 올라가기",
+        "기둥과 처마 보기",
+        "호수를 바라보고 같은 길로 내려오기"
+      ],
+      "en": [
+        "Climb from the road to the pavilion",
+        "Examine columns and eaves",
+        "Look out over the lake before returning"
+      ],
+      "zh": [
+        "从道路上到楼阁",
+        "看柱子与屋檐",
+        "转身看湖，再沿原路下去"
+      ],
+      "ja": [
+        "道路から楼閣へ上がる",
+        "柱と軒を見る",
+        "湖を眺めて同じ道を下りる"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net",
+    "feeSource": "https://visitgangneung.net",
+    "rating": {
+      "score": 4.5,
+      "count": 1855,
+      "source": "https://www.google.com/travel/hotels/entity/ChgIt5jtvI_nu6OdARoLL2cvMXdmMzZnMDMQAQ",
+      "checked": "2026-12-08"
+    }
   },
   {
     "slug": "gyeongpoho",
@@ -648,7 +878,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1353201080000&pageNo=1_1_1_1",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "가까운 호숫길 입구",
+        "수면과 물새가 잘 보이는 구간",
+        "입구로 돌아오는 짧은 호안 산책"
+      ],
+      "en": [
+        "Nearest lakeside path entrance",
+        "Stretch with views of water and birds",
+        "Return along the shore"
+      ],
+      "zh": [
+        "就近上湖畔步道",
+        "走到能看水面与水鸟的一段",
+        "沿岸原路返回"
+      ],
+      "ja": [
+        "近くの湖畔道の入口",
+        "水面と水鳥が見える区間",
+        "湖岸をたどって入口へ戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net",
+    "feeSource": "https://visitgangneung.net",
+    "rating": null
   },
   {
     "slug": "gyeongpogasiyeonseupji",
@@ -722,7 +977,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.2050cnc.go.kr/storage/board/base/2025/07/02/BOARD_ATTACH_1751436336413.pdf#page=86",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "습지 안내에서 개방 구간 보기",
+        "얕은 물과 수생식물 관찰",
+        "표시된 길로 복귀"
+      ],
+      "en": [
+        "Read the wetland path notice",
+        "Observe the shallows and aquatic plants",
+        "Return on the marked path"
+      ],
+      "zh": [
+        "先看湿地开放路段",
+        "观察浅水与水生植物",
+        "沿有标识的步道返回"
+      ],
+      "ja": [
+        "湿地の案内で開放区間を確認",
+        "浅瀬と水生植物を観察",
+        "標識のある道を戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "heogyun-heonanseolheon-ginyeomgongwon-2",
@@ -796,7 +1076,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.gn.go.kr/DATA/download/www/4915/2022_8_4_6.pdf#page=22",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "기념관 전시",
+        "전통 가옥 바깥",
+        "초당 소나무 길"
+      ],
+      "en": [
+        "Memorial exhibits",
+        "Exterior of the traditional house",
+        "Chodang pine path"
+      ],
+      "zh": [
+        "先看纪念馆展览",
+        "绕到传统屋舍外侧",
+        "沿草堂松林步道走"
+      ],
+      "ja": [
+        "記念館の展示",
+        "伝統家屋の外側",
+        "草堂の松林の道"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/ko/",
+    "feeSource": "https://visitgangneung.net/ko/",
+    "rating": null
   },
   {
     "slug": "chodangsundubumaeul",
@@ -831,7 +1136,12 @@
       "zh": "以各店铺营业时间为准",
       "ja": "店舗ごとに異なります"
     },
-    "fee": null,
+    "fee": {
+      "ko": "마을 산책 무료 · 식사 및 체험 비용 별도",
+      "en": "Free to walk around the village · meals and activities priced separately",
+      "zh": "街区散步免费 · 餐饮和体验另计",
+      "ja": "集落の散策は無料 · 飲食や体験は別料金"
+    },
     "operator": null,
     "width": 1280,
     "height": 853,
@@ -865,7 +1175,32 @@
       "en": "Each restaurant in the village posts its own opening hours and menu.",
       "zh": "村内餐馆各自公布营业时间与菜单。",
       "ja": "集落の飲食店は、店舗ごとに営業時間とメニューを案内しています。"
-    }
+    },
+    "steps": {
+      "ko": [
+        "마을 표지에서 식당 거리로",
+        "메뉴를 보고 한 곳에서 식사",
+        "초당 골목 산책"
+      ],
+      "en": [
+        "From the village sign to the restaurant street",
+        "Choose a menu and eat",
+        "Walk a Chodang lane"
+      ],
+      "zh": [
+        "从村标走进餐馆街",
+        "看菜单选一家吃饭",
+        "到草堂巷子散步"
+      ],
+      "ja": [
+        "集落の看板から飲食店街へ",
+        "メニューを見て食事",
+        "草堂の路地を散歩"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221275",
+    "rating": null
   },
   {
     "slug": "areuttemyujieom-gangneung",
@@ -939,7 +1274,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://kr.artemuseum.com/GANGNEUNG",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구에서 전시 순서 확인",
+        "벽과 바닥 영상 비교",
+        "어두운 전시실에서는 속도를 줄여 다음 방으로"
+      ],
+      "en": [
+        "Check the exhibition route",
+        "Compare wall and floor projections",
+        "Slow down between darker rooms"
+      ],
+      "zh": [
+        "入口看展线",
+        "对照墙面与地面投影",
+        "光线较暗处放慢脚步去下一厅"
+      ],
+      "ja": [
+        "入口で順路を確認",
+        "壁と床の投影を見比べる",
+        "暗い部屋の間はゆっくり移動"
+      ]
+    },
+    "hoursSource": "https://kr.artemuseum.com/",
+    "feeSource": "https://kr.artemuseum.com/",
+    "rating": null
   },
   {
     "slug": "gyeongpo-akuarium",
@@ -1013,7 +1373,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.gg-aqua.com/main.php",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구 안내에서 관람 방향 확인",
+        "수조별 물고기 움직임 비교",
+        "통행 흐름을 따라 출구로"
+      ],
+      "en": [
+        "Check the aquarium route",
+        "Compare fish movement between tanks",
+        "Follow visitor flow to the exit"
+      ],
+      "zh": [
+        "入口确认参观方向",
+        "逐缸比较鱼群游动",
+        "按参观动线离馆"
+      ],
+      "ja": [
+        "入口で順路を確認",
+        "水槽ごとに魚の動きを比べる",
+        "見学の流れに沿って出口へ"
+      ]
+    },
+    "hoursSource": "http://gg-aqua.com/",
+    "feeSource": "http://gg-aqua.com/",
+    "rating": null
   },
   {
     "slug": "gyeongpohaesuyokjang",
@@ -1082,7 +1467,37 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "공용 진입로에서 바다 보기",
+        "마른 모래 위로 해안 산책",
+        "소나무 길로 복귀"
+      ],
+      "en": [
+        "Enter from public access",
+        "Walk the coast on dry sand",
+        "Return along the pine path"
+      ],
+      "zh": [
+        "从公共入口看海",
+        "沿干沙顺岸走",
+        "走松林侧步道返回"
+      ],
+      "ja": [
+        "公共入口から海へ",
+        "乾いた砂の上を海岸沿いに散歩",
+        "松林側の道を戻る"
+      ]
+    },
+    "hoursSource": "https://www.gn.go.kr/tour/",
+    "feeSource": "https://www.gn.go.kr/tour/",
+    "rating": {
+      "score": 4.4,
+      "count": 8210,
+      "source": "https://www.google.com/travel/hotels/entity/ChkIq62p2MyZl4pPGg0vZy8xMWtmcTZnOTA1EAE",
+      "checked": "2026-12-08"
+    }
   },
   {
     "slug": "gangmunhaebyeon",
@@ -1151,14 +1566,44 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "마을 쪽 진입로",
+        "모래사장에서 동쪽 수평선 보기",
+        "해안 뒤 보행 공간으로 돌아가기"
+      ],
+      "en": [
+        "Village-side access",
+        "Look east from the sand",
+        "Return on the path behind the beach"
+      ],
+      "zh": [
+        "走村侧入口",
+        "从沙滩向东看海平线",
+        "回到沙滩后方人行空间"
+      ],
+      "ja": [
+        "集落側の入口",
+        "砂浜から東の水平線を見る",
+        "浜の後ろの歩道を戻る"
+      ]
+    },
+    "hoursSource": "https://gangneung.webforai.kr/en/places/gangmunhaebyeon/",
+    "feeSource": "https://gangneung.webforai.kr/en/places/gangmunhaebyeon/",
+    "rating": {
+      "score": 4.4,
+      "count": 955,
+      "source": "https://www.google.com/travel/hotels/entity/ChkIq62p2MyZl4pPGg0vZy8xMWtmcTZnOTA1EAE",
+      "checked": "2026-12-08"
+    }
   },
   {
     "slug": "anmokhaebyeon",
     "group": 1,
     "name": {
       "ko": "안목해변",
-      "en": "Anmokhaebyeon Beach",
+      "en": "Anmok Beach",
       "zh": "安木海滩",
       "ja": "安木海岸"
     },
@@ -1220,7 +1665,32 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "공용 해변 입구",
+        "물가와 나란히 산책",
+        "커피 거리로 올라와 휴식"
+      ],
+      "en": [
+        "Public beach access",
+        "Walk parallel to the water",
+        "Return to Coffee Street for a break"
+      ],
+      "zh": [
+        "公共海滩入口",
+        "平行海岸走一段",
+        "回咖啡街歇脚"
+      ],
+      "ja": [
+        "公共の浜入口",
+        "水辺に沿って散歩",
+        "コーヒー通りに戻って休憩"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "songjeonghaebyeon",
@@ -1289,7 +1759,32 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "해송 숲길에서 시작",
+        "공용 진입로로 모래사장에 나가기",
+        "다시 숲길로"
+      ],
+      "en": [
+        "Start in the pine grove",
+        "Use a public access to the sand",
+        "Return through the trees"
+      ],
+      "zh": [
+        "从海松步道出发",
+        "经公共入口到沙滩",
+        "再回松林"
+      ],
+      "ja": [
+        "海辺の松林から出発",
+        "公共入口から砂浜へ",
+        "松林の道を戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net",
+    "feeSource": "https://visitgangneung.net",
+    "rating": null
   },
   {
     "slug": "namhangjinhaebyeon",
@@ -1358,7 +1853,32 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "남항진 표지",
+        "모래사장과 하구 쪽 풍경 보기",
+        "같은 길로 표지 쪽 복귀"
+      ],
+      "en": [
+        "Namhangjin sign",
+        "View the sand and estuary side",
+        "Retrace the way to the sign"
+      ],
+      "zh": [
+        "南项津标志",
+        "看沙滩与河口方向",
+        "原路返回标志附近"
+      ],
+      "ja": [
+        "南項津の標識",
+        "砂浜と河口側を眺める",
+        "同じ道で標識へ戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "moraesigyegongwon",
@@ -1432,7 +1952,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.gtdc.or.kr/pub/organization.do",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "공원 입구",
+        "대형 모래시계 한 바퀴",
+        "바다 쪽 열린 공간"
+      ],
+      "en": [
+        "Park entrance",
+        "Circle the giant sandglass",
+        "Open area on the seaward side"
+      ],
+      "zh": [
+        "公园入口",
+        "绕巨型沙漏一圈",
+        "到靠海的开阔处"
+      ],
+      "ja": [
+        "公園入口",
+        "巨大な砂時計を一周",
+        "海側の開けた場所へ"
+      ]
+    },
+    "hoursSource": "http://opentour.gtdc.or.kr",
+    "feeSource": "http://opentour.gtdc.or.kr",
+    "rating": null
   },
   {
     "slug": "jeongdongjinyeok",
@@ -1461,8 +2006,18 @@
     "info": "https://gangneung.webforai.kr/en/places/jeongdongjinyeok/",
     "photo": "https://tong.visitkorea.or.kr/cms2/website/30/2536430.jpg",
     "credit": "Korea Tourism Organization",
-    "hours": null,
-    "fee": null,
+    "hours": {
+      "ko": "열차 시간표에 맞춰 방문 · 승차 전 코레일 시간표 확인",
+      "en": "Time your visit around train services · check the Korail timetable before departure",
+      "zh": "按列车时刻安排行程 · 出发前查韩国铁道公社时刻表",
+      "ja": "列車の発着に合わせて訪問 · 乗車前に韓国鉄道公社の時刻表を確認"
+    },
+    "fee": {
+      "ko": "열차 이용과 레일바이크는 각각 별도 승차권을 확인하세요.",
+      "en": "Check train fares and railbike tickets separately.",
+      "zh": "乘车和体验海岸铁道自行车需分别查票价。",
+      "ja": "列車の運賃とレールバイクの料金は個別に確認しましょう。"
+    },
     "operator": {
       "ko": "한국철도공사",
       "en": "Korail",
@@ -1496,7 +2051,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://k-raildex.com/stations/stn-jeongdongjin/",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "역 앞에서 열차 시각 확인",
+        "역 밖 공개 공간에서 역사 보기",
+        "해안 쪽 공개 보행로"
+      ],
+      "en": [
+        "Check departure time outside the station",
+        "View the station from public space",
+        "Take the public path towards the coast"
+      ],
+      "zh": [
+        "站前查发车时刻",
+        "从公共空间看站房",
+        "走通往海边的开放步道"
+      ],
+      "ja": [
+        "駅前で発車時刻を確認",
+        "公共スペースから駅舎を見る",
+        "海へ向かう公開通路へ"
+      ]
+    },
+    "hoursSource": "https://www.korail.com/",
+    "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=587&vcontsId=68461",
+    "rating": null
   },
   {
     "slug": "haseullaateuwoldeu",
@@ -1532,10 +2112,10 @@
       "ja": "09:00–18:00"
     },
     "fee": {
-      "ko": "일반 17,000원",
-      "en": "Standard admission ₩17,000",
-      "zh": "普通票 17,000 韩元",
-      "ja": "一般 17,000ウォン"
+      "ko": "성인 일반권 17,000원 · 오션스퀘어 포함 22,000원",
+      "en": "Adult standard ticket ₩17,000 · including Ocean Square ₩22,000",
+      "zh": "成人标准票 17,000 韩元 · 含 Ocean Square 展厅 22,000 韩元",
+      "ja": "大人の一般券17,000ウォン · オーシャンスクエア付き22,000ウォン"
     },
     "operator": {
       "ko": "하슬라아트월드",
@@ -1570,14 +2150,39 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.museumhaslla.com/",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구에서 관람권 범위 확인",
+        "실내 전시",
+        "바다 쪽 야외 조각 경사로"
+      ],
+      "en": [
+        "Check ticket coverage at entry",
+        "Indoor exhibitions",
+        "Outdoor sculpture route on the seaward slope"
+      ],
+      "zh": [
+        "入口确认票种包含范围",
+        "看室内展览",
+        "走面海山坡的户外雕塑线"
+      ],
+      "ja": [
+        "入口でチケットの対象を確認",
+        "屋内展示",
+        "海側の坂道に沿う屋外彫刻"
+      ]
+    },
+    "hoursSource": "https://www.museumhaslla.com/",
+    "feeSource": "https://www.museumhaslla.com/hasllaeng",
+    "rating": null
   },
   {
     "slug": "jeongdongsimgok-badabuchaegil",
     "group": 2,
     "name": {
       "ko": "정동심곡 바다부채길",
-      "en": "Jeongdongsimgok Badabuchaegil",
+      "en": "Jeongdong–Simgok Sea Fan Trail",
       "zh": "正东深谷海扇步道",
       "ja": "正東深谷パダブチェキル"
     },
@@ -1647,7 +2252,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.gtdc.or.kr/pub/organization.do",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "예정한 쪽 매표소에서 개방 확인",
+        "절벽 아래 데크 걷기",
+        "반대편 출구에서 준비한 교통편 이용"
+      ],
+      "en": [
+        "Check access at your chosen entrance",
+        "Walk the cliffside deck",
+        "Use the transport arranged for the far exit"
+      ],
+      "zh": [
+        "到选定一侧售票处确认开放",
+        "沿崖下栈道走",
+        "从另一端接预先安排的交通"
+      ],
+      "ja": [
+        "選んだ側の券売所で開通を確認",
+        "崖下のデッキを歩く",
+        "反対側の出口から手配した交通手段へ"
+      ]
+    },
+    "hoursSource": "https://www.gtdc.or.kr/searoad/buchae_intro",
+    "feeSource": "https://www.gtdc.or.kr/searoad/buchae_intro",
+    "rating": null
   },
   {
     "slug": "deungmyeongnakgasa",
@@ -1721,7 +2351,32 @@
       "en": "The temple is affiliated with Woljeongsa in the Jogye Order of Korean Buddhism.",
       "zh": "这座寺院是韩国佛教曹溪宗月精寺的末寺。",
       "ja": "大韓仏教曹渓宗の月精寺の末寺です。"
-    }
+    },
+    "steps": {
+      "ko": [
+        "사찰 입구",
+        "법당 마당에서 지붕과 숲 보기",
+        "예불 공간을 지나 조용히 하산"
+      ],
+      "en": [
+        "Temple entrance",
+        "Observe roofs and woodland from the court",
+        "Descend quietly past the worship area"
+      ],
+      "zh": [
+        "寺院入口",
+        "在佛殿院落看屋顶与树林",
+        "安静经过礼佛区域后下行"
+      ],
+      "ja": [
+        "寺の入口",
+        "庭から堂宇の屋根と林を見る",
+        "礼拝の場を静かに通って下る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "sodoradeulbawigongwon",
@@ -1790,7 +2445,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://visitgangneung.net/",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "공원 공개 산책로 입구",
+        "바위 윤곽이 보이는 구간",
+        "파도가 닿지 않는 길로 복귀"
+      ],
+      "en": [
+        "Public park path",
+        "View the rock formations",
+        "Return away from areas reached by waves"
+      ],
+      "zh": [
+        "公园开放步道入口",
+        "走到能看岩石轮廓的一段",
+        "从浪打不到的路段返回"
+      ],
+      "ja": [
+        "公園の公開遊歩道",
+        "岩の形が見える区間",
+        "波が届かない道で戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/",
+    "feeSource": "https://visitgangneung.net/",
+    "rating": null
   },
   {
     "slug": "jumunjin-deungdae",
@@ -1864,7 +2544,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://modu.go.kr/front/matching/matchingViewPage.do?matching_id=03009d6476314e878724670e650b2595&menu_id=",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "옛등대길에서 언덕 오르기",
+        "공개 구역에서 등탑 보기",
+        "항구를 내려다본 뒤 하산"
+      ],
+      "en": [
+        "Climb from Yetdeungdae-gil",
+        "See the tower from the public area",
+        "Look down at the harbour before descending"
+      ],
+      "zh": [
+        "沿旧灯塔路上坡",
+        "从开放区域看塔",
+        "俯看港口后下坡"
+      ],
+      "ja": [
+        "旧灯台通りから坂を上る",
+        "公開区域から灯台を見る",
+        "港を見下ろして下る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net",
+    "feeSource": "https://visitgangneung.net",
+    "rating": null
   },
   {
     "slug": "jumunjinsusansijang",
@@ -1899,7 +2604,12 @@
       "zh": "07:00–22:00",
       "ja": "07:00–22:00"
     },
-    "fee": null,
+    "fee": {
+      "ko": "점포별 판매가와 손질 비용을 확인하세요.",
+      "en": "Ask the stall for the price of the fish and any preparation charges.",
+      "zh": "鱼货价格和加工费以所选摊位报价为准。",
+      "ja": "魚の価格と下処理代は選んだ店舗で確認しましょう。"
+    },
     "operator": null,
     "width": 940,
     "height": 627,
@@ -1933,7 +2643,32 @@
       "en": "The Jumunjin Fish Market Merchants Association coordinates shared stall services such as vendor identification.",
       "zh": "注文津水产市场商户协会负责协调商户名牌等共同服务。",
       "ja": "注文津水産市場の商人会が共通名札など、店舗の利用案内に関わる取り組みを行っています。"
-    }
+    },
+    "steps": {
+      "ko": [
+        "시장 간판 입구",
+        "수조와 선어 진열대 비교",
+        "고른 점포에서 손질비 포함 가격 확인"
+      ],
+      "en": [
+        "Entrance beneath the market sign",
+        "Compare live tanks and fresh fish displays",
+        "Ask your chosen stall for the price including preparation"
+      ],
+      "zh": [
+        "从市场招牌下进门",
+        "看活鱼水槽和鲜鱼摊",
+        "在选定摊位问清含加工费的总价"
+      ],
+      "ja": [
+        "市場の看板から入る",
+        "生けすと鮮魚売り場を見比べる",
+        "選んだ店で調理代込みの金額を確認"
+      ]
+    },
+    "hoursSource": "http://jumunjin-market.co.kr",
+    "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90550",
+    "rating": null
   },
   {
     "slug": "yeongjinhaebyeon",
@@ -2002,7 +2737,32 @@
     "walkingFromMarket": false,
     "beach": true,
     "operatorSource": "https://www.law.go.kr/ordinInfoP.do?ordinId=2159921",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "공용 진입로",
+        "모래사장을 따라 방파제 쪽으로",
+        "육지 쪽 공개 구역에서 돌아오기"
+      ],
+      "en": [
+        "Public beach entrance",
+        "Walk the sand towards the breakwater",
+        "Turn back from the public area on the landward side"
+      ],
+      "zh": [
+        "从公共入口进海滩",
+        "沿沙地向防波堤方向走",
+        "在陆侧开放区折返"
+      ],
+      "ja": [
+        "公共入口から浜へ",
+        "砂浜を防波堤の方向へ",
+        "陸側の公開区域で折り返す"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net",
+    "feeSource": "https://visitgangneung.net",
+    "rating": null
   },
   {
     "slug": "gangneung-solhyangsumogwon",
@@ -2076,7 +2836,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=1857541",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구에서 개방 동선 확인",
+        "낮은 식재 구간",
+        "소나무 경사길이나 낮은 길로 복귀"
+      ],
+      "en": [
+        "Check open paths at the entrance",
+        "Lower planting area",
+        "Add a pine slope or return on lower paths"
+      ],
+      "zh": [
+        "入口看开放路线",
+        "先走低处种植区",
+        "加走松林坡道或沿低处返回"
+      ],
+      "ja": [
+        "入口で開放ルートを確認",
+        "低い植栽区",
+        "松林の坂道を足すか低い道を戻る"
+      ]
+    },
+    "hoursSource": "https://www.gn.go.kr/solhyang",
+    "feeSource": "https://www.gn.go.kr/solhyang",
+    "rating": null
   },
   {
     "slug": "odaesan-sogeumganggyegok",
@@ -2150,7 +2935,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://res.knps.or.kr/contents/C/serviceGuide.do?parkId=B06",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "계곡 입구 탐방 안내",
+        "지정 탐방로로 여울과 암벽 보기",
+        "정한 시간에 같은 길로 복귀"
+      ],
+      "en": [
+        "Read the valley trail notice",
+        "Follow the marked path for rapids and rock walls",
+        "Return on the same trail at your planned time"
+      ],
+      "zh": [
+        "谷口看探访公告",
+        "沿划定步道看急流与岩壁",
+        "到预定时间原路折返"
+      ],
+      "ja": [
+        "谷の入口で散策案内を読む",
+        "指定歩道で早瀬と岩壁を見る",
+        "決めた時刻に同じ道を戻る"
+      ]
+    },
+    "hoursSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
+    "feeSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
+    "rating": null
   },
   {
     "slug": "gungnipdaegwallyeongjayeonhyuyangnim",
@@ -2224,7 +3034,32 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.foresttrip.go.kr",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "입구에서 당일 보행 구간 확인",
+        "키 큰 소나무가 이어지는 숲길",
+        "안내 표지를 따라 복귀"
+      ],
+      "en": [
+        "Check day-use route at the entrance",
+        "Walk among the tall pines",
+        "Follow the markers back"
+      ],
+      "zh": [
+        "入口查看日间步道",
+        "沿高松林道走",
+        "跟随指示返回"
+      ],
+      "ja": [
+        "入口で日帰りルートを確認",
+        "高い松の間を歩く",
+        "道標に沿って戻る"
+      ]
+    },
+    "hoursSource": "https://www.foresttrip.go.kr",
+    "feeSource": "https://www.foresttrip.go.kr",
+    "rating": null
   },
   {
     "slug": "daegwallyeongbangmulgwan",
@@ -2298,6 +3133,31 @@
     "walkingFromMarket": false,
     "beach": false,
     "operatorSource": "https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2146155",
-    "operatorNote": null
+    "operatorNote": null,
+    "steps": {
+      "ko": [
+        "전시 순서 확인",
+        "생활용품과 공예품의 쓰임 비교",
+        "밖에서 건물과 산자락 보기"
+      ],
+      "en": [
+        "Check the display order",
+        "Compare the uses of household objects and crafts",
+        "Outside, look at the museum against the hillside"
+      ],
+      "zh": [
+        "入口看展览顺序",
+        "比较生活器物与工艺品的用途",
+        "出馆看馆舍与山坡"
+      ],
+      "ja": [
+        "展示順を確認",
+        "生活道具と工芸品の用途を見比べる",
+        "屋外で建物と山並みを見る"
+      ]
+    },
+    "hoursSource": "http://www.gn.go.kr/museum",
+    "feeSource": "http://www.gn.go.kr/museum",
+    "rating": null
   }
 ]

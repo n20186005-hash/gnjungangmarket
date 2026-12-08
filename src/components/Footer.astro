@@ -1,11 +1,14 @@
 ---
 import { ATTRACTION, SOURCES, SITE_NAME } from '../config';
-import { ui, type Locale } from '../i18n';
+import { localizedPath, ui, type Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
+  subpath?: string;
+  mapUrl?: string;
 }
-const { locale } = Astro.props;
+const { locale, subpath = '', mapUrl = ATTRACTION.mapsUrl } = Astro.props;
+const home = subpath ? localizedPath(locale) : '';
 const t = ui[locale].footer;
 ---
 
@@ -17,6 +20,9 @@ const t = ui[locale].footer;
         {ATTRACTION.address.street}<br />
         {ui[locale].hero.labelPhone} <a href={`tel:${ATTRACTION.telephone}`}>{ATTRACTION.telephoneDisplay}</a
         ><br />
+        {subpath && <>{{
+          ko: '강릉중앙시장 평가', en: 'Jungang Market rating', zh: '江陵中央市场评分', ja: '江陵中央市場の評価',
+        }[locale]} · </>}
         Google Maps · 4.0 / 5 · 17,130 (2026-10-29)
       </p>
       <p class="muted small">{t.disclaimer}</p>
@@ -26,12 +32,12 @@ const t = ui[locale].footer;
       <h3>{t.quickTitle}</h3>
       <ul>
         <li><a href={`#hours`}>{ui[locale].nav.hours}</a></li>
-        <li><a href={`#food`}>{ui[locale].nav.food}</a></li>
+        <li><a href={`${home}#food`}>{ui[locale].nav.food}</a></li>
         <li><a href={`#transport`}>{ui[locale].nav.transport}</a></li>
-        <li><a href={`#weather`}>{ui[locale].nav.weather}</a></li>
+        <li><a href={`${home}#weather`}>{ui[locale].nav.weather}</a></li>
         <li><a href={`#faq`}>{ui[locale].nav.faq}</a></li>
         <li>
-          <a href={ATTRACTION.mapsUrl} target="_blank" rel="noopener noreferrer"
+          <a href={mapUrl} target="_blank" rel="noopener noreferrer"
             >{ui[locale].nav.openMap}</a
           >
         </li>

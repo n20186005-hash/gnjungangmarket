@@ -5,8 +5,9 @@ import { ui, locales, defaultLocale, localizedPath, type Locale } from '../i18n'
 interface Props {
   locale: Locale;
   subpath?: string;
+  mapUrl?: string;
 }
-const { locale, subpath = '' } = Astro.props;
+const { locale, subpath = '', mapUrl = ATTRACTION.mapsUrl } = Astro.props;
 const a={ko:['강릉중앙시장 가이드 홈','주요 메뉴','언어'],en:['Gangneung Jungang Market guide home','Main navigation','Language'],zh:['江陵中央市场指南首页','主导航','语言'],ja:['江陵中央市場ガイドのホーム','メインナビゲーション','言語']}[locale];
 
 const langNames: Record<Locale, string> = {
@@ -21,7 +22,7 @@ const langNames: Record<Locale, string> = {
   <div class="container header-inner">
     <a class="brand" href={localizedPath(locale)} aria-label={a[0]}>
       <img src="/icon.svg" width="34" height="34" alt="" />
-      <span>강릉중앙시장 <small>가이드</small></span>
+      <span>{subpath && locale !== 'ko' ? { en: 'Gangneung Jungang Market', zh: '江陵中央市场', ja: '江陵中央市場' }[locale] : <>강릉중앙시장 <small>가이드</small></>}</span>
     </a>
     <nav class="nav" aria-label={a[1]}>
       <a href={`${subpath ? localizedPath(locale) : ''}#intro`}>{ui[locale].nav.intro}</a>
@@ -33,7 +34,7 @@ const langNames: Record<Locale, string> = {
       <a href={`${subpath ? localizedPath(locale) : ''}#faq`}>{ui[locale].nav.faq}</a>
       <a
         class="nav-map"
-        href={ATTRACTION.mapsUrl}
+        href={mapUrl}
         target="_blank"
         rel="noopener noreferrer">{ui[locale].nav.openMap}</a
       >

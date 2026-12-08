@@ -16,13 +16,14 @@ import {
 interface Props {
   locale: Locale;
   subpath?: string;
+  mapUrl?: string;
   image?: string;
   title?: string;
   description?: string;
   schemas?: Record<string, unknown>[];
 }
 
-const { locale, title, description, subpath = '', image = '/brand/og-card.svg', schemas = [] } = Astro.props;
+const { locale, title, description, mapUrl, subpath = '', image = '/brand/og-card.svg', schemas = [] } = Astro.props;
 
 const site = Astro.site ?? new URL(`https://gnjungangmarket.com/`);
 const canonical = new URL(localizedPath(locale) + subpath, site).href;
@@ -76,11 +77,11 @@ const langs = hreflangMap();
     }
   </head>
   <body>
-    <Header locale={locale} subpath={subpath} />
+    <Header locale={locale} subpath={subpath} mapUrl={mapUrl} />
     <main id="guide-main" tabindex="-1">
       <slot />
     </main>
-    <Footer locale={locale} />
+    <Footer locale={locale} subpath={subpath} mapUrl={mapUrl} />
     <CookieConsent locale={locale} />
 
     <script is:inline>
