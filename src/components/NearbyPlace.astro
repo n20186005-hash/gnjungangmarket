@@ -32,12 +32,14 @@ const image = `/images/nearby/${place.slug}.jpg`;
 const subpath = `nearby/${place.slug}/`;
 const destination = `${place.name.ko} ${place.addressKo}`;
 const mapSearch = (query: string) => 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query });
-const map = place.googlePlaceId
+const directMapsSource = place.rating?.provider === 'Google Maps' ? place.rating.source : undefined;
+const map = directMapsSource ?? (place.googlePlaceId
   ? 'https://www.google.com/maps/search/?' + new URLSearchParams({
       api: '1', query: destination, query_place_id: place.googlePlaceId,
     })
-  : mapSearch(destination);
-const ratingSource = place.rating?.provider === 'Google Travel'
+  : mapSearch(destination));
+const ratingSource = directMapsSource ? { ko: 'Google 지도', en: 'Google Maps', zh: 'Google 地图', ja: 'Google マップ' }[locale]
+  : place.rating?.provider === 'Google Travel'
   ? v.rating
   : v.ratingRepublished.replace('{source}', place.rating?.provider ?? '');
 const { latitude, longitude } = place.geo;

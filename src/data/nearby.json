@@ -309,7 +309,7 @@
     "hoursSource": "https://www.gn.go.kr/tour/",
     "feeSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=195018",
     "rating": null,
-    "googlePlaceId": null
+    "googlePlaceId": "ChIJGVPwCWflYTURd7lfplfKvrk"
   },
   {
     "slug": "gangneungdanojejeonsugyoyukgwan",
@@ -408,7 +408,13 @@
     },
     "hoursSource": "https://www.gn.go.kr/dano",
     "feeSource": "https://www.gn.go.kr/dano",
-    "rating": null,
+    "rating": {
+      "score": 4.2,
+      "count": 115,
+      "source": "https://www.google.com/maps/place/%EA%B0%95%EB%A6%89+%EB%8B%A8%EC%98%A4%EC%A0%9C+%EC%A0%84%EC%88%98%EA%B5%90%EC%9C%A1%EA%B4%80/data=!3m1!1e3!4m4!3m3!1s0x3561ef57dd46271b:0x4dee35bafd75f4ca!16s%2Fg%2F1tnmpkt6!20s8Q9CPVXV%2B8X8!5m1!1e2",
+      "provider": "Google Maps",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
@@ -1038,7 +1044,13 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null,
+    "rating": {
+      "score": 4.4,
+      "count": 197,
+      "source": "https://www.google.com/maps/place/%EA%B2%BD%ED%8F%AC%EA%B0%80%EC%8B%9C%EC%97%B0%EC%8A%B5%EC%A7%80/data=!3m1!1e3!4m4!3m3!1s0x3561e42e9dd90a15:0xa12322501f2719f4!16s%2Fg%2F11fy2l0g85!20s8Q9CQVQX%2BM58!5m1!1e2",
+      "provider": "Google Maps",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
@@ -1961,7 +1973,13 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null,
+    "rating": {
+      "score": 4.4,
+      "count": 75,
+      "source": "https://www.google.com/maps/place/%EB%82%A8%ED%95%AD%EC%A7%84%ED%95%B4%EB%B3%80/data=!3m1!1e3!4m4!3m3!1s0x3561e706456f5a21:0x9cceb0b39d38e35f!16s%2Fg%2F1vtzf1sp!20s8Q9CQX73%2BQQW!5m1!1e2",
+      "provider": "Google Maps",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
@@ -2488,7 +2506,13 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null,
+    "rating": {
+      "score": 4.1,
+      "count": 132,
+      "source": "https://www.google.com/maps/place/%EB%93%B1%EB%AA%85%EB%9D%BD%EA%B0%80%EC%82%AC/data=!3m1!1e3!4m4!3m3!1s0x3561dd49a5867cf5:0x62c3054c45493269!16s%2Fg%2F11c6yzwkvg!20s8Q9FP264%2BHH2!5m1!1e2",
+      "provider": "Google Maps",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
@@ -2689,7 +2713,13 @@
     },
     "hoursSource": "https://visitgangneung.net",
     "feeSource": "https://visitgangneung.net",
-    "rating": null,
+    "rating": {
+      "score": 4.4,
+      "count": 770,
+      "source": "https://www.google.com/maps/place/%EC%A3%BC%EB%AC%B8%EC%A7%84%EB%93%B1%EB%8C%80/data=!3m1!1e3!4m4!3m3!1s0x357c98b0986d9abb:0x3fdd2863fd12699!16s%2Fg%2F11bytsjf56!20s8Q9CVRXM%2B4G5!5m1!1e2",
+      "provider": "Google Maps",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
