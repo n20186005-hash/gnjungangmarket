@@ -1,0 +1,23 @@
+---
+import { copy, places, placePath } from '../lib/nearby';
+import type { Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const t = copy[locale];
+---
+<section class="section" id="nearby">
+  <div class="container">
+    <h2 class="section-title">{t.nearby}</h2>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {t.groups.map((group, index) => (
+        <div class="rounded-xl bg-white p-5">
+          <h3 class="mb-3 font-bold">{group}</h3>
+          <ul class="space-y-2">
+            {places.filter(p => p.group === index).map(p => (
+              <li><a class="underline" href={placePath(locale, p.slug)}>{p.name[locale]}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

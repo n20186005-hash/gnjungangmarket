@@ -4,8 +4,10 @@ import { ui, locales, defaultLocale, localizedPath, type Locale } from '../i18n'
 
 interface Props {
   locale: Locale;
+  subpath?: string;
+  mapUrl?: string;
 }
-const { locale } = Astro.props;
+const { locale, subpath = '', mapUrl = ATTRACTION.mapsUrl } = Astro.props;
 const a={ko:['강릉중앙시장 가이드 홈','주요 메뉴','언어'],en:['Gangneung Jungang Market guide home','Main navigation','Language'],zh:['江陵中央市场指南首页','主导航','语言'],ja:['江陵中央市場ガイドのホーム','メインナビゲーション','言語']}[locale];
 
 const langNames: Record<Locale, string> = {
@@ -20,29 +22,29 @@ const langNames: Record<Locale, string> = {
   <div class="container header-inner">
     <a class="brand" href={localizedPath(locale)} aria-label={a[0]}>
       <img src="/icon.svg" width="34" height="34" alt="" />
-      <span>강릉중앙시장 <small>가이드</small></span>
+      <span>{subpath && locale !== 'ko' ? { en: 'Gangneung Jungang Market', zh: '江陵中央市场', ja: '江陵中央市場' }[locale] : <>강릉중앙시장 <small>가이드</small></>}</span>
     </a>
     <nav class="nav" aria-label={a[1]}>
-      <a href={`#intro`}>{ui[locale].nav.intro}</a>
-      <a href={`#hours`}>{ui[locale].nav.hours}</a>
-      <a href={`#food`}>{ui[locale].nav.food}</a>
-      <a href={`#transport`}>{ui[locale].nav.transport}</a>
-      <a href={`#weather`}>{ui[locale].nav.weather}</a>
-      <a href={`#map`}>{ui[locale].nav.map}</a>
-      <a href={`#faq`}>{ui[locale].nav.faq}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#intro`}>{ui[locale].nav.intro}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#hours`}>{ui[locale].nav.hours}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#food`}>{ui[locale].nav.food}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#transport`}>{ui[locale].nav.transport}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#weather`}>{ui[locale].nav.weather}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#map`}>{ui[locale].nav.map}</a>
+      <a href={`${subpath ? localizedPath(locale) : ''}#faq`}>{ui[locale].nav.faq}</a>
       <a
         class="nav-map"
-        href={ATTRACTION.mapsUrl}
+        href={mapUrl}
         target="_blank"
         rel="noopener noreferrer">{ui[locale].nav.openMap}</a
       >
     </nav>
-    <details class="mobile-nav"><summary>{locale==='ko'?'메뉴':locale==='zh'?'菜单':locale==='ja'?'メニュー':'Menu'}</summary><nav aria-label={a[1]}>{['intro','hours','food','transport','weather','map','faq'].map(key=><a href={`#${key}`}>{ui[locale].nav[key as keyof typeof ui.ko.nav]}</a>)}</nav></details>
+    <details class="mobile-nav"><summary>{locale==='ko'?'메뉴':locale==='zh'?'菜单':locale==='ja'?'メニュー':'Menu'}</summary><nav aria-label={a[1]}>{['intro','hours','food','transport','weather','map','faq'].map(key=><a href={`${subpath ? localizedPath(locale) : ''}#${key}`}>{ui[locale].nav[key as keyof typeof ui.ko.nav]}</a>)}</nav></details>
     <div class="lang-switch" role="group" aria-label={a[2]}>
       {
         locales.map((l) => (
           <a
-            href={localizedPath(l)}
+            href={localizedPath(l) + subpath}
             class:list={['lang-link', { active: l === locale }]}
             hreflang={l === defaultLocale ? 'ko' : l}
             aria-current={l === locale ? 'true' : undefined}

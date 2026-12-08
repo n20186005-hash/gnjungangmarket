@@ -1,0 +1,200 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { areas, visitLabels } from '../lib/nearby-visit';
+import { guideLabels } from '../lib/nearby-guide';
+import { copy, places, placePath, type Place } from '../lib/nearby';
+import { localizedPath, type Locale } from '../i18n';
+
+const { locale, place } = Astro.props as { locale: Locale; place: Place };
+const t = copy[locale];
+const g = guideLabels[locale];
+const guide = place.guide[locale];
+const v = visitLabels[locale];
+const area = areas[place.group];
+const ratingCount = place.rating && new Intl.NumberFormat(locale).format(place.rating.count);
+const countLabels = { ko: '건', en: 'reviews', zh: '条评价', ja: '件' };
+const score = place.rating && `${place.rating.score.toFixed(1)} / 5 · ${ratingCount} ${countLabels[locale]}`;
+const photoCredit = {
+  ko: '한국관광공사', en: 'Korea Tourism Organization', zh: '韩国观光公社', ja: '韓国観光公社',
+}[locale];
+const labels = {
+  ko: ['운영 주체', '자료 출처', '자주 묻는 질문', '무엇을 볼 수 있나요?', '방문 전 무엇을 확인하나요?', '시장과 함께 가려면 어떻게 이동하나요?'],
+  en: ['Operator', 'Visitor information source', 'Frequently asked questions', 'What should I look for?', 'What should I check before visiting?', 'How do I get here from the market?'],
+  zh: ['管理主体', '资料来源', '常见问题', '到这里主要看什么？', '出发前要查什么？', '怎样从中央市场前往？'],
+  ja: ['運営主体', '情報の出典', 'よくある質問', '見どころは何ですか？', '出発前に何を確認しますか？', '中央市場からどう行けますか？'],
+}[locale];
+const name = place.name[locale];
+const description = place.focus[locale];
+const image = `/images/nearby/${place.slug}.jpg`;
+const subpath = `nearby/${place.slug}/`;
+const destination = `${place.name.ko} ${place.addressKo}`;
+const mapSearch = (query: string) => 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query });
+const map = mapSearch(destination);
+const { latitude, longitude } = place.geo;
+const sharesCoordinates = places.some(other => other.slug !== place.slug
+  && other.geo.latitude === latitude && other.geo.longitude === longitude);
+const pin = sharesCoordinates ? undefined : mapSearch(`${latitude},${longitude}`);
+const directions = (travelmode: 'walking' | 'driving' | 'transit') =>
+  'https://www.google.com/maps/dir/?' + new URLSearchParams({
+    api: '1', origin: '강릉중앙시장 강릉시', destination, travelmode,
+  });
+const primaryMode = place.walkingFromMarket ? 'walking' : 'transit';
+const visitNote = place.beach ? g.swim : area.notice[locale];
+const address = locale === 'ko' ? place.addressKo : place.address;
+const schemas = [{
+  '@context': 'https://schema.org', '@type': 'TouristAttraction',
+  name, alternateName: place.name.ko, description: guide.history, geo: place.geo, hasMap: map,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'KR' },
+  image: new URL(image, Astro.site).href,
+  url: new URL(placePath(locale, place.slug), Astro.site).href,
+}];
+---
+<BaseLayout locale={locale} title={`${name} | ${t.nearby}`} {subpath} {image} {description} {schemas} mapUrl={map}>
+  <article>
+    <header class="section bg-brand text-white">
+      <div class="container grid items-center gap-7 md:grid-cols-2">
+        <div>
+          <a href={`${localizedPath(locale)}#nearby`} class="underline">{t.nearby}</a>
+          <h1 class="my-4 text-4xl font-bold">{name}</h1>
+          <p class="mb-4 text-lg">{description}</p>
+          {place.rating && (
+            <p class="mb-3"><a href="#reviews" class="underline">{score} · {v.rating}</a></p>
+          )}
+          {!place.rating && <p class="mb-3"><a href="#reviews" class="underline">{v.reviews}</a></p>}
+          <p class="mb-3">{t.hours} · {place.hours?.[locale] ?? <a class="underline" href={place.hoursSource}>{v.hoursLink}</a>}</p>
+          <a href={map} class="underline">{t.map}</a>
+        </div>
+        <figure>
+          <img class="w-full rounded-xl" src={image} alt={name} width={place.width} height={place.height} fetchpriority="high" />
+          <figcaption class="mt-2 text-sm">{t.photo} · <a href={place.photo} class="underline">{place.credit === 'Korea Tourism Organization' ? photoCredit : place.credit}</a></figcaption>
+        </figure>
+      </div>
+    </header>
+    <div class="container section grid max-w-4xl gap-8">
+      <div class="grid gap-5 md:grid-cols-3">
+        <section id="intro">
+          <h2 class="section-title">{v.intro}</h2>
+          <p>{guide.route}</p>
+        </section>
+        <section>
+          <h2 class="section-title">{v.advice}</h2>
+          <p>{t.tips[place.group]}</p>
+        </section>
+        <section>
+          <h2 class="section-title">{v.highlights}</h2>
+          <p>{description}</p>
+        </section>
+      </div>
+      <section class="rounded-xl bg-white p-5" id="about">
+        <h2 class="section-title">{g.about(name)}</h2>
+        {place.operator ? (
+          <p class="mb-3 font-semibold">{g.managedBy(place.operator[locale])}</p>
+        ) : place.beach ? (
+          <p class="mb-3 font-semibold">{g.beachNotice}</p>
+        ) : place.operatorNote ? (
+          <p class="mb-3 font-semibold">{place.operatorNote[locale]}</p>
+        ) : null}
+        <p class="mb-3">{description}</p>
+        <a class="underline" href={place.operatorSource}>{place.operator || place.beach ? g.source : g.contact}</a>
+      </section>
+      <section class="rounded-xl bg-white p-5">
+        <h2 class="section-title">{t.basics}</h2>
+        <table class="mt-4 w-full text-left">
+          <tbody class="divide-y divide-slate-200">
+            <tr><th class="py-2 pr-3" scope="row">{v.area}</th><td class="py-2">{t.groups[place.group]}</td></tr>
+            {locale !== 'ko' && <tr><th class="py-2 pr-3" scope="row">{t.local}</th><td class="py-2" lang="ko">{place.name.ko}</td></tr>}
+            <tr><th class="py-2 pr-3" scope="row">{t.address}</th><td class="py-2">{address}</td></tr>
+            {place.operator?.[locale] && <tr><th class="py-2 pr-3" scope="row">{labels[0]}</th><td class="py-2">{place.operator[locale]}</td></tr>}
+            <tr><th class="py-2 pr-3" scope="row">{t.hours}</th><td class="py-2"><a href="#hours" class="underline">{place.hours?.[locale] ?? v.hoursLink}</a></td></tr>
+            <tr><th class="py-2 pr-3" scope="row">{t.fee}</th><td class="py-2"><a href="#admission" class="underline">{place.fee?.[locale] ?? v.feeLink}</a></td></tr>
+            {place.phone && <tr><th class="py-2 pr-3" scope="row">{t.phone}</th><td class="py-2"><a class="underline" href={`tel:${place.phone}`}>{place.phone}</a></td></tr>}
+          </tbody>
+        </table>
+        <ul class="mt-4 space-y-2">
+          <li><a class="underline" href={place.info}>{t.info}</a></li>
+          {place.source !== place.info && <li><a class="underline" href={place.source}>{labels[1]}</a></li>}
+        </ul>
+      </section>
+      <section id="hours">
+        <h2 class="section-title">{t.hours}</h2>
+        {place.hours?.[locale] && <p>{place.hours[locale]}</p>}
+        {place.beach && <p>{g.beachNotice}</p>}
+        <a class="underline" href={place.beach ? place.operatorSource : place.hoursSource}>{v.hoursLink}</a>
+      </section>
+      <section id="admission">
+        <h2 class="section-title">{t.fee}</h2>
+        {place.fee?.[locale] && <p>{place.fee[locale]}</p>}
+        <a class="underline" href={place.feeSource}>{v.feeLink}</a>
+      </section>
+      <section id="transport">
+        <h2 class="section-title">{v.transport}</h2>
+        <p>{g.transportTips[place.group]}</p>
+        <ul class="mt-2 space-y-2">
+          <li><a class="underline" href={directions(primaryMode)}>{place.walkingFromMarket ? g.walk : g.transit}</a></li>
+          <li><a class="underline" href={directions('driving')}>{g.drive}</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="section-title">{v.character}</h2>
+        <p>{guide.history}</p>
+      </section>
+      <section>
+        <h2 class="section-title">{v.route}</h2>
+        <ol class="ml-5 list-decimal space-y-2">
+          {place.steps[locale].map(step => <li>{step}</li>)}
+        </ol>
+      </section>
+      <section>
+        <h2 class="section-title">{v.notice}</h2>
+        <p>{area.notice[locale]}</p>
+        {place.beach && <p class="mt-2">{g.swim}</p>}
+      </section>
+      <section id="photography">
+        <h2 class="section-title">{g.photoTitle}</h2>
+        <p>{guide.photo}</p>
+      </section>
+      <section id="stay">
+        <h2 class="section-title">{v.stay}</h2>
+        <p>{area.stay[locale]}</p>
+      </section>
+      <section id="reviews">
+        <h2 class="section-title">{v.reviews}</h2>
+        {place.rating && (
+          <p class="mb-2">{score} · <a class="underline" href={place.rating.source}>{v.rating}</a> · {v.checked} <time datetime={place.rating.checked}>{place.rating.checked}</time></p>
+        )}
+        <a class="underline" href={map}>{t.reviews}</a>
+      </section>
+      <section id="map">
+        <h2 class="section-title">{v.location}</h2>
+        <p>{address}</p>
+        {locale !== 'ko' && <p lang="ko">{place.addressKo}</p>}
+        <ul class="mt-2 space-y-2">
+          <li><a class="underline" href={map}>{t.map}</a></li>
+          <li><a class="underline" href={directions(primaryMode)}>{t.directions}</a></li>
+          {pin && <li><a class="underline" href={pin}>{g.pin}</a></li>}
+        </ul>
+      </section>
+      <section id="faq">
+        <h2 class="section-title">{labels[2]}</h2>
+        <dl class="space-y-4">
+          <div><dt class="font-bold">{labels[3]}</dt><dd>{description}</dd></div>
+          <div><dt class="font-bold">{labels[4]}</dt><dd>{place.hours?.[locale] ?? t.plan}{' '}<a class="underline" href={place.hoursSource}>{v.hoursLink}</a></dd></div>
+          <div><dt class="font-bold">{labels[5]}</dt><dd>{t.tips[place.group]}{' '}<a class="underline" href={directions(primaryMode)}>{t.directions}</a></dd></div>
+          <div><dt class="font-bold">{g.bestPhoto}</dt><dd>{guide.photo}</dd></div>
+          <div><dt class="font-bold">{place.beach ? g.beachQuestion : g.shortVisit}</dt><dd>{place.beach ? visitNote : place.steps[locale][1]}</dd></div>
+          <div><dt class="font-bold">{v.feeQuestion}</dt><dd>{v.costs}{' '}<a class="underline" href={place.feeSource}>{v.feeLink}</a></dd></div>
+          <div><dt class="font-bold">{v.stayQuestion}</dt><dd>{area.stay[locale]}</dd></div>
+        </dl>
+      </section>
+      <section>
+        <h2 class="section-title">{t.related}</h2>
+        <ul class="space-y-2">
+          {places.filter(p => p.group === place.group && p.slug !== place.slug).slice(0, 4).map(p => (
+            <li><a class="underline" href={placePath(locale, p.slug)}>{p.name[locale]}</a></li>
+          ))}
+          <li><a class="underline" href={`${localizedPath(locale)}#nearby`}>{t.nearby}</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

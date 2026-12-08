@@ -15,19 +15,22 @@ import {
 
 interface Props {
   locale: Locale;
+  subpath?: string;
+  mapUrl?: string;
+  image?: string;
   title?: string;
   description?: string;
   schemas?: Record<string, unknown>[];
 }
 
-const { locale, title, description, schemas = [] } = Astro.props;
+const { locale, title, description, mapUrl, subpath = '', image = '/brand/og-card.svg', schemas = [] } = Astro.props;
 
 const site = Astro.site ?? new URL(`https://gnjungangmarket.com/`);
-const canonical = new URL(localizedPath(locale), site).href;
+const canonical = new URL(localizedPath(locale) + subpath, site).href;
 
 const pageTitle = title ?? siteName[locale];
 const pageDescription = description ?? META_DESC[locale];
-const ogImage = new URL('/brand/og-card.svg', site).href;
+const ogImage = new URL(image, site).href;
 const langs = hreflangMap();
 ---
 
@@ -61,7 +64,7 @@ const langs = hreflangMap();
 
     {
       Object.entries(langs).map(([hk, path]) => (
-        <link rel="alternate" hreflang={hk} href={new URL(path, site).href} />
+        <link rel="alternate" hreflang={hk} href={new URL(path + subpath, site).href} />
       ))
     }
 
@@ -74,11 +77,11 @@ const langs = hreflangMap();
     }
   </head>
   <body>
-    <Header locale={locale} />
+    <Header locale={locale} subpath={subpath} mapUrl={mapUrl} />
     <main id="guide-main" tabindex="-1">
       <slot />
     </main>
-    <Footer locale={locale} />
+    <Footer locale={locale} subpath={subpath} mapUrl={mapUrl} />
     <CookieConsent locale={locale} />
 
     <script is:inline>
