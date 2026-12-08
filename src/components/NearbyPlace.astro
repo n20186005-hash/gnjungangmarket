@@ -29,7 +29,14 @@ const image = `/images/nearby/${place.slug}.jpg`;
 const subpath = `nearby/${place.slug}/`;
 const destination = `${place.name.ko} ${place.addressKo}`;
 const mapSearch = (query: string) => 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query });
-const map = mapSearch(destination);
+const map = place.googlePlaceId
+  ? 'https://www.google.com/maps/search/?' + new URLSearchParams({
+      api: '1', query: destination, query_place_id: place.googlePlaceId,
+    })
+  : mapSearch(destination);
+const ratingSource = place.rating?.provider === 'Google Travel'
+  ? v.rating
+  : v.ratingRepublished.replace('{source}', place.rating?.provider ?? '');
 const { latitude, longitude } = place.geo;
 const sharesCoordinates = places.some(other => other.slug !== place.slug
   && other.geo.latitude === latitude && other.geo.longitude === longitude);
@@ -37,6 +44,7 @@ const pin = sharesCoordinates ? undefined : mapSearch(`${latitude},${longitude}`
 const directions = (travelmode: 'walking' | 'driving' | 'transit') =>
   'https://www.google.com/maps/dir/?' + new URLSearchParams({
     api: '1', origin: '강릉중앙시장 강릉시', destination, travelmode,
+    ...(place.googlePlaceId ? { destination_place_id: place.googlePlaceId } : {}),
   });
 const primaryMode = place.walkingFromMarket ? 'walking' : 'transit';
 const visitNote = place.beach ? g.swim : area.notice[locale];
@@ -58,7 +66,7 @@ const schemas = [{
           <h1 class="my-4 text-4xl font-bold">{name}</h1>
           <p class="mb-4 text-lg">{description}</p>
           {place.rating && (
-            <p class="mb-3"><a href="#reviews" class="underline">{score} · {v.rating}</a></p>
+            <p class="mb-3"><a href="#reviews" class="underline">{score} · {ratingSource}</a></p>
           )}
           {!place.rating && <p class="mb-3"><a href="#reviews" class="underline">{v.reviews}</a></p>}
           <p class="mb-3">{t.hours} · {place.hours?.[locale] ?? <a class="underline" href={place.hoursSource}>{v.hoursLink}</a>}</p>
@@ -160,7 +168,7 @@ const schemas = [{
       <section id="reviews">
         <h2 class="section-title">{v.reviews}</h2>
         {place.rating && (
-          <p class="mb-2">{score} · <a class="underline" href={place.rating.source}>{v.rating}</a> · {v.checked} <time datetime={place.rating.checked}>{place.rating.checked}</time></p>
+          <p class="mb-2">{score} · <a class="underline" href={place.rating.source}>{ratingSource}</a> · {v.checked} <time datetime={place.rating.checked}>{place.rating.checked}</time></p>
         )}
         <a class="underline" href={map}>{t.reviews}</a>
       </section>

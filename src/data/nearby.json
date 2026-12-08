@@ -96,7 +96,14 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": {
+      "score": 4.5,
+      "count": 313,
+      "source": "https://wanderlog.com/place/details/13402163",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJMWmoEPflYTURSpPKX5yzKpA"
   },
   {
     "slug": "gangneung-wolhwageori",
@@ -195,7 +202,14 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://a-cha.app/spot/GW039",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 513,
+      "source": "https://www.koursea.com/place/1701/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJO6JD0_rlYTURmj0SHRXXzFo"
   },
   {
     "slug": "gangneung-myeongju-dong-geori",
@@ -294,7 +308,8 @@
     },
     "hoursSource": "https://www.gn.go.kr/tour/",
     "feeSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=195018",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "gangneungdanojejeonsugyoyukgwan",
@@ -393,7 +408,8 @@
     },
     "hoursSource": "https://www.gn.go.kr/dano",
     "feeSource": "https://www.gn.go.kr/dano",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "gangneung-seongyojang",
@@ -496,8 +512,10 @@
       "score": 4.3,
       "count": 2774,
       "source": "https://www.google.com/travel/hotels/entity/ChoIhKvW3qWDs5mhARoNL2cvMTFoYnI1X3RreRAB?gsas=1",
-      "checked": "2026-12-08"
-    }
+      "checked": "2026-12-08",
+      "provider": "Google Travel"
+    },
+    "googlePlaceId": "ChIJn5peWMrlYTURS0SwuW8GLpQ"
   },
   {
     "slug": "gangneung-ojukheon-siripbangmulgwan",
@@ -597,11 +615,13 @@
     "hoursSource": "http://www.gn.go.kr/museum/",
     "feeSource": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674",
     "rating": {
-      "score": 4.4,
-      "count": 10780,
-      "source": "https://www.google.com/travel/hotels/entity/ChgIt5jtvI_nu6OdARoLL2cvMXdmMzZnMDMQAQ",
+      "score": 4.6,
+      "count": 776,
+      "source": "https://www.top-rated.online/cities/Gangneung-si/place/p/1657018/Daegwallyeong+Museum",
+      "provider": "Top-Rated.Online",
       "checked": "2026-12-08"
-    }
+    },
+    "googlePlaceId": "ChIJs8tjDbnlYTURo2DEXDegOGw"
   },
   {
     "slug": "gangneungsirimmisulgwan-sorol",
@@ -700,7 +720,14 @@
     },
     "hoursSource": "https://www.gn.go.kr/mu/contents.do?key=6605",
     "feeSource": "https://www.gn.go.kr/mu/contents.do?key=6605",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 175,
+      "source": "https://www.google.co.kr/travel/hotels/entity/CgoIgIiQju-6rdQNEAE?hl=ko-KR",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": null
   },
   {
     "slug": "gangneung-gyeongpodae",
@@ -803,8 +830,10 @@
       "score": 4.5,
       "count": 1855,
       "source": "https://www.google.com/travel/hotels/entity/ChgIt5jtvI_nu6OdARoLL2cvMXdmMzZnMDMQAQ",
-      "checked": "2026-12-08"
-    }
+      "checked": "2026-12-08",
+      "provider": "Google Travel"
+    },
+    "googlePlaceId": "ChIJvc4SpiXkYTUR1Vd7FjxfXDo"
   },
   {
     "slug": "gyeongpoho",
@@ -903,7 +932,14 @@
     },
     "hoursSource": "https://visitgangneung.net",
     "feeSource": "https://visitgangneung.net",
-    "rating": null
+    "rating": {
+      "score": 4.4,
+      "count": 580,
+      "source": "https://www.koursea.com/place/1695/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJeX0RpiXkYTUResqZFyoPnhU"
   },
   {
     "slug": "gyeongpogasiyeonseupji",
@@ -1002,7 +1038,8 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "heogyun-heonanseolheon-ginyeomgongwon-2",
@@ -1101,7 +1138,14 @@
     },
     "hoursSource": "https://visitgangneung.net/ko/",
     "feeSource": "https://visitgangneung.net/ko/",
-    "rating": null
+    "rating": {
+      "score": 4.4,
+      "count": 3409,
+      "source": "https://wanderlog.com/place/details/281559",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJ62xT8ZvmYTURIBBCJSBpY6Q"
   },
   {
     "slug": "chodangsundubumaeul",
@@ -1200,7 +1244,14 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221275",
-    "rating": null
+    "rating": {
+      "score": 3.6,
+      "count": 474,
+      "source": "https://wanderlog.com/place/details/281555",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJy_1lrJfmYTUR0PnAEqOIgxM"
   },
   {
     "slug": "areuttemyujieom-gangneung",
@@ -1299,7 +1350,14 @@
     },
     "hoursSource": "https://kr.artemuseum.com/",
     "feeSource": "https://kr.artemuseum.com/",
-    "rating": null
+    "rating": {
+      "score": 4.6,
+      "count": 3093,
+      "source": "https://wanderlog.com/place/details/2233803",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJoUu3n2LnYTURY4nBu-SE2qg"
   },
   {
     "slug": "gyeongpo-akuarium",
@@ -1398,7 +1456,14 @@
     },
     "hoursSource": "http://gg-aqua.com/",
     "feeSource": "http://gg-aqua.com/",
-    "rating": null
+    "rating": {
+      "score": 3.9,
+      "count": 1839,
+      "source": "https://wanderlog.com/ko/place/details/8727373",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJHRZlz5zmYTUR75KB7tEiCvw"
   },
   {
     "slug": "gyeongpohaesuyokjang",
@@ -1494,10 +1559,12 @@
     "feeSource": "https://www.gn.go.kr/tour/",
     "rating": {
       "score": 4.4,
-      "count": 8210,
-      "source": "https://www.google.com/travel/hotels/entity/ChkIq62p2MyZl4pPGg0vZy8xMWtmcTZnOTA1EAE",
+      "count": 8211,
+      "source": "https://www.google.com/travel/hotels/entity/ChkI67e864SRos3RARoLL2cvMXRsYmxfam4QAQ",
+      "provider": "Google Travel",
       "checked": "2026-12-08"
-    }
+    },
+    "googlePlaceId": "ChIJjxBqWB3kYTUR_ft_zEchqyE"
   },
   {
     "slug": "gangmunhaebyeon",
@@ -1593,10 +1660,12 @@
     "feeSource": "https://gangneung.webforai.kr/en/places/gangmunhaebyeon/",
     "rating": {
       "score": 4.4,
-      "count": 955,
-      "source": "https://www.google.com/travel/hotels/entity/ChkIq62p2MyZl4pPGg0vZy8xMWtmcTZnOTA1EAE",
+      "count": 956,
+      "source": "https://www.google.com/travel/hotels/entity/ChkI67e864SRos3RARoLL2cvMXRsYmxfam4QAQ",
+      "provider": "Google Travel",
       "checked": "2026-12-08"
-    }
+    },
+    "googlePlaceId": "ChIJ70y4vL3mYTURsw4SBNF1HJY"
   },
   {
     "slug": "anmokhaebyeon",
@@ -1690,7 +1759,14 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 10216,
+      "source": "https://www.koursea.com/place/1699/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJp34D6ALnYTURCo6jlNYaCoQ"
   },
   {
     "slug": "songjeonghaebyeon",
@@ -1784,7 +1860,14 @@
     },
     "hoursSource": "https://visitgangneung.net",
     "feeSource": "https://visitgangneung.net",
-    "rating": null
+    "rating": {
+      "score": 4.6,
+      "count": 66,
+      "source": "https://www.koursea.com/place/1700/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJYfM_hOTmYTURwYNvdUxuNHE"
   },
   {
     "slug": "namhangjinhaebyeon",
@@ -1878,7 +1961,8 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "moraesigyegongwon",
@@ -1977,7 +2061,14 @@
     },
     "hoursSource": "http://opentour.gtdc.or.kr",
     "feeSource": "http://opentour.gtdc.or.kr",
-    "rating": null
+    "rating": {
+      "score": 4.0,
+      "count": 6177,
+      "source": "https://www.google.com/travel/hotels/entity/ChcImKDQ4bvLoLgIGgsvZy8xdHMzY2dnMhAB",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJH67aXS7DYTURxzsawRACDMg"
   },
   {
     "slug": "jeongdongjinyeok",
@@ -2076,7 +2167,14 @@
     },
     "hoursSource": "https://www.korail.com/",
     "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=587&vcontsId=68461",
-    "rating": null
+    "rating": {
+      "score": 4.5,
+      "count": 165,
+      "source": "https://www.koursea.com/place/1708/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJ5Qz7xyvDYTURHKJzjE7I_ps"
   },
   {
     "slug": "haseullaateuwoldeu",
@@ -2175,7 +2273,14 @@
     },
     "hoursSource": "https://www.museumhaslla.com/",
     "feeSource": "https://www.museumhaslla.com/hasllaeng",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 4427,
+      "source": "https://www.google.com/travel/hotels/entity/ChcImKDQ4bvLoLgIGgsvZy8xdHMzY2dnMhAB",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJm6SmvyvDYTURnQOt0HNja1Y"
   },
   {
     "slug": "jeongdongsimgok-badabuchaegil",
@@ -2277,7 +2382,14 @@
     },
     "hoursSource": "https://www.gtdc.or.kr/searoad/buchae_intro",
     "feeSource": "https://www.gtdc.or.kr/searoad/buchae_intro",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 3510,
+      "source": "https://www.google.com/travel/hotels/entity/ChcImKDQ4bvLoLgIGgsvZy8xdHMzY2dnMhAB",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": null
   },
   {
     "slug": "deungmyeongnakgasa",
@@ -2376,7 +2488,8 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "sodoradeulbawigongwon",
@@ -2470,7 +2583,14 @@
     },
     "hoursSource": "https://visitgangneung.net/",
     "feeSource": "https://visitgangneung.net/",
-    "rating": null
+    "rating": {
+      "score": 4.3,
+      "count": 3795,
+      "source": "https://www.koursea.com/place/2341/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJpwW4urDiYTUR12-zBM6ElRg"
   },
   {
     "slug": "jumunjin-deungdae",
@@ -2569,7 +2689,8 @@
     },
     "hoursSource": "https://visitgangneung.net",
     "feeSource": "https://visitgangneung.net",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "jumunjinsusansijang",
@@ -2668,7 +2789,14 @@
     },
     "hoursSource": "http://jumunjin-market.co.kr",
     "feeSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=90550",
-    "rating": null
+    "rating": {
+      "score": 3.9,
+      "count": 13475,
+      "source": "https://wanderlog.com/place/details/587252",
+      "provider": "Wanderlog",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJ9agJutHiYTURSC6sARVkuiY"
   },
   {
     "slug": "yeongjinhaebyeon",
@@ -2762,7 +2890,14 @@
     },
     "hoursSource": "https://visitgangneung.net",
     "feeSource": "https://visitgangneung.net",
-    "rating": null
+    "rating": {
+      "score": 4.6,
+      "count": 192,
+      "source": "https://www.koursea.com/place/2318/",
+      "provider": "Koursea",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJfRp1U9zjYTUR_7ytH2A4rU4"
   },
   {
     "slug": "gangneung-solhyangsumogwon",
@@ -2861,7 +2996,8 @@
     },
     "hoursSource": "https://www.gn.go.kr/solhyang",
     "feeSource": "https://www.gn.go.kr/solhyang",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "odaesan-sogeumganggyegok",
@@ -2960,7 +3096,8 @@
     },
     "hoursSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
     "feeSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
-    "rating": null
+    "rating": null,
+    "googlePlaceId": null
   },
   {
     "slug": "gungnipdaegwallyeongjayeonhyuyangnim",
@@ -3059,7 +3196,14 @@
     },
     "hoursSource": "https://www.foresttrip.go.kr",
     "feeSource": "https://www.foresttrip.go.kr",
-    "rating": null
+    "rating": {
+      "score": 4.5,
+      "count": 523,
+      "source": "https://www.google.co.kr/travel/hotels/entity/ChgIouaGx-z83bHdARoLL2cvMXZiOTl4bnEQBA",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": null
   },
   {
     "slug": "daegwallyeongbangmulgwan",
@@ -3158,6 +3302,13 @@
     },
     "hoursSource": "http://www.gn.go.kr/museum",
     "feeSource": "http://www.gn.go.kr/museum",
-    "rating": null
+    "rating": {
+      "score": 3.8,
+      "count": 503,
+      "source": "https://www.top-rated.online/cities/Gangneung-si/place/p/1657018/Daegwallyeong+Museum",
+      "provider": "Top-Rated.Online",
+      "checked": "2026-12-08"
+    },
+    "googlePlaceId": "ChIJ7aEq8PPxYTURNzJGifD0M9E"
   }
 ]
