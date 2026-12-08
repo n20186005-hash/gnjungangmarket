@@ -1,0 +1,1366 @@
+[
+  {
+    "slug": "gangneung-daedohobu-gwana",
+    "group": 0,
+    "name": {
+      "ko": "강릉 대도호부 관아",
+      "en": "Gangneung Daedohobu Government Office",
+      "zh": "江陵大都护府官衙",
+      "ja": "江陵大都護府官衙"
+    },
+    "focus": {
+      "ko": "기와지붕과 관아 마당",
+      "en": "Tiled roofs and the government courtyard",
+      "zh": "瓦顶与官衙院落",
+      "ja": "瓦屋根と官衙の中庭"
+    },
+    "address": "6 Imyeong-ro 131beon-gil, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 임영로131번길 6",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7532215015504,
+      "longitude": 128.892094048853
+    },
+    "phone": "+82-33-640-4468",
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-daedohobu-gwana/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/79/3378379_image2_1.JPG",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00 · 월요일 휴무",
+      "en": "09:00–18:00 · closed Mondays",
+      "zh": "09:00–18:00 · 周一关闭",
+      "ja": "09:00–18:00 · 月曜休館"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "gangneung-wolhwageori",
+    "group": 0,
+    "name": {
+      "ko": "강릉 월화거리",
+      "en": "Gangneung Wolhwa Street",
+      "zh": "月花街",
+      "ja": "月花通り"
+    },
+    "focus": {
+      "ko": "옛 철길을 따라 시장에서 강변으로",
+      "en": "A former railway from the market to the river",
+      "zh": "沿旧铁路线从市场走到河边",
+      "ja": "市場から川へ続く旧線路跡"
+    },
+    "address": "2111 Gyeonggang-ro (Imdang-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 경강로 2111 (임당동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.755846288051,
+      "longitude": 128.897418452855
+    },
+    "phone": "+82-33-640-5618",
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-wolhwageori/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/49/2921849_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": null,
+    "operator": null,
+    "width": 940,
+    "height": 625
+  },
+  {
+    "slug": "gangneung-myeongju-dong-geori",
+    "group": 0,
+    "name": {
+      "ko": "강릉 명주동 거리",
+      "en": "Gangneung Myeongju-dong Streets",
+      "zh": "明州洞街区",
+      "ja": "明州洞の街並み"
+    },
+    "focus": {
+      "ko": "낮은 주택과 골목의 문화 공간",
+      "en": "Low-rise homes and cultural spaces in the lanes",
+      "zh": "低层民居与巷内文化空间",
+      "ja": "低層の住宅と路地の文化施設"
+    },
+    "address": "Myeongju-dong, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 명주동",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7510828841203,
+      "longitude": 128.892696835391
+    },
+    "phone": "+82-33-640-4537",
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-myeongju-dong-geori/",
+    "info": "https://www.gn.go.kr/tour/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/65/3048465.JPG",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": null,
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "gangneungdanojejeonsugyoyukgwan",
+    "group": 0,
+    "name": {
+      "ko": "강릉단오제전수교육관",
+      "en": "Gangneung Danoje Festival Transmission Education Center",
+      "zh": "江陵端午祭传承教育馆",
+      "ja": "江陵端午祭伝承教育館"
+    },
+    "focus": {
+      "ko": "단오제 제례와 공연의 전승",
+      "en": "The rituals and performances of Danoje",
+      "zh": "江陵端午祭的祭礼与表演传承",
+      "ja": "端午祭の祭礼と芸能の継承"
+    },
+    "address": "1 Danojang-gil (Noam-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 단오장길 1 (노암동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.74813051,
+      "longitude": 128.8949967058
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/gangneungdanojejeonsugyoyukgwan/",
+    "info": "https://www.gn.go.kr/dano",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/67/3047867_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00 · 일요일 및 지정 공휴일 휴관",
+      "en": "09:00–18:00 · closed Sundays and listed holidays",
+      "zh": "09:00–18:00 · 周日及指定节日闭馆",
+      "ja": "09:00–18:00 · 日曜と指定祝日は休館"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "gangneung-seongyojang",
+    "group": 0,
+    "name": {
+      "ko": "강릉 선교장",
+      "en": "Seongyojang House",
+      "zh": "船桥庄",
+      "ja": "船橋荘"
+    },
+    "focus": {
+      "ko": "활래정 연못과 조선 시대 가옥",
+      "en": "Hwallaejeong pond and a Joseon residence",
+      "zh": "活来亭池塘与朝鲜王朝宅邸",
+      "ja": "活来亭の池と朝鮮王朝の邸宅"
+    },
+    "address": "63, Unjeong-gil, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 운정길 63 (운정동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7865034333442,
+      "longitude": 128.885049242082
+    },
+    "phone": "+82-33-648-5303",
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-seongyojang/",
+    "info": "http://www.knsgj.net",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/70/2536370.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00",
+      "en": "09:00–18:00",
+      "zh": "09:00–18:00",
+      "ja": "09:00–18:00"
+    },
+    "fee": {
+      "ko": "일반 5,000원",
+      "en": "Standard admission ₩5,000",
+      "zh": "普通票 5,000 韩元",
+      "ja": "一般 5,000ウォン"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "gangneung-ojukheon-siripbangmulgwan",
+    "group": 0,
+    "name": {
+      "ko": "강릉 오죽헌·시립박물관",
+      "en": "Gangneung Ojukheon·Municipal Museum",
+      "zh": "乌竹轩与江陵市立博物馆",
+      "ja": "烏竹軒・江陵市立博物館"
+    },
+    "focus": {
+      "ko": "검은 대나무와 율곡 이이의 옛집",
+      "en": "Dark bamboo and the historic home of Yi I",
+      "zh": "黑竹与栗谷李珥故居",
+      "ja": "黒竹と栗谷李珥の旧宅"
+    },
+    "address": "24 Yulgok-ro 3139beon-gil (Jukheon-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 율곡로3139번길 24 (죽헌동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.779138874844655,
+      "longitude": 128.87966210169768
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-ojukheon-siripbangmulgwan/",
+    "info": "http://www.gn.go.kr/museum/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/72/2536372.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00 · 매표 마감 17:00",
+      "en": "09:00–18:00 · ticket sales end at 17:00",
+      "zh": "09:00–18:00 · 售票至 17:00",
+      "ja": "09:00–18:00 · 券売は17:00まで"
+    },
+    "fee": null,
+    "operator": {
+      "ko": "강릉시 오죽헌·시립박물관",
+      "en": "Gangneung City Ojukheon and Municipal Museum",
+      "zh": "江陵市乌竹轩与市立博物馆",
+      "ja": "江陵市烏竹軒・市立博物館"
+    },
+    "width": 1280,
+    "height": 831
+  },
+  {
+    "slug": "gangneungsirimmisulgwan-sorol",
+    "group": 0,
+    "name": {
+      "ko": "강릉시립미술관 솔올",
+      "en": "Gangneung Municipal Art Museum Sorol",
+      "zh": "江陵市立美术馆 Solol",
+      "ja": "江陵市立美術館ソロル"
+    },
+    "focus": {
+      "ko": "밝은 외벽과 중정을 갖춘 미술관",
+      "en": "A museum with pale walls and a courtyard",
+      "zh": "浅色外墙与内庭里的艺术展",
+      "ja": "明るい外壁と中庭のある美術館"
+    },
+    "address": "45 Won-daero (Gyo-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 원대로 45 (교동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.75887118797412,
+      "longitude": 128.87959895266476
+    },
+    "phone": "+82-33-660-2446",
+    "source": "https://gangneung.webforai.kr/en/places/gangneungsirimmisulgwan-sorol/",
+    "info": "https://www.gn.go.kr/mu/contents.do?key=6605",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/98/3100598_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "10:00–18:00 · 마감 17:30",
+      "en": "10:00–18:00 · cutoff 17:30",
+      "zh": "10:00–18:00 · 截止 17:30",
+      "ja": "10:00–18:00 · 締切 17:30"
+    },
+    "fee": {
+      "ko": "전시별로 다름",
+      "en": "Varies by exhibition",
+      "zh": "按展览定价",
+      "ja": "展覧会によって異なります"
+    },
+    "operator": {
+      "ko": "강릉시립미술관",
+      "en": "Gangneung Municipal Art Museum",
+      "zh": "江陵市立美术馆",
+      "ja": "江陵市立美術館"
+    },
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "gangneung-gyeongpodae",
+    "group": 1,
+    "name": {
+      "ko": "강릉 경포대",
+      "en": "Gyeongpodae Pavilion",
+      "zh": "镜浦台",
+      "ja": "鏡浦台"
+    },
+    "focus": {
+      "ko": "누각의 지붕선과 경포호 전망",
+      "en": "A pavilion roofline above Gyeongpo Lake",
+      "zh": "楼阁屋脊与镜浦湖景",
+      "ja": "楼閣の屋根と鏡浦湖の眺め"
+    },
+    "address": "365 Gyeongpo-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 경포로 365 (저동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7955136762,
+      "longitude": 128.8964839666
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-gyeongpodae/",
+    "info": "https://visitgangneung.net",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/32/4119532_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "gyeongpoho",
+    "group": 1,
+    "name": {
+      "ko": "경포호(철새도래지)",
+      "en": "Gyeongpo Lake (Migratory Bird Habitat)",
+      "zh": "镜浦湖",
+      "ja": "鏡浦湖"
+    },
+    "focus": {
+      "ko": "호숫길에서 만나는 물새와 반영",
+      "en": "Waterbirds and reflections along the lakeside path",
+      "zh": "沿湖步道看水鸟和倒影",
+      "ja": "湖畔の水鳥と水面の映り込み"
+    },
+    "address": "Jeo-dong, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 저동",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7967,
+      "longitude": 128.9021
+    },
+    "phone": "+82-33-640-4531",
+    "source": "https://gangneung.webforai.kr/en/places/gyeongpoho/",
+    "info": "https://visitgangneung.net",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/81/2825581.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 719
+  },
+  {
+    "slug": "gyeongpogasiyeonseupji",
+    "group": 1,
+    "name": {
+      "ko": "경포가시연습지",
+      "en": "Gyeongpo Gasiyeon Wetland",
+      "zh": "镜浦芡实湿地",
+      "ja": "鏡浦オニバス湿地"
+    },
+    "focus": {
+      "ko": "얕은 물을 채운 수생식물",
+      "en": "Aquatic plants in shallow water",
+      "zh": "浅水中的湿地植物",
+      "ja": "浅瀬に茂る水生植物"
+    },
+    "address": "643 Unjeong-dong, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 운정동 643",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7894061272742,
+      "longitude": 128.898650615633
+    },
+    "phone": "+82-33-660-2668",
+    "source": "https://gangneung.webforai.kr/en/places/gyeongpogasiyeonseupji/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/19/3492919_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 626
+  },
+  {
+    "slug": "heogyun-heonanseolheon-ginyeomgongwon-2",
+    "group": 1,
+    "name": {
+      "ko": "허균·허난설헌 기념공원",
+      "en": "Heo Gyun and Heo Nanseolheon Memorial Park",
+      "zh": "许筠与许兰雪轩纪念公园",
+      "ja": "許筠・許蘭雪軒記念公園"
+    },
+    "focus": {
+      "ko": "두 문인의 발자취와 소나무 길",
+      "en": "Two writers and a walk through the pines",
+      "zh": "两位文人的足迹与松林步道",
+      "ja": "二人の文人の足跡と松林の道"
+    },
+    "address": "1-29 Nanseolheon-ro 193beon-gil, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 난설헌로193번길 1-29 (초당동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.79103353246732,
+      "longitude": 128.90955240715397
+    },
+    "phone": "+82-33-640-4798",
+    "source": "https://gangneung.webforai.kr/en/places/heogyun-heonanseolheon-ginyeomgongwon-2/",
+    "info": "https://visitgangneung.net/ko/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/11/3493211_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "공원 상시 개방 · 기념관 09:00–18:00",
+      "en": "Park open at all times · memorial hall 09:00–18:00",
+      "zh": "公园全天开放 · 纪念馆 09:00–18:00",
+      "ja": "公園は常時開放 · 記念館は09:00–18:00"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 529
+  },
+  {
+    "slug": "chodangsundubumaeul",
+    "group": 1,
+    "name": {
+      "ko": "초당순두부마을",
+      "en": "Chodang Sundubu Village",
+      "zh": "草堂嫩豆腐村",
+      "ja": "草堂スンドゥブ村"
+    },
+    "focus": {
+      "ko": "점심으로 즐기는 초당순두부",
+      "en": "Chodang soft tofu for lunch",
+      "zh": "到草堂吃一顿嫩豆腐午餐",
+      "ja": "昼食に楽しむ草堂スンドゥブ"
+    },
+    "address": "146-35 Gangmun-dong, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강문동 146-35",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7945,
+      "longitude": 128.9155
+    },
+    "phone": "+82-33-640-4531",
+    "source": "https://gangneung.webforai.kr/en/places/chodangsundubumaeul/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/54/2028954.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "점포별로 다름",
+      "en": "Varies by shop",
+      "zh": "以各店铺营业时间为准",
+      "ja": "店舗ごとに異なります"
+    },
+    "fee": null,
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "areuttemyujieom-gangneung",
+    "group": 1,
+    "name": {
+      "ko": "아르떼뮤지엄 강릉",
+      "en": "ARTE Museum Valley Gangneung",
+      "zh": "江陵 ARTE 沉浸式艺术馆",
+      "ja": "アルテミュージアム江陵"
+    },
+    "focus": {
+      "ko": "벽과 바닥을 잇는 영상 전시",
+      "en": "Projections that wrap around walls and floors",
+      "zh": "从墙面延伸到地面的影像展",
+      "ja": "壁から床まで広がる映像展示"
+    },
+    "address": "131 Nanseolheon-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 난설헌로 131 (초당동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7900340111,
+      "longitude": 128.9078747054
+    },
+    "phone": "1899-5008",
+    "source": "https://gangneung.webforai.kr/en/places/areuttemyujieom-gangneung/",
+    "info": "https://kr.artemuseum.com/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/33/3085833_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "10:00–20:00 · 입장 마감 19:00",
+      "en": "10:00–20:00 · last entry 19:00",
+      "zh": "10:00–20:00 · 最晚入场 19:00",
+      "ja": "10:00–20:00 · 最終入場 19:00"
+    },
+    "fee": {
+      "ko": "일반 19,000원",
+      "en": "Standard admission ₩19,000",
+      "zh": "普通票 19,000 韩元",
+      "ja": "一般 19,000ウォン"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 626
+  },
+  {
+    "slug": "gyeongpo-akuarium",
+    "group": 1,
+    "name": {
+      "ko": "경포 아쿠아리움",
+      "en": "Gyeongpo Aquarium",
+      "zh": "镜浦水族馆",
+      "ja": "鏡浦アクアリウム"
+    },
+    "focus": {
+      "ko": "수조를 돌며 관찰하는 물속 생물",
+      "en": "Aquatic life on a tank-by-tank visit",
+      "zh": "逐个水槽观察水生动物",
+      "ja": "水槽を巡って観察する水の生き物"
+    },
+    "address": "131 Nanseolheon-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 난설헌로 131",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7900340111,
+      "longitude": 128.9078747054
+    },
+    "phone": "+82-33-645-7887",
+    "source": "https://gangneung.webforai.kr/en/places/gyeongpo-akuarium/",
+    "info": "http://gg-aqua.com/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/60/2436860.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "10:00–18:00 · 입장 마감 17:30",
+      "en": "10:00–18:00 · last entry 17:30",
+      "zh": "10:00–18:00 · 最晚入场 17:30",
+      "ja": "10:00–18:00 · 最終入場 17:30"
+    },
+    "fee": {
+      "ko": "일반 20,000원",
+      "en": "Standard admission ₩20,000",
+      "zh": "普通票 20,000 韩元",
+      "ja": "一般 20,000ウォン"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "gyeongpohaesuyokjang",
+    "group": 1,
+    "name": {
+      "ko": "경포해수욕장",
+      "en": "Gyeongpo Beach",
+      "zh": "镜浦海水浴场",
+      "ja": "鏡浦海水浴場"
+    },
+    "focus": {
+      "ko": "넓은 모래사장과 뒤편 소나무 길",
+      "en": "Broad sands with a pine path behind the beach",
+      "zh": "开阔沙滩与后方松林步道",
+      "ja": "広い砂浜と背後の松林の道"
+    },
+    "address": "514 Changhae-ro (Anhyeon-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 창해로 514 (안현동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.8034055083,
+      "longitude": 128.9102102476
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/gyeongpohaesuyokjang/",
+    "info": "https://www.gn.go.kr/tour/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/72/2617272.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 768
+  },
+  {
+    "slug": "gangmunhaebyeon",
+    "group": 1,
+    "name": {
+      "ko": "강문해변",
+      "en": "Gangmun Beach",
+      "zh": "江门海滩",
+      "ja": "江門海岸"
+    },
+    "focus": {
+      "ko": "일출에 물드는 강문 해안",
+      "en": "Sunrise over the Gangmun shoreline",
+      "zh": "看日出染亮江门海岸",
+      "ja": "朝日に染まる江門の海岸"
+    },
+    "address": "352 Changhae-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 창해로 352",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7947975418,
+      "longitude": 128.919015147
+    },
+    "phone": "+82-33-660-3865",
+    "source": "https://gangneung.webforai.kr/en/places/gangmunhaebyeon/",
+    "info": "https://gangneung.webforai.kr/en/places/gangmunhaebyeon/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/52/4120552_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "anmokhaebyeon",
+    "group": 1,
+    "name": {
+      "ko": "안목해변",
+      "en": "Anmokhaebyeon Beach",
+      "zh": "安木海滩",
+      "ja": "安木海岸"
+    },
+    "focus": {
+      "ko": "모래사장 산책과 바닷가 커피",
+      "en": "A sandy walk and coffee by the sea",
+      "zh": "沙滩散步与海边咖啡",
+      "ja": "砂浜の散歩と海辺のコーヒー"
+    },
+    "address": "20-1 Changhae-ro 14beon-gil, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 창해로14번길 20-1",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7722617595,
+      "longitude": 128.9482754051
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/anmokhaebyeon/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/76/1798976.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "songjeonghaebyeon",
+    "group": 1,
+    "name": {
+      "ko": "송정해변",
+      "en": "Songjeong Beach",
+      "zh": "松亭海滩",
+      "ja": "松亭海岸"
+    },
+    "focus": {
+      "ko": "파도 소리가 닿는 해송 숲길",
+      "en": "A coastal pine path within earshot of the waves",
+      "zh": "听得见浪声的海松步道",
+      "ja": "波音が聞こえる海辺の松林"
+    },
+    "address": "118 Changhae-ro (Songjeong-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 창해로 118 (송정동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.78009716,
+      "longitude": 128.9371294664
+    },
+    "phone": "+82-33-660-3887",
+    "source": "https://gangneung.webforai.kr/en/places/songjeonghaebyeon/",
+    "info": "https://visitgangneung.net",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/75/4120375_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "namhangjinhaebyeon",
+    "group": 1,
+    "name": {
+      "ko": "남항진해변(남항진해수욕장)",
+      "en": "Namhangjin Beach",
+      "zh": "南项津海滩",
+      "ja": "南項津海岸"
+    },
+    "focus": {
+      "ko": "남대천 하구와 동해가 만나는 모래사장",
+      "en": "Sand where the Namdaecheon estuary reaches the sea",
+      "zh": "南大川河口与东海相接的沙滩",
+      "ja": "南大川の河口と東海が出会う砂浜"
+    },
+    "address": "67 Gonghang-gil 127beon-gil (Namhangjin-dong), Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 공항길127번길 67 (남항진동)",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.763969813792606,
+      "longitude": 128.9543157073508
+    },
+    "phone": "+82-33-660-3953",
+    "source": "https://gangneung.webforai.kr/en/places/namhangjinhaebyeon/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/38/3341438_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "moraesigyegongwon",
+    "group": 2,
+    "name": {
+      "ko": "모래시계공원",
+      "en": "Sandglass Park",
+      "zh": "沙漏公园",
+      "ja": "砂時計公園"
+    },
+    "focus": {
+      "ko": "해안 공원에 서 있는 거대한 모래시계",
+      "en": "A giant sandglass in a coastal park",
+      "zh": "海滨公园里的巨型沙漏",
+      "ja": "海沿いの公園に立つ巨大な砂時計"
+    },
+    "address": "990-1 Heonhwa-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강동면 헌화로 990-1",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.6871057814,
+      "longitude": 129.0379796598
+    },
+    "phone": null,
+    "source": "https://gangneung.webforai.kr/en/places/moraesigyegongwon/",
+    "info": "http://opentour.gtdc.or.kr",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/52/4075952_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "jeongdongjinyeok",
+    "group": 2,
+    "name": {
+      "ko": "정동진역",
+      "en": "Jeongdongjin Station",
+      "zh": "正东津站",
+      "ja": "正東津駅"
+    },
+    "focus": {
+      "ko": "동해 바로 옆을 지나는 철길",
+      "en": "Railway tracks beside the East Sea",
+      "zh": "紧邻东海的铁路线",
+      "ja": "東海のすぐそばを通る線路"
+    },
+    "address": "17 Jeongdongyeok-gil, Gangdong-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강동면 정동역길 17",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.6913603281,
+      "longitude": 129.0325745068
+    },
+    "phone": "+82-33-640-4536",
+    "source": "https://gangneung.webforai.kr/en/places/jeongdongjinyeok/",
+    "info": "https://gangneung.webforai.kr/en/places/jeongdongjinyeok/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/30/2536430.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": null,
+    "fee": null,
+    "operator": null,
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "slug": "haseullaateuwoldeu",
+    "group": 2,
+    "name": {
+      "ko": "하슬라아트월드",
+      "en": "Haslla Art World",
+      "zh": "哈斯拉艺术世界",
+      "ja": "ハスラアートワールド"
+    },
+    "focus": {
+      "ko": "바다를 향한 야외 조각과 실내 전시",
+      "en": "Seaward sculptures and indoor galleries",
+      "zh": "面海的户外雕塑与室内展厅",
+      "ja": "海を向く屋外彫刻と屋内展示"
+    },
+    "address": "1441 Yulgok-ro, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강동면 율곡로 1441",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7064767296551,
+      "longitude": 129.010203568499
+    },
+    "phone": "+82-33-644-9411",
+    "source": "https://gangneung.webforai.kr/en/places/haseullaateuwoldeu/",
+    "info": "https://www.museumhaslla.com/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/86/3020986.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00",
+      "en": "09:00–18:00",
+      "zh": "09:00–18:00",
+      "ja": "09:00–18:00"
+    },
+    "fee": {
+      "ko": "일반 17,000원",
+      "en": "Standard admission ₩17,000",
+      "zh": "普通票 17,000 韩元",
+      "ja": "一般 17,000ウォン"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "slug": "jeongdongsimgok-badabuchaegil",
+    "group": 2,
+    "name": {
+      "ko": "정동심곡 바다부채길",
+      "en": "Jeongdongsimgok Badabuchaegil",
+      "zh": "正东深谷海扇步道",
+      "ja": "正東深谷パダブチェキル"
+    },
+    "focus": {
+      "ko": "바다 절벽 아래의 데크 산책로",
+      "en": "A deck path beneath coastal cliffs",
+      "zh": "海崖下方的栈道",
+      "ja": "海食崖の下を通るデッキ道"
+    },
+    "address": "114-3 Simgok-ri, Gangdong-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강동면 심곡리 114-3",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.6662,
+      "longitude": 129.0542
+    },
+    "phone": [
+      "+82-33-641-9445",
+      "+82-33-641-9444"
+    ],
+    "source": "https://gangneung.webforai.kr/en/places/jeongdongsimgok-badabuchaegil/",
+    "info": "https://www.gtdc.or.kr/searoad/buchae_intro",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/31/3542431.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "4–10월 09:00–17:30 · 11–3월 09:00–16:30",
+      "en": "Apr–Oct 09:00–17:30 · Nov–Mar 09:00–16:30",
+      "zh": "4–10 月 09:00–17:30 · 11–3 月 09:00–16:30",
+      "ja": "4～10月 09:00–17:30 · 11～3月 09:00–16:30"
+    },
+    "fee": {
+      "ko": "일반 5,000원",
+      "en": "Standard admission ₩5,000",
+      "zh": "普通票 5,000 韩元",
+      "ja": "一般 5,000ウォン"
+    },
+    "operator": {
+      "ko": "강릉관광개발공사",
+      "en": "Gangneung Tourism Development Corporation",
+      "zh": "江陵观光开发公社",
+      "ja": "江陵観光開発公社"
+    },
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "deungmyeongnakgasa",
+    "group": 2,
+    "name": {
+      "ko": "등명낙가사",
+      "en": "Deungmyeong Nakgasa Temple",
+      "zh": "灯明洛伽寺",
+      "ja": "燈明洛伽寺"
+    },
+    "focus": {
+      "ko": "법당과 숲이 맞닿는 사찰 마당",
+      "en": "A temple courtyard where halls meet forest",
+      "zh": "佛殿与山林相接的寺院",
+      "ja": "堂宇と林が接する寺の境内"
+    },
+    "address": "16 Gwaebangsan-gil, Gangdong-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 강동면 괘방산길 16",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7116288147888,
+      "longitude": 129.006775959352
+    },
+    "phone": "+82-33-644-5337",
+    "source": "https://gangneung.webforai.kr/en/places/deungmyeongnakgasa/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/53/3378353_image2_1.JPG",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "sodoradeulbawigongwon",
+    "group": 3,
+    "name": {
+      "ko": "소돌아들바위공원",
+      "en": "Sodol Adeul Rock Park",
+      "zh": "小乭儿子岩公园",
+      "ja": "ソドル・アドゥル岩公園"
+    },
+    "focus": {
+      "ko": "파도가 부딪치는 바위 해안",
+      "en": "Surf breaking on a rocky shoreline",
+      "zh": "看浪花拍打岩岸",
+      "ja": "岩礁に波が打ち寄せる海岸"
+    },
+    "address": "1976 Haean-ro, Jumunjin-eup, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 주문진읍 해안로 1976",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.9057,
+      "longitude": 128.8302
+    },
+    "phone": "+82-33-640-4535",
+    "source": "https://gangneung.webforai.kr/en/places/sodoradeulbawigongwon/",
+    "info": "https://visitgangneung.net/",
+    "photo": "https://tong.visitkorea.or.kr/cms2/website/69/3590269.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 1280,
+    "height": 853
+  },
+  {
+    "slug": "jumunjin-deungdae",
+    "group": 3,
+    "name": {
+      "ko": "주문진 등대",
+      "en": "Jumunjin Lighthouse",
+      "zh": "注文津灯塔",
+      "ja": "注文津灯台"
+    },
+    "focus": {
+      "ko": "항구 위 언덕의 등대",
+      "en": "A lighthouse on the hill above the harbour",
+      "zh": "港口上方山坡的灯塔",
+      "ja": "港を見下ろす丘の灯台"
+    },
+    "address": "24-7 Yetdeungdae-gil, Jumunjin-eup, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 주문진읍 옛등대길 24-7",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.8976166977071,
+      "longitude": 128.833759044094
+    },
+    "phone": "+82-33-662-2131",
+    "source": "https://gangneung.webforai.kr/en/places/jumunjin-deungdae/",
+    "info": "https://visitgangneung.net",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/26/3332326_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "야외 09:00–18:00 · 실내 09:00–17:00",
+      "en": "Outdoors 09:00–18:00 · indoors 09:00–17:00",
+      "zh": "室外 09:00–18:00 · 室内 09:00–17:00",
+      "ja": "屋外09:00–18:00 · 屋内09:00–17:00"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "jumunjinsusansijang",
+    "group": 3,
+    "name": {
+      "ko": "주문진수산시장",
+      "en": "Jumunjin Fish Market",
+      "zh": "注文津水产市场",
+      "ja": "注文津水産市場"
+    },
+    "focus": {
+      "ko": "수조와 선어 진열대가 늘어선 시장",
+      "en": "A market lined with live tanks and fresh fish",
+      "zh": "水槽与鲜鱼摊相连的市场",
+      "ja": "生けすと鮮魚売り場が並ぶ市場"
+    },
+    "address": "38 Sijang-gil, Jumunjin-eup, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 주문진읍 시장길 38",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.8913702733163,
+      "longitude": 128.827944913337
+    },
+    "phone": "+82-33-661-7302",
+    "source": "https://gangneung.webforai.kr/en/places/jumunjinsusansijang/",
+    "info": "http://jumunjin-market.co.kr",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/22/3500122_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "07:00–22:00",
+      "en": "07:00–22:00",
+      "zh": "07:00–22:00",
+      "ja": "07:00–22:00"
+    },
+    "fee": null,
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "yeongjinhaebyeon",
+    "group": 3,
+    "name": {
+      "ko": "영진해변",
+      "en": "Yeongjin Beach",
+      "zh": "永津海滩",
+      "ja": "ヨンジン海岸"
+    },
+    "focus": {
+      "ko": "작은 방파제와 모래사장이 잇는 해안",
+      "en": "A shore of sand and small breakwaters",
+      "zh": "小防波堤与沙滩相连的海岸",
+      "ja": "小さな防波堤と砂浜が続く海岸"
+    },
+    "address": "357-155 Yeongjin-ri, Yeongok-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 연곡면 영진리 357-155",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.8695,
+      "longitude": 128.8449
+    },
+    "phone": "+82-33-660-3682",
+    "source": "https://gangneung.webforai.kr/en/places/yeongjinhaebyeon/",
+    "info": "https://visitgangneung.net",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/60/4120460_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 627
+  },
+  {
+    "slug": "gangneung-solhyangsumogwon",
+    "group": 4,
+    "name": {
+      "ko": "강릉 솔향수목원",
+      "en": "Gangneung Solhyang Arboretum",
+      "zh": "江陵松香树木园",
+      "ja": "江陵ソルヒャン樹木園"
+    },
+    "focus": {
+      "ko": "소나무와 계절별 식재를 보는 숲길",
+      "en": "Wooded paths with pines and seasonal plantings",
+      "zh": "沿林间步道看松树和应季植物",
+      "ja": "松と季節の植栽を眺める林の道"
+    },
+    "address": "156 Sumogwon-gil, Gujeong-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 구정면 수목원길 156",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.6978609536847,
+      "longitude": 128.861712598147
+    },
+    "phone": "+82-33-660-2322",
+    "source": "https://gangneung.webforai.kr/en/places/gangneung-solhyangsumogwon/",
+    "info": "https://www.gn.go.kr/solhyang",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/27/4058927_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "주간 09:00–18:00 · 입장 마감 17:00",
+      "en": "Daytime 09:00–18:00 · last entry 17:00",
+      "zh": "日间 09:00–18:00 · 最晚入场 17:00",
+      "ja": "昼間09:00–18:00 · 最終入場17:00"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 705
+  },
+  {
+    "slug": "odaesan-sogeumganggyegok",
+    "group": 4,
+    "name": {
+      "ko": "오대산 소금강계곡",
+      "en": "Odaesan Sogeumgang Valley",
+      "zh": "五台山小金刚溪谷",
+      "ja": "五台山小金剛渓谷"
+    },
+    "focus": {
+      "ko": "바위 벽과 여울을 따라 걷는 계곡",
+      "en": "A valley walk beside rock walls and rapids",
+      "zh": "沿岩壁与急流走进溪谷",
+      "ja": "岩壁と早瀬をたどる渓谷"
+    },
+    "address": "Samsan-ri, Yeongok-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 연곡면 삼산리",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.8306548995,
+      "longitude": 128.6576247467
+    },
+    "phone": "+82-33-661-4161",
+    "source": "https://gangneung.webforai.kr/en/places/odaesan-sogeumganggyegok/",
+    "info": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/13/3577813_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "상시 개방",
+      "en": "Open at all times",
+      "zh": "全天开放",
+      "ja": "常時開放"
+    },
+    "fee": {
+      "ko": "무료",
+      "en": "Free",
+      "zh": "免费",
+      "ja": "無料"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 626
+  },
+  {
+    "slug": "gungnipdaegwallyeongjayeonhyuyangnim",
+    "group": 4,
+    "name": {
+      "ko": "국립대관령자연휴양림",
+      "en": "Daegwallyeong National Natural Recreation Forest",
+      "zh": "国立大关岭自然休养林",
+      "ja": "国立大関嶺自然休養林"
+    },
+    "focus": {
+      "ko": "키 큰 소나무 사이의 휴양림",
+      "en": "Recreation paths among tall pines",
+      "zh": "高大松树间的休养林步道",
+      "ja": "背の高い松の間を歩く休養林"
+    },
+    "address": "133 Sampoam-gil, Seongsan-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 성산면 삼포암길 133",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.71485534800313,
+      "longitude": 128.79051549291611
+    },
+    "phone": "+82-33-641-9990",
+    "source": "https://gangneung.webforai.kr/en/places/gungnipdaegwallyeongjayeonhyuyangnim/",
+    "info": "https://www.foresttrip.go.kr",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/12/3016112_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "당일 입장 09:00–18:00 · 화요일 휴무",
+      "en": "Day use 09:00–18:00 · closed Tuesdays",
+      "zh": "日间 09:00–18:00 · 周二休息",
+      "ja": "日帰り09:00–18:00 · 火曜休園"
+    },
+    "fee": {
+      "ko": "일반 1,000원",
+      "en": "Standard admission ₩1,000",
+      "zh": "普通票 1,000 韩元",
+      "ja": "一般 1,000ウォン"
+    },
+    "operator": {
+      "ko": "국립자연휴양림관리소",
+      "en": "National Natural Recreation Forest Office",
+      "zh": "韩国国立自然休养林管理所",
+      "ja": "国立自然休養林管理所"
+    },
+    "width": 940,
+    "height": 626
+  },
+  {
+    "slug": "daegwallyeongbangmulgwan",
+    "group": 4,
+    "name": {
+      "ko": "대관령박물관",
+      "en": "Daegwallyeong Museum",
+      "zh": "大关岭博物馆",
+      "ja": "大関嶺博物館"
+    },
+    "focus": {
+      "ko": "옛 생활용품과 공예품 전시",
+      "en": "Historic household objects and crafts",
+      "zh": "旧时生活器物与工艺品展",
+      "ja": "昔の生活道具と工芸品の展示"
+    },
+    "address": "1 Daegwallyeongyet-gil, Seongsan-myeon, Gangneung-si, Gangwon-do",
+    "addressKo": "강원특별자치도 강릉시 성산면 대관령옛길 1",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7167296135,
+      "longitude": 128.80407723
+    },
+    "phone": "+82-33-660-3830",
+    "source": "https://gangneung.webforai.kr/en/places/daegwallyeongbangmulgwan/",
+    "info": "http://www.gn.go.kr/museum",
+    "photo": "https://tong.visitkorea.or.kr/cms/resource/39/3055439_image2_1.jpg",
+    "credit": "Korea Tourism Organization",
+    "hours": {
+      "ko": "09:00–18:00 · 마감 17:00",
+      "en": "09:00–18:00 · cutoff 17:00",
+      "zh": "09:00–18:00 · 截止 17:00",
+      "ja": "09:00–18:00 · 締切 17:00"
+    },
+    "fee": {
+      "ko": "일반 1,000원",
+      "en": "Standard admission ₩1,000",
+      "zh": "普通票 1,000 韩元",
+      "ja": "一般 1,000ウォン"
+    },
+    "operator": null,
+    "width": 940,
+    "height": 705
+  }
+]

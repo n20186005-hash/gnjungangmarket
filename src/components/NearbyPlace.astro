@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { copy, places, placePath, type Place } from '../lib/nearby';
+import { localizedPath, type Locale } from '../i18n';
+
+const { locale, place } = Astro.props as { locale: Locale; place: Place };
+const t = copy[locale];
+const labels = {
+  ko: ['운영 주체', '자료 출처', '자주 묻는 질문', '무엇을 볼 수 있나요?', '방문 전 무엇을 확인하나요?', '시장과 함께 가려면 어떻게 이동하나요?'],
+  en: ['Operator', 'Visitor information source', 'Frequently asked questions', 'What should I look for?', 'What should I check before visiting?', 'How do I get here from the market?'],
+  zh: ['管理主体', '资料来源', '常见问题', '到这里主要看什么？', '出发前要查什么？', '怎样从中央市场前往？'],
+  ja: ['運営主体', '情報の出典', 'よくある質問', '見どころは何ですか？', '出発前に何を確認しますか？', '中央市場からどう行けますか？'],
+}[locale];
+const name = place.name[locale];
+const description = place.focus[locale];
+const image = `/images/nearby/${place.slug}.jpg`;
+const subpath = `nearby/${place.slug}/`;
+const map = 'https://www.google.com/maps/search/?' + new URLSearchParams({
+  api: '1', query: `${place.name.ko} ${place.addressKo}`,
+});
+const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', origin: '강릉중앙시장 강릉시', destination: `${place.name.ko} ${place.addressKo}`,
+});
+const address = locale === 'ko' ? place.addressKo : place.address;
+const schemas = [{
+  '@context': 'https://schema.org', '@type': 'TouristAttraction',
+  name, alternateName: place.name.ko, description, geo: place.geo, hasMap: map,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'KR' },
+  image: new URL(image, Astro.site).href,
+  url: new URL(placePath(locale, place.slug), Astro.site).href,
+}];
+---
+<BaseLayout locale={locale} title={`${name} | ${t.nearby}`} {subpath} {image} {description} {schemas}>
+  <article>
+    <header class="section bg-brand text-white">
+      <div class="container grid items-center gap-7 md:grid-cols-2">
+        <div>
+          <a href={`${localizedPath(locale)}#nearby`} class="underline">{t.nearby}</a>
+          <h1 class="my-4 text-4xl font-bold">{name}</h1>
+          <p class="mb-4 text-lg">{description}</p>
+          {place.hours?.[locale] && <p class="mb-3">{t.hours} · {place.hours[locale]}</p>}
+          <a href={map} class="underline">{t.map}</a>
+        </div>
+        <figure>
+          <img class="w-full rounded-xl" src={image} alt={name} width={place.width} height={place.height} fetchpriority="high" />
+          <figcaption class="mt-2 text-sm">{t.photo} · <a href={place.photo} class="underline">{place.credit}</a></figcaption>
+        </figure>
+      </div>
+    </header>
+    <div class="container section grid max-w-4xl gap-8">
+      <section class="rounded-xl bg-white p-5">
+        <h2 class="section-title">{t.basics}</h2>
+        <dl class="my-4 grid gap-2">
+          {locale !== 'ko' && <div><dt class="font-bold">{t.local}</dt><dd lang="ko">{place.name.ko}</dd></div>}
+          {place.operator?.[locale] && <div><dt class="font-bold">{labels[0]}</dt><dd>{place.operator[locale]}</dd></div>}
+          <div><dt class="font-bold">{t.address}</dt><dd>{address}</dd></div>
+          {place.hours?.[locale] && <div><dt class="font-bold">{t.hours}</dt><dd>{place.hours[locale]}</dd></div>}
+          {place.fee?.[locale] && <div><dt class="font-bold">{t.fee}</dt><dd>{place.fee[locale]}</dd></div>}
+          {place.phone && <div><dt class="font-bold">{t.phone}</dt><dd><a href={`tel:${place.phone}`}>{place.phone}</a></dd></div>}
+        </dl>
+        <ul class="space-y-2">
+          <li><a class="underline" href={place.info}>{t.info}</a></li>
+          {place.source !== place.info && <li><a class="underline" href={place.source}>{labels[1]}</a></li>}
+        </ul>
+      </section>
+      <section>
+        <h2 class="section-title">{t.visit}</h2>
+        <ol class="ml-5 list-decimal space-y-2">
+          <li>{t.plan}</li><li>{description}</li><li>{t.tips[place.group]}</li>
+        </ol>
+      </section>
+      <section id="transport">
+        <h2 class="section-title">{t.transit}</h2>
+        <p>{address}</p>
+        <ul class="space-y-2">
+          <li><a class="underline" href={directions}>{t.directions}</a></li>
+          <li><a class="underline" href={map}>{t.reviews}</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="section-title">{labels[2]}</h2>
+        <dl class="space-y-4">
+          <div><dt class="font-bold">{labels[3]}</dt><dd>{description}</dd></div>
+          <div><dt class="font-bold">{labels[4]}</dt><dd>{place.hours?.[locale] ?? t.plan}{' '}<a class="underline" href={place.info}>{t.info}</a></dd></div>
+          <div><dt class="font-bold">{labels[5]}</dt><dd>{t.tips[place.group]}{' '}<a class="underline" href={directions}>{t.directions}</a></dd></div>
+        </dl>
+      </section>
+      <section>
+        <h2 class="section-title">{t.related}</h2>
+        <ul class="space-y-2">
+          {places.filter(p => p.group === place.group && p.slug !== place.slug).slice(0, 4).map(p => (
+            <li><a class="underline" href={placePath(locale, p.slug)}>{p.name[locale]}</a></li>
+          ))}
+          <li><a class="underline" href={`${localizedPath(locale)}#nearby`}>{t.nearby}</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

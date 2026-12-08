@@ -1,4 +1,5 @@
 ---
+import NearbyDirectory from './NearbyDirectory.astro';
 import HeroSection from './HeroSection.astro';
 import HoursSection from './HoursSection.astro';
 import FoodSection from './FoodSection.astro';
@@ -23,5 +24,6 @@ const { locale } = Astro.props;
 <TransportSection locale={locale} />
 <WeatherSection locale={locale} />
 <MapSection locale={locale} />
+<NearbyDirectory locale={locale} />
 <FaqSection locale={locale} />
 <SourcesSection locale={locale} />
