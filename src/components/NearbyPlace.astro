@@ -1,10 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { guideLabels } from '../lib/nearby-guide';
 import { copy, places, placePath, type Place } from '../lib/nearby';
 import { localizedPath, type Locale } from '../i18n';
 
 const { locale, place } = Astro.props as { locale: Locale; place: Place };
 const t = copy[locale];
+const g = guideLabels[locale];
+const guide = place.guide[locale];
 const labels = {
   ko: ['운영 주체', '자료 출처', '자주 묻는 질문', '무엇을 볼 수 있나요?', '방문 전 무엇을 확인하나요?', '시장과 함께 가려면 어떻게 이동하나요?'],
   en: ['Operator', 'Visitor information source', 'Frequently asked questions', 'What should I look for?', 'What should I check before visiting?', 'How do I get here from the market?'],
@@ -15,16 +18,22 @@ const name = place.name[locale];
 const description = place.focus[locale];
 const image = `/images/nearby/${place.slug}.jpg`;
 const subpath = `nearby/${place.slug}/`;
-const map = 'https://www.google.com/maps/search/?' + new URLSearchParams({
-  api: '1', query: `${place.name.ko} ${place.addressKo}`,
-});
-const directions = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
-  api: '1', origin: '강릉중앙시장 강릉시', destination: `${place.name.ko} ${place.addressKo}`,
-});
+const destination = `${place.name.ko} ${place.addressKo}`;
+const mapSearch = (query: string) => 'https://www.google.com/maps/search/?' + new URLSearchParams({ api: '1', query });
+const map = mapSearch(destination);
+const { latitude, longitude } = place.geo;
+const sharesCoordinates = places.some(other => other.slug !== place.slug
+  && other.geo.latitude === latitude && other.geo.longitude === longitude);
+const pin = sharesCoordinates ? undefined : mapSearch(`${latitude},${longitude}`);
+const directions = (travelmode: 'walking' | 'driving' | 'transit') =>
+  'https://www.google.com/maps/dir/?' + new URLSearchParams({
+    api: '1', origin: '강릉중앙시장 강릉시', destination, travelmode,
+  });
+const primaryMode = place.walkingFromMarket ? 'walking' : 'transit';
 const address = locale === 'ko' ? place.addressKo : place.address;
 const schemas = [{
   '@context': 'https://schema.org', '@type': 'TouristAttraction',
-  name, alternateName: place.name.ko, description, geo: place.geo, hasMap: map,
+  name, alternateName: place.name.ko, description: guide.history, geo: place.geo, hasMap: map,
   address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'KR' },
   image: new URL(image, Astro.site).href,
   url: new URL(placePath(locale, place.slug), Astro.site).href,
@@ -48,6 +57,18 @@ const schemas = [{
       </div>
     </header>
     <div class="container section grid max-w-4xl gap-8">
+      <section class="rounded-xl bg-white p-5" id="about">
+        <h2 class="section-title">{g.about(name)}</h2>
+        {place.operator ? (
+          <p class="mb-3 font-semibold">{g.managedBy(place.operator[locale])}</p>
+        ) : place.beach ? (
+          <p class="mb-3 font-semibold">{g.beachNotice}</p>
+        ) : place.operatorNote ? (
+          <p class="mb-3 font-semibold">{place.operatorNote[locale]}</p>
+        ) : null}
+        <p>{guide.history}</p>
+        <p class="mt-3"><a class="underline" href={place.operatorSource}>{place.operator || place.beach ? g.source : g.contact}</a></p>
+      </section>
       <section class="rounded-xl bg-white p-5">
         <h2 class="section-title">{t.basics}</h2>
         <dl class="my-4 grid gap-2">
@@ -66,14 +87,21 @@ const schemas = [{
       <section>
         <h2 class="section-title">{t.visit}</h2>
         <ol class="ml-5 list-decimal space-y-2">
-          <li>{t.plan}</li><li>{description}</li><li>{t.tips[place.group]}</li>
+          <li>{t.plan}</li><li>{guide.route}</li><li>{t.tips[place.group]}</li>
         </ol>
+      </section>
+      <section id="photography">
+        <h2 class="section-title">{g.photoTitle}</h2>
+        <p>{guide.photo}</p>
       </section>
       <section id="transport">
         <h2 class="section-title">{t.transit}</h2>
-        <p>{address}</p>
+        <p>{g.transportTips[place.group]}</p>
+        <p class="my-2">{address}</p>
         <ul class="space-y-2">
-          <li><a class="underline" href={directions}>{t.directions}</a></li>
+          <li><a class="underline" href={directions(primaryMode)}>{place.walkingFromMarket ? g.walk : g.transit}</a></li>
+          <li><a class="underline" href={directions('driving')}>{g.drive}</a></li>
+          {pin && <li><a class="underline" href={pin}>{g.pin}</a></li>}
           <li><a class="underline" href={map}>{t.reviews}</a></li>
         </ul>
       </section>
@@ -82,7 +110,11 @@ const schemas = [{
         <dl class="space-y-4">
           <div><dt class="font-bold">{labels[3]}</dt><dd>{description}</dd></div>
           <div><dt class="font-bold">{labels[4]}</dt><dd>{place.hours?.[locale] ?? t.plan}{' '}<a class="underline" href={place.info}>{t.info}</a></dd></div>
-          <div><dt class="font-bold">{labels[5]}</dt><dd>{t.tips[place.group]}{' '}<a class="underline" href={directions}>{t.directions}</a></dd></div>
+          <div><dt class="font-bold">{labels[5]}</dt><dd>{t.tips[place.group]}{' '}<a class="underline" href={directions(primaryMode)}>{t.directions}</a></dd></div>
+          <div><dt class="font-bold">{g.bestPhoto}</dt><dd>{guide.photo}</dd></div>
+          {place.beach
+            ? <div><dt class="font-bold">{g.beachQuestion}</dt><dd>{g.swim}</dd></div>
+            : <div><dt class="font-bold">{g.shortVisit}</dt><dd>{guide.route}</dd></div>}
         </dl>
       </section>
       <section>
