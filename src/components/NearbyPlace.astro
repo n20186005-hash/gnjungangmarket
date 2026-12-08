@@ -13,7 +13,10 @@ const v = visitLabels[locale];
 const area = areas[place.group];
 const ratingCount = place.rating && new Intl.NumberFormat(locale).format(place.rating.count);
 const countLabels = { ko: '건', en: 'reviews', zh: '条评价', ja: '件' };
-const score = place.rating && `${place.rating.score.toFixed(1)} / 5 · ${ratingCount} ${countLabels[locale]}`;
+const countApproximation = place.rating && 'approximate' in place.rating && place.rating.approximate
+  ? { ko: '약 ', en: 'about ', zh: '约 ', ja: '約' }[locale]
+  : '';
+const score = place.rating && `${place.rating.score.toFixed(1)} / 5 · ${countApproximation}${ratingCount} ${countLabels[locale]}`;
 const photoCredit = {
   ko: '한국관광공사', en: 'Korea Tourism Organization', zh: '韩国观光公社', ja: '韓国観光公社',
 }[locale];

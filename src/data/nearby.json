@@ -2996,7 +2996,14 @@
     },
     "hoursSource": "https://www.gn.go.kr/solhyang",
     "feeSource": "https://www.gn.go.kr/solhyang",
-    "rating": null,
+    "rating": {
+      "score": 4.5,
+      "count": 1000,
+      "approximate": true,
+      "source": "https://www.google.co.kr/travel/hotels/entity/CgoI0OTHh5SW2IhZEAE?ts=CAEaIAoCGgASGhIUCgcI6g8QBhgZEgcI6g8QBhgaGAEyAhAAKgQKABoA",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
@@ -3096,7 +3103,13 @@
     },
     "hoursSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
     "feeSource": "https://visitgangneung.net/pub/Region_03.do?mode=v&seq=16",
-    "rating": null,
+    "rating": {
+      "score": 4.4,
+      "count": 191,
+      "source": "https://www.google.co.kr/travel/hotels/entity/ChcI-IXahKOevKJXGgsvZy8xdGxiZ2R6NRAB?ts=CAEaIgoCGgASHBIUCgcI6g8QCRgEEgcI6g8QCRgJGAUyAhAAOAEqCQoFOgNVU0QaAA",
+      "provider": "Google Travel",
+      "checked": "2026-12-08"
+    },
     "googlePlaceId": null
   },
   {
